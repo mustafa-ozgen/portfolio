@@ -28,25 +28,9 @@ const TEXT = {
   },
 };
 
-// Sayfanın dilini adresi belirler: İngilizce kökte, Türkçe tr/ altında.
+// Sayfanın dilini yalnızca adres belirler: varsayılan İngilizce kökte, Türkçe tr/ altında.
 const lang = document.documentElement.lang in TEXT ? document.documentElement.lang : 'en';
 export const getLang = () => lang;
-
-export function rememberLang(next) {
-  try { localStorage.setItem('lang', next); } catch { /* depolama kapalı olabilir */ }
-}
-
-// Ziyaretçi başka dildeki sayfaya gitmeliyse o dili döndürür.
-export function wantedLang(page) {
-  const asked = new URLSearchParams(location.search).get('lang');
-  if (asked in TEXT) return asked;
-  if (page !== 'home' || lang !== 'en') return lang;
-  try {
-    const saved = localStorage.getItem('lang');
-    if (saved in TEXT) return saved;
-  } catch { /* yok say */ }
-  return navigator.language?.toLowerCase().startsWith('tr') ? 'tr' : 'en';
-}
 
 export const t = (key, ...args) => {
   const value = TEXT[lang][key];

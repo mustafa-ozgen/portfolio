@@ -1,7 +1,7 @@
 // Giriş noktası: sayfa türünü <html data-page> belirler.
 import { renderFooter } from './components/footer.js';
 import { renderHeader } from './components/header.js';
-import { getLang, rememberLang, t, wantedLang } from './i18n.js';
+import { getLang, t } from './i18n.js';
 import { renderHome } from './pages/home.js';
 import { renderProject } from './pages/project.js';
 import { renderWork } from './pages/work.js';
@@ -38,12 +38,10 @@ async function render() {
 
 header.addEventListener('click', (event) => {
   const link = event.target.closest('.lang');
-  if (!link) return;
-  rememberLang(link.hreflang);
-  link.href = otherLanguage();
+  if (link) link.href = otherLanguage();
 });
 
-if (wantedLang(page) !== getLang()) {
-  rememberLang(wantedLang(page));
-  location.replace(otherLanguage());
-} else render();
+// Eski ?lang=tr bağlantıları kendi adresine gider.
+const asked = new URLSearchParams(location.search).get('lang');
+if (['tr', 'en'].includes(asked) && asked !== getLang()) location.replace(otherLanguage());
+else render();

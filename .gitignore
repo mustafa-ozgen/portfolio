@@ -3,7 +3,3 @@ projects/*/source/
 
 __pycache__/
 tmp-*
-
-# Yalnızca bu bilgisayarda duran notlar
-/CLAUDE.md
-/README.md
