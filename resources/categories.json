@@ -13,11 +13,13 @@
       "services": {
         "tr": [
           "Etkileşimli kurulum geliştirme",
+          "Projection mapping ve projeksiyon içerikleri",
           "Dokunmatik ekran uygulamaları",
           "Sensör ve mikrodenetleyici entegrasyonu"
         ],
         "en": [
           "Interactive installation development",
+          "Projection mapping and projection content",
           "Touchscreen applications",
           "Sensor and microcontroller integration"
         ]

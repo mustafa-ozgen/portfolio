@@ -11,7 +11,7 @@ I am the founder of RigidPoly Fab and the solo developer of Marble Odyssey: Sand
 
 ## Museum & Interactive Installations
 
-Installations that bring sensors, electronics, software and image together in one visitor experience. Services: Interactive installation development, Touchscreen applications, Sensor and microcontroller integration.
+Installations that bring sensors, electronics, software and image together in one visitor experience. Services: Interactive installation development, Projection mapping and projection content, Touchscreen applications, Sensor and microcontroller integration.
 
 - [Yeşilçam on the Line](https://mustafa-ozgen.github.io/portfolio/work/yesilcam-telefonda/): Istanbul Cinema Museum. This interactive experience for the Istanbul Cinema Museum brings to life phone scenes from classic Turkish cinema.
 - [Gobeklitepe - The Gathering](https://mustafa-ozgen.github.io/portfolio/work/gobeklitepe-gathering/): Cer Modern. This interactive installation features platforms inspired by the 12 stones in Göbeklitepe's circular areas. Each platform contains specially designed cavities for visitors to place their hands.
