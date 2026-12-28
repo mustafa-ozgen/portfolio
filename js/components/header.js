@@ -1,11 +1,11 @@
-import { ROOT, esc } from '../dom.js';
+import { HOME, esc } from '../dom.js';
 import { getLang, t } from '../i18n.js';
 
 export function renderHeader(element, info, page) {
   const links = [
-    [`${ROOT}work/`, t('work'), page !== 'home'],
-    [`${ROOT}#services`, t('services')],
-    [`${ROOT}#experience`, t('experience')],
+    [`${HOME}work/`, t('work'), page !== 'home'],
+    [`${HOME}#services`, t('services')],
+    [`${HOME}#experience`, t('experience')],
     ['#contact', t('contact')],
   ];
   const next = getLang() === 'tr' ? 'en' : 'tr';
@@ -13,11 +13,11 @@ export function renderHeader(element, info, page) {
   element.innerHTML = `
     <a class="skip" href="#main">${t('skip')}</a>
     <div class="wrap header-row">
-      <a class="brand" href="${ROOT}">${esc(info.name)}</a>
+      <a class="brand" href="${HOME}">${esc(info.name)}</a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">${t('menu')}</button>
       <nav id="site-nav" aria-label="${t('menu')}">
         ${links.map(([href, text, current]) => `<a href="${href}"${current ? ' aria-current="true"' : ''}>${text}</a>`).join('')}
-        <button class="lang" type="button" data-lang="${next}" lang="${next}" aria-label="${t('switchLang')}">${next.toUpperCase()}</button>
+        <a class="lang" href="${document.documentElement.dataset.alt}" hreflang="${next}" lang="${next}" aria-label="${t('switchLang')}">${next.toUpperCase()}</a>
       </nav>
     </div>`;
   const toggle = element.querySelector('.menu-toggle');

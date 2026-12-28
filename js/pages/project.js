@@ -57,7 +57,7 @@ function mountZoom(main) {
   dialog.addEventListener('close', () => dialog.querySelector('.lightbox-view').replaceChildren());
 }
 
-export async function renderProject(main, info) {
+export async function renderProject(main) {
   const { slug } = document.documentElement.dataset;
   const [[project, media], projects, groups] = await Promise.all([loadProject(slug), loadProjects(), loadGroups()]);
   const index = projects.findIndex((p) => p.slug === slug);
@@ -99,5 +99,4 @@ export async function renderProject(main, info) {
   });
   playInView(main);
   mountZoom(main);
-  document.title = `${title} | ${info.name}`;
 }

@@ -1,4 +1,4 @@
-import { arrow, esc, groupUrl, ROOT } from '../dom.js';
+import { arrow, esc, groupUrl, HOME } from '../dom.js';
 import { getLang, pick, t } from '../i18n.js';
 import { loadGroups, loadProjects } from '../store.js';
 import { card, mountCards } from '../components/card.js';
@@ -11,7 +11,7 @@ function hero(info) {
     <h1>${esc(pick(info.headline))}</h1>
     <div class="hero-side">
       <p>${esc(pick(info.intro))}</p>
-      <div class="actions"><a class="button" href="${ROOT}work/">${t('seeWork')}</a><a class="button button-quiet" href="#contact">${t('getInTouch')}</a></div>
+      <div class="actions"><a class="button" href="${HOME}work/">${t('seeWork')}</a><a class="button button-quiet" href="#contact">${t('getInTouch')}</a></div>
     </div>
   </section>`;
 }
@@ -72,7 +72,6 @@ export async function renderHome(main, info) {
         .map(([g, list]) => service(g, list)).join('')}
     </div>
     ${experience(info)}`;
-  document.title = `${info.name} | ${pick(info.role)}`;
   mountCards(main);
   return mountShowcase(main.querySelector('.showcase'), featured);
 }

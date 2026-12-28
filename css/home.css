@@ -65,3 +65,6 @@
   .jobs > li { grid-template-columns: 1fr; }
   .job-time span { display: inline; margin-left: .75rem; }
 }
+
+/* JavaScript içeriği hazırlayana kadar yalnızca açılış görünsün. */
+html:not(.rendered) .opening { min-height: 100vh; }

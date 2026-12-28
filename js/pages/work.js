@@ -6,7 +6,7 @@ import { card, mountCards } from '../components/card.js';
 
 const both = (value) => (value && typeof value === 'object' ? Object.values(value).join(' ') : value ?? '');
 
-export async function renderWork(main, info) {
+export async function renderWork(main) {
   const [groups, projects] = await Promise.all([loadGroups(), loadProjects()]);
   const locale = getLang();
   const fold = (text) => text.toLocaleLowerCase(locale).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i');
@@ -71,5 +71,4 @@ export async function renderWork(main, info) {
   };
   input.addEventListener('input', () => { state.q = input.value; update(); });
   update();
-  document.title = `${t('allWork')} | ${info.name}`;
 }

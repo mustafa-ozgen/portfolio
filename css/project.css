@@ -1,6 +1,7 @@
 /* Proje detay sayfası */
 .project-top { padding-block: clamp(2rem, 4vw, 3.5rem); background: var(--stage); color: var(--stage-text); }
 .project-top h1 { max-width: 20ch; margin-bottom: clamp(1.5rem, 3vw, 2.5rem); font-size: clamp(2.25rem, 5vw, 4.5rem); }
+.project-lead > img { width: 100%; aspect-ratio: 16 / 9; max-height: 80vh; object-fit: cover; border-radius: 4px; }
 .project-lead > .zoom { display: block; aspect-ratio: 16 / 9; max-height: 80vh; width: 100%; overflow: hidden; border-radius: 4px; }
 .player { position: relative; }
 .player video { width: 100%; height: auto; aspect-ratio: var(--ratio); max-height: 80vh; object-fit: contain; border-radius: 4px; background: #000; }
@@ -44,8 +45,6 @@
 .next strong { display: flex; align-items: center; gap: .75rem; font-size: clamp(1.5rem, 3vw, 2.75rem); font-stretch: 112%; font-weight: 600; line-height: 1.15; letter-spacing: -.02em; }
 .next:hover strong { color: var(--accent); }
 .next img { width: clamp(7rem, 20vw, 18rem); aspect-ratio: 16 / 10; object-fit: cover; border-radius: 4px; }
-.project-fallback { padding-block: 4rem; }
-.project-fallback img { width: 100%; margin-block: 2rem; }
 
 @media (max-width: 1000px) { .project-body { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 640px) {

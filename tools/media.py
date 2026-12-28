@@ -92,6 +92,13 @@ def make_image(source: Path, folder: Path, stem: str) -> dict:
     return {"type": "image", "files": files}
 
 
+def make_share(source: Path, target: Path, focus: str) -> None:
+    """1200x630 oranında paylaşım görseli; küçük kaynak büyütülmez."""
+    x, y = (int(part.rstrip("%")) / 100 for part in focus.split())
+    crop = (f"crop='min(iw,ih*1200/630)':'min(ih,iw*630/1200)':'(iw-ow)*{x}':'(ih-oh)*{y}'")
+    ffmpeg(source, target, "-frames:v", "1", "-vf", f"{crop},scale='min(1200,iw)':-2:flags=lanczos", "-q:v", "3")
+
+
 def video_filter(info: dict, short: int) -> str:
     steps = []
     if info["transfer"] in ("smpte2084", "arib-std-b67"):  # HDR -> SDR

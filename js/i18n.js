@@ -1,4 +1,4 @@
-// Dil seçimi ve arayüz metinleri. İçerik metinleri JSON dosyalarında durur.
+// Arayüz metinleri ve dil seçimi. İçerik metinleri JSON dosyalarında durur.
 const TEXT = {
   tr: {
     skip: 'İçeriğe geç', menu: 'Menü', work: 'Projeler', services: 'Hizmetler', experience: 'Deneyim', contact: 'İletişim',
@@ -28,23 +28,24 @@ const TEXT = {
   },
 };
 
-function initialLang() {
+// Sayfanın dilini adresi belirler: İngilizce kökte, Türkçe tr/ altında.
+const lang = document.documentElement.lang in TEXT ? document.documentElement.lang : 'en';
+export const getLang = () => lang;
+
+export function rememberLang(next) {
+  try { localStorage.setItem('lang', next); } catch { /* depolama kapalı olabilir */ }
+}
+
+// Ziyaretçi başka dildeki sayfaya gitmeliyse o dili döndürür.
+export function wantedLang(page) {
   const asked = new URLSearchParams(location.search).get('lang');
   if (asked in TEXT) return asked;
+  if (page !== 'home' || lang !== 'en') return lang;
   try {
     const saved = localStorage.getItem('lang');
     if (saved in TEXT) return saved;
-  } catch { /* depolama kapalı olabilir */ }
+  } catch { /* yok say */ }
   return navigator.language?.toLowerCase().startsWith('tr') ? 'tr' : 'en';
-}
-
-let lang = initialLang();
-export const getLang = () => lang;
-
-export function setLang(next) {
-  lang = next;
-  document.documentElement.lang = next;
-  try { localStorage.setItem('lang', next); } catch { /* yok say */ }
 }
 
 export const t = (key, ...args) => {

@@ -1,0 +1,67 @@
+# Mustafa Özgen
+
+> Founder & Creative Director · Senior 3D & Technical Artist. Founder of RigidPoly Fab and Senior 3D Artist & Technical Artist working across real-time 3D, Unity, Unreal Engine, and interactive media.
+
+My experience includes 3D asset production, shader and material development, VFX, animation, optimization, and technical art pipelines. I have a background in embedded systems and hardware-software integration, with work spanning games, VR, XR, and interactive installations.
+I am the founder of RigidPoly Fab and the solo developer of Marble Odyssey: Sandbox, an independently developed and published Steam game.
+
+- [Portfolio (English)](https://mustafa-ozgen.github.io/portfolio/)
+- [Portfolyo (Türkçe)](https://mustafa-ozgen.github.io/portfolio/tr/)
+- [All projects](https://mustafa-ozgen.github.io/portfolio/work/)
+
+## Museum & Interactive Installations
+
+Installations that bring sensors, electronics, software and image together in one visitor experience. Services: Interactive installation development, Touchscreen applications, Sensor and microcontroller integration.
+
+- [Yeşilçam on the Line](https://mustafa-ozgen.github.io/portfolio/work/yesilcam-telefonda/): Istanbul Cinema Museum. This interactive experience for the Istanbul Cinema Museum brings to life phone scenes from classic Turkish cinema.
+- [Gobeklitepe - The Gathering](https://mustafa-ozgen.github.io/portfolio/work/gobeklitepe-gathering/): Cer Modern. This interactive installation features platforms inspired by the 12 stones in Göbeklitepe's circular areas. Each platform contains specially designed cavities for visitors to place their hands.
+- [From Camera to Story](https://mustafa-ozgen.github.io/portfolio/work/kameradan-hikayeye/): Istanbul Cinema Museum. This interactive installation at the Istanbul Cinema Museum explores four iconic cameras that shaped cinema history.
+- [Light the Dark](https://mustafa-ozgen.github.io/portfolio/work/karanligi-aydinlat/): UN Women. This installation offers an interactive experience addressing social violence and its effects. As visitors walk beneath rings of light symbolizing innocence, they witness the memories of violence victims.
+
+## VR, AR & Digital Training
+
+Virtual environments for training, research and exhibition, running on headsets, tablets and desktop. Services: AR/VR training content, Virtual gallery and environment design, Real-time performance optimization.
+
+- [TEDAŞ Digital Workshop](https://mustafa-ozgen.github.io/portfolio/work/tedas-digital-workshop/): TEDAŞ. As the lead 3D artist and technical director for TEDAŞ's digital training platform, I spearheaded the development of high-fidelity 3D assets and interactive educational content.
+- [Artvision VR](https://mustafa-ozgen.github.io/portfolio/work/artvision-vr/): This innovative virtual reality project redefines the museum experience in the digital realm while analyzing visitor-artwork interactions through scientific methods.
+
+## Game Development
+
+Mobile and PC games, from first concept to store release. Services: Game development in Unity, Technical art, shaders and VFX, In-game 3D asset production.
+
+- [Marble Odyssey: Sandbox](https://mustafa-ozgen.github.io/portfolio/work/marbleodyssey-sandbox/): Marble Odyssey: Sandbox is a mesmerizing marble simulator game set in a stunning space nebula environment. Build intricate marble runs on a beautiful grid-based wooden table with 6 different color themes.
+- [Hyper Drive](https://mustafa-ozgen.github.io/portfolio/work/hyper-drive/): Hyper Drive, which I developed, is a test project of an arcade-style vehicle sports game inspired by Rocket League, featuring fast-paced matches where players control futuristic vehicles to score goals.
+- [Carboy Loop](https://mustafa-ozgen.github.io/portfolio/work/carboy-loop/): Carboy Loop is an original hybrid-casual mobile game project that I developed. This project successfully implements modern mobile game design principles, inviting players to an entertaining and addictive experience.
+- [Idle Energy Master](https://mustafa-ozgen.github.io/portfolio/work/idle-energy-master/): Idle Energy Master is a casual mobile game where players collect coins to develop wind turbines, solar panels, and nuclear plants.
+
+## 3D Production & Animation
+
+3D production for real-time and offline rendering, from technical models to motion graphics. Services: 3D modeling and PBR texturing, Animation and motion graphics, Asset pipeline development.
+
+- [FNSS Tank Reference Modeling & Texturing](https://mustafa-ozgen.github.io/portfolio/work/fnss-tank/): FNSS. This project demonstrates a comprehensive digital asset pipeline for defense industry applications, focusing on the creation of a high-fidelity tank model for FNSS.
+- [Modular Industrial Warehouse Pack](https://mustafa-ozgen.github.io/portfolio/work/modular-industrial-warehouse-pack/): A modular industrial warehouse environment for stylized and semi-realistic games.
+- [Motion Capture to Art](https://mustafa-ozgen.github.io/portfolio/work/motioncapture-toart/): This project presents an artistic and abstract experience using real dancer motion data in a virtual environment.
+- [Game Cases Collection Pack](https://mustafa-ozgen.github.io/portfolio/work/game-cases-collection-pack/): A collection of customizable 3D game cases for game stores, libraries, shelves and menu scenes. It includes original covers for genres ranging from action to strategy.
+- [Stylized Mahjong Tiles](https://mustafa-ozgen.github.io/portfolio/work/stylized-mahjong-tiles/): Stylized, semi-realistic 3D mahjong tiles for tabletop and puzzle games. Surface details are painted by hand and every tile has its own visual details.
+- [Hybrid Reality](https://mustafa-ozgen.github.io/portfolio/work/hybrid-reality/): Hybrid Reality is a project that reconstructs physically complex or hazardous real-world setups in virtual environments, visualized through both real-time game engines and offline rendering pipelines.
+- [AutoAsset3D](https://mustafa-ozgen.github.io/portfolio/work/autoasset-3d/): AutoAsset3D is an innovative pipeline that transforms 2D objects into game-ready 3D assets using artificial intelligence and various specialized tools.
+- [Dance Showreel](https://mustafa-ozgen.github.io/portfolio/work/dance-showreel/): This project presents an innovative dance showcase that combines 3D character animation and motion graphics techniques.
+- [Pixar Intro](https://mustafa-ozgen.github.io/portfolio/work/pixar-intro/): This project recreates the Pixar intro scene in a game engine, allowing for interactive manipulation of time, FPS, lighting, and physical environment.
+
+## Experience
+
+- RigidPoly Fab: Founder & Creative Director (May 2024 – Present)
+- RestPlay: Unity Technical Artist & Senior 3D Generalist (October 2022 – Present)
+- Reo-tek: Unity Technical Artist & Senior 3D Generalist (January 2022 – October 2022)
+- RoofStacks: Senior 3D Generalist (December 2021 – January 2022)
+- GoArt: Senior 3D Generalist (December 2021 – January 2022)
+- Reo-tek: 3D Artist & Embedded Systems Developer (July 2019 – December 2021)
+
+## Contact
+
+- Email: mustafaozgen91@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/mustafa-ozgen/)
+- [Sketchfab](https://sketchfab.com/mustafaozgen)
+- [ArtStation](https://mustafaozgen.artstation.com/)
+- [YouTube](https://www.youtube.com/c/MustafaÖzgen)
+- [RigidPoly Fab](https://rigidpoly.com/)
