@@ -1,0 +1,70 @@
+{
+  "draft": false,
+  "featured": false,
+  "order": 130,
+  "category": "game",
+  "title": {
+    "en": "Idle Energy Master",
+    "tr": "Idle Energy Master"
+  },
+  "subtitle": {
+    "en": "Mobile Game",
+    "tr": "Mobil Oyun"
+  },
+  "client": "",
+  "year": "",
+  "role": {
+    "tr": "",
+    "en": ""
+  },
+  "summary": {
+    "tr": "Idle Energy Master, casual bir mobil oyun olup, oyuncular rüzgar türbinleri, güneş panelleri ve nükleer santralleri geliştirmek için coin toplar. Oyun, gece-gündüz döngüsü ile oyuncuların alanlarını genişletmelerine ve yeni platformlar açarak kazançlarını artırmalarına olanak tanır. Bu eğlenceli, sakin ve stilize idle oyun, kaynakları yönetmek ve enerji imparatorluklarını büyütmek isteyen oyuncular için etkileyici bir deneyim sunar.",
+    "en": "Idle Energy Master is a casual mobile game where players collect coins to develop wind turbines, solar panels, and nuclear plants. The game features a day-night cycle, allowing players to expand their area and unlock new platforms to increase earnings. This fun, relaxing, and stylized idle game offers an engaging experience for players looking to manage resources and grow their energy empire."
+  },
+  "tools": [
+    {
+      "name": "Unity Engine",
+      "use": {
+        "tr": "C# ile özel sistemler",
+        "en": "Custom systems with C#"
+      }
+    },
+    {
+      "name": "Cinema 4D",
+      "use": {
+        "tr": "3D modelleme ve animasyon",
+        "en": "3D modeling and animation"
+      }
+    },
+    {
+      "name": "Substance Painter",
+      "use": {
+        "tr": "PBR materyal tasarımı",
+        "en": "PBR material design"
+      }
+    },
+    {
+      "name": "Audacity",
+      "use": {
+        "tr": "Ses tasarımı ve optimizasyonu",
+        "en": "Sound design and optimization"
+      }
+    },
+    {
+      "name": "Octane Render",
+      "use": {
+        "tr": "Fotorealistik render",
+        "en": "Photorealistic rendering"
+      }
+    },
+    {
+      "name": "Figma",
+      "use": {
+        "tr": "UI/UX tasarımı",
+        "en": "UI/UX design"
+      }
+    }
+  ],
+  "link": "https://youtu.be/12TehWtX1kw",
+  "captions": {}
+}

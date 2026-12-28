@@ -1,9 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://mustafa-ozgen.github.io/portfolio/</loc>
-    <lastmod>2026-10-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://mustafa-ozgen.github.io/portfolio/</loc></url>
+  <url><loc>https://mustafa-ozgen.github.io/portfolio/work/</loc></url>
+  <url><loc>https://mustafa-ozgen.github.io/portfolio/work/yesilcam-telefonda/</loc></url>
+  <url><loc>https://mustafa-ozgen.github.io/portfolio/work/fnss-tank/</loc></url>
+  <url><loc>https://mustafa-ozgen.github.io/portfolio/work/marbleodyssey-sandbox/</loc></url>
+  <url><loc>https://mustafa-ozgen.github.io/portfolio/work/gobeklitepe-gathering/</loc></url>
+  <url><loc>https://mustafa-ozgen.github.io/portfolio/work/tedas-digital-workshop/</loc></url>
+  <url><loc>https://mustafa-ozgen.github.io/portfolio/work/kameradan-hikayeye/</loc></url>
+  <url><loc>https://mustafa-ozgen.github.io/portfolio/work/karanligi-aydinlat/</loc></url>
+  <url><loc>https://mustafa-ozgen.github.io/portfolio/work/modular-industrial-warehouse-pack/</loc></url>
+  <url><loc>https://mustafa-ozgen.github.io/portfolio/work/artvision-vr/</loc></url>
+  <url><loc>https://mustafa-ozgen.github.io/portfolio/work/hyper-drive/</loc></url>
+  <url><loc>https://mustafa-ozgen.github.io/portfolio/work/motioncapture-toart/</loc></url>
+  <url><loc>https://mustafa-ozgen.github.io/portfolio/work/game-cases-collection-pack/</loc></url>
+  <url><loc>https://mustafa-ozgen.github.io/portfolio/work/stylized-mahjong-tiles/</loc></url>
+  <url><loc>https://mustafa-ozgen.github.io/portfolio/work/hybrid-reality/</loc></url>
+  <url><loc>https://mustafa-ozgen.github.io/portfolio/work/carboy-loop/</loc></url>
+  <url><loc>https://mustafa-ozgen.github.io/portfolio/work/idle-energy-master/</loc></url>
+  <url><loc>https://mustafa-ozgen.github.io/portfolio/work/autoasset-3d/</loc></url>
+  <url><loc>https://mustafa-ozgen.github.io/portfolio/work/dance-showreel/</loc></url>
+  <url><loc>https://mustafa-ozgen.github.io/portfolio/work/pixar-intro/</loc></url>
 </urlset>

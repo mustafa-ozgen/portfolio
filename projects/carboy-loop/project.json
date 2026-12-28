@@ -1,0 +1,56 @@
+{
+  "draft": false,
+  "featured": false,
+  "order": 120,
+  "category": "game",
+  "title": {
+    "en": "Carboy Loop",
+    "tr": "Carboy Loop"
+  },
+  "subtitle": {
+    "en": "Mobile Game",
+    "tr": "Mobil Oyun"
+  },
+  "client": "",
+  "year": "",
+  "role": {
+    "tr": "",
+    "en": ""
+  },
+  "summary": {
+    "tr": "Carboy Loop, geliştirmiş olduğum özgün bir hibrit-kasual mobil oyun projesidir. Oyuncuları eğlenceli ve bağımlılık yapıcı bir deneyime davet eden bu proje, modern mobil oyun tasarım prensiplerini başarıyla uygulamaktadır. Optimize edilmiş performans ve akıcı oynanış deneyimi, Unity'nin güçlü fizik motoru ve özel shader sistemleri ile desteklenmektedir.",
+    "en": "Carboy Loop is an original hybrid-casual mobile game project that I developed. This project successfully implements modern mobile game design principles, inviting players to an entertaining and addictive experience. Optimized performance and smooth gameplay are supported by Unity's powerful physics engine and custom shader systems."
+  },
+  "tools": [
+    {
+      "name": "Unity Engine",
+      "use": {
+        "tr": "C# ile özel sistemler",
+        "en": "Custom systems with C#"
+      }
+    },
+    {
+      "name": "Cinema 4D",
+      "use": {
+        "tr": "3D modelleme ve animasyon",
+        "en": "3D modeling and animation"
+      }
+    },
+    {
+      "name": "Substance Painter",
+      "use": {
+        "tr": "PBR materyal tasarımı",
+        "en": "PBR material design"
+      }
+    },
+    {
+      "name": "Audacity",
+      "use": {
+        "tr": "Ses tasarımı ve optimizasyonu",
+        "en": "Sound design and optimization"
+      }
+    }
+  ],
+  "link": "",
+  "captions": {}
+}

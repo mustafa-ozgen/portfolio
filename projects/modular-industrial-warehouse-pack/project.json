@@ -1,0 +1,43 @@
+{
+  "draft": false,
+  "featured": false,
+  "order": 75,
+  "category": "asset-packs",
+  "title": {
+    "tr": "Modular Industrial Warehouse Pack",
+    "en": "Modular Industrial Warehouse Pack"
+  },
+  "subtitle": {
+    "tr": "Unity Asset Store Paketi",
+    "en": "Unity Asset Store Package"
+  },
+  "client": "",
+  "year": "2026",
+  "role": {
+    "tr": "",
+    "en": ""
+  },
+  "summary": {
+    "tr": "Stilize ve yarı gerçekçi oyunlar için hazırlanmış modüler endüstriyel depo ortamı. Duvar, zemin, çatı ve taşıyıcı parçalar farklı yapılar kurmak üzere birleşiyor; forklift, transpalet, raf, palet ve koli modelleri sahneyi tamamlıyor.\n\nPaket 35 temel mesh, 175 prefab ve 5 renk paleti içeriyor. Mesh ve dokular PC, konsol, mobil ve VR için optimize edildi. RigidPoly Fab tarafından Unity Asset Store'da yayınlandı.",
+    "en": "A modular industrial warehouse environment for stylized and semi-realistic games. Walls, floors, roofs and structural parts combine into different buildings, while forklifts, pallet jacks, racks, pallets and boxes complete the scene.\n\nThe pack includes 35 base meshes, 175 prefabs and 5 color palettes. Meshes and textures are optimized for PC, console, mobile and VR. Published by RigidPoly Fab on the Unity Asset Store."
+  },
+  "tools": [
+    {
+      "name": "Unity 6",
+      "use": {
+        "tr": "URP, düzenli hiyerarşi ve pivotlarla prefab kurulumu",
+        "en": "URP, prefab setup with organized hierarchies and pivots"
+      }
+    },
+    {
+      "name": "PBR",
+      "use": {
+        "tr": "605 doku, boyanmış görünümlü materyaller",
+        "en": "605 textures, materials with a painterly look"
+      }
+    }
+  ],
+  "link": "https://assetstore.unity.com/packages/3d/environments/industrial/modular-industrial-warehouse-pack-402514",
+  "focus": "0% 50%",
+  "captions": {}
+}

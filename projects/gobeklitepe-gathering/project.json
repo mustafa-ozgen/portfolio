@@ -1,0 +1,40 @@
+{
+  "draft": false,
+  "featured": true,
+  "order": 40,
+  "category": "interactive",
+  "title": {
+    "en": "Gobeklitepe - The Gathering",
+    "tr": "Göbeklitepe - Toplanış"
+  },
+  "subtitle": {
+    "tr": "Etkileşimli Kurulum",
+    "en": "Interactive Installation"
+  },
+  "client": "Cer Modern",
+  "year": "",
+  "role": {
+    "tr": "",
+    "en": ""
+  },
+  "summary": {
+    "tr": "Bu interaktif kurulum, Göbeklitepe'nin dairesel alanlarındaki 12 taştan esinlenerek tasarlanmış platformları içeriyor. Her platformda, ziyaretçilerin ellerini yerleştirebileceği özel oyuklar bulunuyor. Ziyaretçiler ellerini bu oyuklara yerleştirdiğinde, sensörler aracılığıyla algılanan hareketler, mikrodenetleyici üzerinden sisteme aktarılarak 360 derece projeksiyon alanında görsel bir deneyime dönüşüyor. Bu sistem, günümüz insanı ile Göbeklitepe insanları arasında interaktif bir köprü kuruyor.",
+    "en": "This interactive installation features platforms inspired by the 12 stones in Göbeklitepe's circular areas. Each platform contains specially designed cavities for visitors to place their hands. When visitors place their hands in these cavities, movements detected through sensors are transmitted via microcontroller to create a visual experience in the 360-degree projection area. This system builds an interactive bridge between modern humans and the people of Göbeklitepe."
+  },
+  "tools": [
+    {
+      "name": {
+        "tr": "Arduino ve LDR sensör ağı",
+        "en": "Arduino and LDR sensor network"
+      }
+    },
+    {
+      "name": {
+        "tr": "Serial port üzerinden gerçek zamanlı veri iletişimi",
+        "en": "Real-time data communication via serial port"
+      }
+    }
+  ],
+  "link": "https://en.reo-tek.com/gobeklitepe-the-gathering-sergisi",
+  "captions": {}
+}

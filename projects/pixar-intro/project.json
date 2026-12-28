@@ -1,0 +1,49 @@
+{
+  "draft": false,
+  "featured": false,
+  "order": 160,
+  "category": "digital-art",
+  "title": {
+    "en": "Pixar Intro",
+    "tr": "Pixar Intro"
+  },
+  "subtitle": {
+    "en": "Interactive 3D Scene Recreation",
+    "tr": "İnteraktif 3D Sahne"
+  },
+  "client": "",
+  "year": "",
+  "role": {
+    "tr": "",
+    "en": ""
+  },
+  "summary": {
+    "tr": "Bu proje, Pixar intro sahnesini bir oyun motorunda yeniden yapılandırır ve zaman, FPS, ışıklandırma ve fiziksel ortam üzerinde interaktif müdahale imkanı sunar. Unity Engine kullanarak dinamik ve etkileyici bir deneyim oluşturma yöntemlerini gösterir, kullanıcıların sahnenin çeşitli yönlerini gerçek zamanlı olarak keşfetmesine olanak tanır.",
+    "en": "This project recreates the Pixar intro scene in a game engine, allowing for interactive manipulation of time, FPS, lighting, and physical environment. It demonstrates how to use Unity Engine to create a dynamic and engaging experience, enabling users to explore various aspects of the scene in real-time."
+  },
+  "tools": [
+    {
+      "name": "Unity Engine",
+      "use": {
+        "tr": "Transform kütüphanesi, SRP/URP/HDRP",
+        "en": "Transform library, SRP/URP/HDRP"
+      }
+    },
+    {
+      "name": "Cinema 4D",
+      "use": {
+        "tr": "3D modelleme ve UV haritalama",
+        "en": "3D modeling and UV mapping"
+      }
+    },
+    {
+      "name": "Substance Painter",
+      "use": {
+        "tr": "PBR materyal tasarımı",
+        "en": "PBR material design"
+      }
+    }
+  ],
+  "link": "",
+  "captions": {}
+}

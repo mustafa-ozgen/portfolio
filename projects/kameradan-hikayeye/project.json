@@ -1,0 +1,52 @@
+{
+  "draft": false,
+  "featured": false,
+  "order": 60,
+  "category": "museum",
+  "title": {
+    "en": "From Camera to Story",
+    "tr": "Kameradan Hikayeye"
+  },
+  "subtitle": {
+    "tr": "Etkileşimli Kurulum",
+    "en": "Interactive Installation"
+  },
+  "client": {
+    "tr": "İstanbul Sinema Müzesi",
+    "en": "Istanbul Cinema Museum"
+  },
+  "year": "",
+  "role": {
+    "tr": "",
+    "en": ""
+  },
+  "summary": {
+    "tr": "İstanbul Sinema Müzesi'nde sergilenen bu interaktif kurulum, sinema tarihine yön veren dört ikonik kamerayı keşfediyor. Bell & Howell, Pathe, Super 8 ve Arriflex kameralarının teknik özellikleri, kamera arkası görüntüler ve dönem bilgileri, dokunmatik ekranlarda sunuluyor. Holosonics teknolojisi ile çalışan noktasal hoparlörler, sesli anlatımı sadece ünitenin önünde duyulabilir kılıyor.",
+    "en": "This interactive installation at the Istanbul Cinema Museum explores four iconic cameras that shaped cinema history. Technical specifications, behind-the-scenes footage, and historical context of Bell & Howell, Pathe, Super 8, and Arriflex cameras are presented on touchscreens. Using Holosonics directional speakers, audio narration is only audible directly in front of each unit."
+  },
+  "tools": [
+    {
+      "name": {
+        "tr": "JavaScript tabanlı interaktif frameworkler",
+        "en": "JavaScript-based interactive frameworks"
+      }
+    },
+    {
+      "name": {
+        "tr": "Dokunmatik ekran sistemleri",
+        "en": "Touchscreen systems"
+      }
+    },
+    {
+      "name": "Holosonics Audio Spotlight"
+    },
+    {
+      "name": {
+        "tr": "Medya senkronizasyon yazılımları",
+        "en": "Media synchronization software"
+      }
+    }
+  ],
+  "link": "https://en.reo-tek.com/kameradan-hikayeye",
+  "captions": {}
+}

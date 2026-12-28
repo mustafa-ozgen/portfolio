@@ -1,0 +1,63 @@
+{
+  "draft": false,
+  "featured": false,
+  "order": 140,
+  "category": "3d-pipeline",
+  "title": {
+    "en": "AutoAsset3D",
+    "tr": "AutoAsset3D"
+  },
+  "subtitle": {
+    "en": "AI-Powered 2D to 3D Asset Pipeline",
+    "tr": "Yapay Zeka Destekli 2D'den 3D'ye Varlık Dönüşümü"
+  },
+  "client": "",
+  "year": "",
+  "role": {
+    "tr": "",
+    "en": ""
+  },
+  "summary": {
+    "tr": "AutoAsset3D, yapay zeka ve çeşitli özel araçlar kullanarak 2D objeleri oyuna hazır 3D varlıklara dönüştüren yenilikçi bir pipeline'dır. Sistem, giriş görüntülerini özenle tasarlanmış bir iş akışı üzerinden işleyerek, doku optimizasyonu yapılmış low-poly 3D modeller üretir ve bunları tüm büyük oyun motorlarında kullanıma hazır hale getirir. Bu otomatik çözüm, 3D varlık oluşturma için gereken süreyi ve teknik uzmanlığı önemli ölçüde azaltır.",
+    "en": "AutoAsset3D is an innovative pipeline that transforms 2D objects into game-ready 3D assets using artificial intelligence and various specialized tools. The system processes input images through a carefully designed workflow, producing optimized low-poly 3D models with texture optimization, making them immediately usable across all major game engines. This automated solution significantly reduces the time and technical expertise required for 3D asset creation."
+  },
+  "tools": [
+    {
+      "name": "Trellis AI",
+      "use": {
+        "tr": "Yapay zeka destekli görüntü işleme",
+        "en": "AI-powered image processing"
+      }
+    },
+    {
+      "name": "Meshlab",
+      "use": {
+        "tr": "3D mesh optimizasyonu",
+        "en": "3D mesh optimization"
+      }
+    },
+    {
+      "name": "Cinema 4D",
+      "use": {
+        "tr": "3D modelleme ve iyileştirme",
+        "en": "3D modeling and refinement"
+      }
+    },
+    {
+      "name": "Substance Painter",
+      "use": {
+        "tr": "Doku optimizasyonu",
+        "en": "Texture optimization"
+      }
+    },
+    {
+      "name": "Unity",
+      "use": {
+        "tr": "Final varlık testi ve doğrulama",
+        "en": "Final asset testing and validation"
+      }
+    }
+  ],
+  "link": "",
+  "captions": {}
+}

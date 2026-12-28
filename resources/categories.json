@@ -1,0 +1,132 @@
+{
+  "groups": [
+    {
+      "id": "experiences",
+      "title": {
+        "tr": "Müze ve Etkileşimli Kurulumlar",
+        "en": "Museum & Interactive Installations"
+      },
+      "summary": {
+        "tr": "Sensör, elektronik, yazılım ve görüntüyü tek bir ziyaretçi deneyiminde birleştiren kurulumlar.",
+        "en": "Installations that bring sensors, electronics, software and image together in one visitor experience."
+      },
+      "services": {
+        "tr": [
+          "Etkileşimli kurulum geliştirme",
+          "Dokunmatik ekran uygulamaları",
+          "Sensör ve mikrodenetleyici entegrasyonu"
+        ],
+        "en": [
+          "Interactive installation development",
+          "Touchscreen applications",
+          "Sensor and microcontroller integration"
+        ]
+      },
+      "categories": {
+        "museum": {
+          "tr": "Müze Uygulamaları",
+          "en": "Museum Applications"
+        },
+        "interactive": {
+          "tr": "Etkileşimli Uygulamalar",
+          "en": "Interactive Applications"
+        }
+      }
+    },
+    {
+      "id": "immersive",
+      "title": {
+        "tr": "VR, AR ve Dijital Eğitim",
+        "en": "VR, AR & Digital Training"
+      },
+      "summary": {
+        "tr": "Eğitim, araştırma ve sergi için başlık, tablet ve masaüstünde çalışan sanal ortamlar.",
+        "en": "Virtual environments for training, research and exhibition, running on headsets, tablets and desktop."
+      },
+      "services": {
+        "tr": [
+          "AR/VR eğitim içerikleri",
+          "Sanal galeri ve ortam tasarımı",
+          "Gerçek zamanlı performans optimizasyonu"
+        ],
+        "en": [
+          "AR/VR training content",
+          "Virtual gallery and environment design",
+          "Real-time performance optimization"
+        ]
+      },
+      "categories": {
+        "virtual-reality": {
+          "tr": "Sanal ve Artırılmış Gerçeklik",
+          "en": "Virtual & Augmented Reality"
+        }
+      }
+    },
+    {
+      "id": "games",
+      "title": {
+        "tr": "Oyun Geliştirme",
+        "en": "Game Development"
+      },
+      "summary": {
+        "tr": "İlk fikirden mağaza yayınına kadar mobil ve PC oyunları.",
+        "en": "Mobile and PC games, from first concept to store release."
+      },
+      "services": {
+        "tr": [
+          "Unity ile oyun geliştirme",
+          "Teknik sanat, shader ve VFX",
+          "Oyun içi 3D varlık üretimi"
+        ],
+        "en": [
+          "Game development in Unity",
+          "Technical art, shaders and VFX",
+          "In-game 3D asset production"
+        ]
+      },
+      "categories": {
+        "game": {
+          "tr": "Oyun Geliştirme",
+          "en": "Game Development"
+        }
+      }
+    },
+    {
+      "id": "visuals",
+      "title": {
+        "tr": "3D Üretim ve Animasyon",
+        "en": "3D Production & Animation"
+      },
+      "summary": {
+        "tr": "Teknik modellerden motion graphics işlerine, gerçek zamanlı ve offline render için 3D üretim.",
+        "en": "3D production for real-time and offline rendering, from technical models to motion graphics."
+      },
+      "services": {
+        "tr": [
+          "3D modelleme ve PBR kaplama",
+          "Animasyon ve motion graphics",
+          "Asset pipeline kurulumu"
+        ],
+        "en": [
+          "3D modeling and PBR texturing",
+          "Animation and motion graphics",
+          "Asset pipeline development"
+        ]
+      },
+      "categories": {
+        "asset-packs": {
+          "tr": "Oyun Varlık Paketleri",
+          "en": "Game Asset Packs"
+        },
+        "3d-pipeline": {
+          "tr": "3D Pipeline ve Araçlar",
+          "en": "3D Pipeline & Tools"
+        },
+        "digital-art": {
+          "tr": "Dijital Sanat ve Animasyon",
+          "en": "Digital Art & Animation"
+        }
+      }
+    }
+  ]
+}

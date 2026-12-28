@@ -1,0 +1,62 @@
+{
+  "draft": false,
+  "featured": false,
+  "order": 100,
+  "category": "digital-art",
+  "title": {
+    "en": "Motion Capture to Art",
+    "tr": "Motion Capture to Art"
+  },
+  "subtitle": {
+    "en": "Real-Time Motion Capture & Visual Art",
+    "tr": "Gerçek Zamanlı Motion Capture & Görsel Sanat"
+  },
+  "client": "",
+  "year": "",
+  "role": {
+    "tr": "",
+    "en": ""
+  },
+  "summary": {
+    "tr": "Bu proje, gerçek dansçıların hareket verilerini kullanarak sanal ortamda sanatsal ve soyut bir deneyim sunuyor. Motion capture verileri, TouchDesigner üzerinden gerçek zamanlı olarak görselleştirilebiliyor ve kamera görüntüsünden pose algılama teknolojisi ile 2D görüntüden 3D ortama anlık insan pozisyonu aktarımı yapılabiliyor. Her sekans, ham insan hareketini büyüleyici görsel sanata dönüştürüyor ve motion graph teknikleri ile ifade edici dijital koreografiyi harmanlıyor. Cinema 4D'nin gelişmiş animasyon araçları kullanılarak her sahne, özgün sanat tarzlarını yansıtacak şekilde tasarlanıyor.",
+    "en": "This project presents an artistic and abstract experience using real dancer motion data in a virtual environment. The motion capture data can be visualized in real-time through TouchDesigner, and human poses can be transferred from 2D camera feed to 3D space using pose estimation technology. Each sequence transforms raw human movement into captivating visual art, blending motion graph techniques with expressive digital choreography. Using Cinema 4D's advanced animation tools, each scene is designed to reflect unique artistic styles."
+  },
+  "tools": [
+    {
+      "name": "TouchDesigner",
+      "use": {
+        "tr": "Gerçek zamanlı görselleştirme ve interaktif sistemler",
+        "en": "Real-time visualization and interactive systems"
+      }
+    },
+    {
+      "name": "Cinema 4D",
+      "use": {
+        "tr": "Karakter modelleme ve motion teknikleri",
+        "en": "Character modeling and motion techniques"
+      }
+    },
+    {
+      "name": {
+        "tr": "Motion Capture ve Pose Estimation sistemleri",
+        "en": "Motion Capture and Pose Estimation systems"
+      }
+    },
+    {
+      "name": "Octane Render",
+      "use": {
+        "tr": "Fotorealistik render ve ışıklandırma",
+        "en": "Photorealistic rendering and lighting"
+      }
+    },
+    {
+      "name": "Python",
+      "use": {
+        "tr": "Veri işleme ve analiz",
+        "en": "Data processing and analysis"
+      }
+    }
+  ],
+  "link": "https://youtu.be/gF7Cg6mt__Y",
+  "captions": {}
+}

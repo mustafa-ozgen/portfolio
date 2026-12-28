@@ -1,0 +1,106 @@
+{
+  "items": [
+    {
+      "src": "1.gif",
+      "sig": [
+        1,
+        1003530,
+        1747343276
+      ],
+      "type": "loop",
+      "files": [
+        {
+          "file": "1-gif-360.mp4",
+          "w": 640,
+          "h": 360
+        }
+      ],
+      "audio": false,
+      "duration": 6.0,
+      "poster": {
+        "file": "1-gif-poster.webp",
+        "w": 640,
+        "h": 360
+      }
+    },
+    {
+      "src": "2.webp",
+      "sig": [
+        1,
+        262398,
+        1747343038
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "2-webp-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "2-webp-1280.webp",
+          "w": 1280,
+          "h": 720
+        }
+      ]
+    },
+    {
+      "src": "3.mp4",
+      "sig": [
+        1,
+        5194934,
+        1747342623
+      ],
+      "type": "video",
+      "files": [
+        {
+          "file": "3-mp4-720.mp4",
+          "w": 1280,
+          "h": 720
+        }
+      ],
+      "audio": false,
+      "duration": 16.0,
+      "poster": {
+        "file": "3-mp4-poster.webp",
+        "w": 1280,
+        "h": 720
+      }
+    },
+    {
+      "src": "thumbnail.webp",
+      "sig": [
+        1,
+        362426,
+        1747342448
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "thumbnail-webp-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "thumbnail-webp-1280.webp",
+          "w": 1280,
+          "h": 720
+        }
+      ]
+    }
+  ],
+  "preview": {
+    "file": "preview.mp4",
+    "w": 1280,
+    "h": 720,
+    "sig": [
+      "3.mp4",
+      [
+        1,
+        5194934,
+        1747342623
+      ],
+      null
+    ]
+  }
+}

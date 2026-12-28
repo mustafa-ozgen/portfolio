@@ -1,0 +1,54 @@
+/* Proje detay sayfası */
+.project-top { padding-block: clamp(2rem, 4vw, 3.5rem); background: var(--stage); color: var(--stage-text); }
+.project-top h1 { max-width: 20ch; margin-bottom: clamp(1.5rem, 3vw, 2.5rem); font-size: clamp(2.25rem, 5vw, 4.5rem); }
+.project-lead > .zoom { display: block; aspect-ratio: 16 / 9; max-height: 80vh; width: 100%; overflow: hidden; border-radius: 4px; }
+.player { position: relative; }
+.player video { width: 100%; height: auto; aspect-ratio: var(--ratio); max-height: 80vh; object-fit: contain; border-radius: 4px; background: #000; }
+.quality { display: flex; align-items: center; justify-content: flex-end; gap: .6rem; margin-top: .75rem; font-size: .9375rem; }
+.quality select { min-height: 2.75rem; padding: 0 .75rem; border: 1px solid #7b858c; border-radius: 4px; background: var(--surface); color: var(--ink); }
+
+.project-lead .player video { background: var(--stage); }
+
+.project-body { display: grid; grid-template-columns: minmax(15rem, 1fr) minmax(0, 2.35fr); gap: 2.5rem clamp(2rem, 5vw, 5rem); padding-block: clamp(3rem, 6vw, 5.5rem); }
+.facts > div { padding-block: .85rem; border-top: 1px solid var(--line); }
+.facts dt { color: var(--muted); font-size: .9375rem; }
+.facts dd { font-weight: 600; }
+.facts a { color: var(--accent); text-underline-offset: .25em; }
+.project-text > p { max-width: 68ch; margin-bottom: 1.25rem; font-size: 1.1875rem; line-height: 1.65; }
+.project-text h2 { margin-block: 3rem 1.25rem; font-size: 1.5rem; }
+.tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); column-gap: 2rem; }
+.tools li { padding-block: .85rem; border-top: 1px solid var(--line); }
+.tools strong, .tools span { display: block; }
+.tools span { color: var(--muted); }
+
+.gallery { display: grid; gap: 1.25rem; padding-bottom: var(--band); }
+.row { display: flex; gap: 1.25rem; align-items: flex-start; }
+.row figure { flex: var(--ratio) 1 0; min-width: 0; }
+.row figure:only-child { max-width: min(100%, calc(80vh * var(--ratio)), calc(var(--native) * 1.25)); }
+.frame { aspect-ratio: var(--ratio); overflow: hidden; border-radius: 4px; background: #d5dadd; }
+.zoom { display: block; height: 100%; cursor: zoom-in; }
+.zoom img, .zoom video { width: 100%; height: 100%; object-fit: cover; }
+.gallery .player, .gallery .player video { height: 100%; width: 100%; max-height: none; }
+.gallery .player video { aspect-ratio: auto; border-radius: 0; }
+.gallery .quality { position: absolute; top: .75rem; right: .75rem; margin: 0; padding-left: .75rem; border-radius: 4px; background: rgb(16 18 20 / .8); color: #fff; }
+.gallery figcaption { margin-top: .6rem; color: var(--muted); font-size: .9375rem; }
+
+.lightbox { width: 100vw; height: 100dvh; max-width: none; max-height: none; padding: 1rem; border: 0; background: #0b0c0e; }
+.lightbox-view { display: grid; place-items: center; height: 100%; }
+.lightbox-view > * { max-width: 100%; max-height: calc(100dvh - 2rem); object-fit: contain; }
+.lightbox button { position: fixed; top: 1rem; right: 1rem; z-index: 1; min-height: 2.75rem; padding: 0 1.1rem; border: 0; border-radius: 4px; background: #fff; color: #101214; font-weight: 600; }
+
+.next { display: block; border-top: 1px solid var(--line); background: var(--surface); text-decoration: none; }
+.next .wrap { display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding-block: 2.5rem; }
+.next span { color: var(--muted); }
+.next strong { display: flex; align-items: center; gap: .75rem; font-size: clamp(1.5rem, 3vw, 2.75rem); font-stretch: 112%; font-weight: 600; line-height: 1.15; letter-spacing: -.02em; }
+.next:hover strong { color: var(--accent); }
+.next img { width: clamp(7rem, 20vw, 18rem); aspect-ratio: 16 / 10; object-fit: cover; border-radius: 4px; }
+.project-fallback { padding-block: 4rem; }
+.project-fallback img { width: 100%; margin-block: 2rem; }
+
+@media (max-width: 1000px) { .project-body { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) {
+  .row { flex-direction: column; }
+  .row figure { flex: none; width: 100%; }
+}

@@ -1,0 +1,63 @@
+{
+  "draft": false,
+  "featured": false,
+  "order": 90,
+  "category": "game",
+  "title": {
+    "en": "Hyper Drive",
+    "tr": "Hyper Drive"
+  },
+  "subtitle": {
+    "en": "Arcade Vehicle Sports Game",
+    "tr": "Arcade Araç Spor Oyunu"
+  },
+  "client": "",
+  "year": "",
+  "role": {
+    "tr": "",
+    "en": ""
+  },
+  "summary": {
+    "tr": "Geliştirmiş olduğum Hyper Drive, Rocket League'dan ilham alan, oyuncuların fütüristik araçları kontrol ederek gol atmaya çalıştığı, hızlı tempolu maçlar sunan bir arcade tarzı araç spor oyunu test projesidir. Oyun, arcade tarzı sürüş fiziğini stratejik top kontrol mekanikleriyle birleştirir ve araçların özel bir topu manipüle edebildiği bir sistem sunar. Oyuncular, iki gol borusu bulunan fütüristik bir arenada, etkileyici bir his ile araçtan araca çarpışmalar gerçekleştirir. Proje, sofistike görsel efekt sistemi, gerçekçi çarpışma tepkisi ve fütüristik atmosferi güçlendiren yapay zeka ile üretilmiş seslendirmeler aracılığıyla teknik mükemmelliği vurgular. Evrensel giriş sistemi, hem joystick hem de klavye kontrolünü destekleyerek, hem tek oyunculu hem de çok oyunculu modlar için erişilebilir bir deneyim sunar.",
+    "en": "Hyper Drive, which I developed, is a test project of an arcade-style vehicle sports game inspired by Rocket League, featuring fast-paced matches where players control futuristic vehicles to score goals. The game combines arcade-style driving physics with strategic ball control mechanics, where vehicles can manipulate a special ball. Players compete in a futuristic arena with two goal pipes, engaging in impactful vehicle-to-vehicle collisions. The project emphasizes technical excellence through its sophisticated visual effects system, realistic collision response, and AI-generated voice lines that enhance the futuristic atmosphere. The universal input system supports both joystick and keyboard controls, making it accessible for both single and multiplayer modes."
+  },
+  "tools": [
+    {
+      "name": "Unity Engine",
+      "use": {
+        "tr": "Arcade fiziği, ağ yapısı ve görsel efektler",
+        "en": "Arcade physics, networking, and visual effects"
+      }
+    },
+    {
+      "name": "Cinema 4D",
+      "use": {
+        "tr": "3D modelleme ve çevre tasarımı",
+        "en": "3D modeling and environment design"
+      }
+    },
+    {
+      "name": "Substance Painter",
+      "use": {
+        "tr": "PBR materyal oluşturma",
+        "en": "PBR material creation"
+      }
+    },
+    {
+      "name": "ElevenLabs.io",
+      "use": {
+        "tr": "Yapay zeka ses üretimi",
+        "en": "AI voice generation"
+      }
+    },
+    {
+      "name": "Envato Elements",
+      "use": {
+        "tr": "Arkaplan müziği",
+        "en": "Background music"
+      }
+    }
+  ],
+  "link": "https://youtu.be/7pBXQeXOM4M",
+  "captions": {}
+}

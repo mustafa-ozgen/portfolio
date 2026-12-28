@@ -1,0 +1,43 @@
+{
+  "draft": false,
+  "featured": false,
+  "order": 106,
+  "category": "asset-packs",
+  "title": {
+    "tr": "Stylized Mahjong Tiles",
+    "en": "Stylized Mahjong Tiles"
+  },
+  "subtitle": {
+    "tr": "Unity Asset Store Paketi",
+    "en": "Unity Asset Store Package"
+  },
+  "client": "",
+  "year": "2026",
+  "role": {
+    "tr": "",
+    "en": ""
+  },
+  "summary": {
+    "tr": "Masa ve bulmaca oyunları için stilize, yarı gerçekçi 3D mahjong taşları. Yüzey detayları elle boyandı ve her taş kendine özgü ayrıntılar taşıyor.\n\nPaket 42 farklı taş, tek bir optimize mesh (1.040 üçgen) ve mobil performans için Unlit materyaller içeriyor. RigidPoly Fab tarafından Unity Asset Store'da yayınlandı.",
+    "en": "Stylized, semi-realistic 3D mahjong tiles for tabletop and puzzle games. Surface details are painted by hand and every tile has its own visual details.\n\nThe pack includes 42 different tiles, one optimized mesh (1,040 triangles) and Unlit materials for mobile performance. Published by RigidPoly Fab on the Unity Asset Store."
+  },
+  "tools": [
+    {
+      "name": "Unity 6",
+      "use": {
+        "tr": "URP, Lit ve Unlit materyaller",
+        "en": "URP, Lit and Unlit materials"
+      }
+    },
+    {
+      "name": "PBR",
+      "use": {
+        "tr": "129 doku",
+        "en": "129 textures"
+      }
+    }
+  ],
+  "link": "https://assetstore.unity.com/packages/3d/props/stylized-mahjong-tiles-403202",
+  "focus": "0% 50%",
+  "captions": {}
+}

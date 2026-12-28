@@ -1,0 +1,43 @@
+{
+  "draft": false,
+  "featured": false,
+  "order": 105,
+  "category": "asset-packs",
+  "title": {
+    "tr": "Game Cases Collection Pack",
+    "en": "Game Cases Collection Pack"
+  },
+  "subtitle": {
+    "tr": "Unity Asset Store Paketi",
+    "en": "Unity Asset Store Package"
+  },
+  "client": "",
+  "year": "2026",
+  "role": {
+    "tr": "",
+    "en": ""
+  },
+  "summary": {
+    "tr": "Oyun mağazası, kütüphane, raf ve menü sahneleri için özelleştirilebilir 3D oyun kutusu koleksiyonu. Aksiyondan stratejiye farklı oyun türleri için özgün kapaklar içeriyor.\n\nTek bir hafif temel mesh (188 üçgen) üzerinden 300 prefab sunuluyor. RigidPoly Fab tarafından Unity Asset Store'da yayınlandı.",
+    "en": "A collection of customizable 3D game cases for game stores, libraries, shelves and menu scenes. It includes original covers for genres ranging from action to strategy.\n\nIt offers 300 prefabs built on a single lightweight base mesh (188 triangles). Published by RigidPoly Fab on the Unity Asset Store."
+  },
+  "tools": [
+    {
+      "name": "Unity 6",
+      "use": {
+        "tr": "URP, 300 prefab",
+        "en": "URP, 300 prefabs"
+      }
+    },
+    {
+      "name": "Shader Graph",
+      "use": {
+        "tr": "Kutu ve kapaklar için özel shader",
+        "en": "Custom shader for cases and covers"
+      }
+    }
+  ],
+  "link": "https://assetstore.unity.com/packages/3d/props/game-cases-collection-pack-411386",
+  "focus": "0% 50%",
+  "captions": {}
+}

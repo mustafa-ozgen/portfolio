@@ -1,0 +1,63 @@
+{
+  "draft": false,
+  "featured": false,
+  "order": 110,
+  "category": "digital-art",
+  "title": {
+    "en": "Hybrid Reality",
+    "tr": "Hibrit Gerçeklik"
+  },
+  "subtitle": {
+    "en": "Real-Time & Offline Rendering Experiments",
+    "tr": "Gerçek Zamanlı ve Statik Render Deneyleri"
+  },
+  "client": "",
+  "year": "",
+  "role": {
+    "tr": "",
+    "en": ""
+  },
+  "summary": {
+    "tr": "Hibrit Gerçeklik, fiziksel olarak karmaşık veya tehlikeli sahne kurulumlarını sanal ortama taşıyarak, hem gerçek zamanlı oyun motorları hem de offline render araçlarıyla yeniden görselleştiren bir projedir. Bu çalışma, sinematik ve etkileşimli çıktılar üretmek amacıyla modelleme, fizik simülasyonu, animasyon ve render tekniklerini bütüncül bir yapıda bir araya getirir. Eğitim içerikleri, deneysel çalışmalar veya sosyal medya platformları için gerçekçiliği teknik estetikle harmanlayan bu proje, dijital sahne üretiminde disiplinler arası bir yaklaşım sunar.",
+    "en": "Hybrid Reality is a project that reconstructs physically complex or hazardous real-world setups in virtual environments, visualized through both real-time game engines and offline rendering pipelines. It combines modeling, physics simulation, animation, and rendering workflows to deliver cinematic and interactive outputs. Designed for educational content, experimental studies, or social media purposes, the project blends realism with technical artistry, offering an interdisciplinary approach to digital scene creation."
+  },
+  "tools": [
+    {
+      "name": "Unity / Unreal Engine",
+      "use": {
+        "tr": "Gerçek zamanlı simülasyon ve render",
+        "en": "Real-time simulation and rendering"
+      }
+    },
+    {
+      "name": "Cinema 4D",
+      "use": {
+        "tr": "3D modelleme ve animasyon",
+        "en": "3D modeling and animation"
+      }
+    },
+    {
+      "name": "Substance Painter",
+      "use": {
+        "tr": "PBR doku tasarımı",
+        "en": "PBR texture design"
+      }
+    },
+    {
+      "name": "Octane Render",
+      "use": {
+        "tr": "Fotogerçekçi offline render",
+        "en": "Photorealistic offline rendering"
+      }
+    },
+    {
+      "name": "GIMP",
+      "use": {
+        "tr": "Doku düzenleme ve post-prodüksiyon",
+        "en": "Texture editing and post-production"
+      }
+    }
+  ],
+  "link": "https://youtu.be/8Hd67fySYJI",
+  "captions": {}
+}

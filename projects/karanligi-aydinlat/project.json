@@ -1,0 +1,46 @@
+{
+  "draft": false,
+  "featured": false,
+  "order": 70,
+  "category": "interactive",
+  "title": {
+    "en": "Light the Dark",
+    "tr": "Karanlığı Aydınlat"
+  },
+  "subtitle": {
+    "tr": "Etkileşimli Kurulum",
+    "en": "Interactive Installation"
+  },
+  "client": "UN Women",
+  "year": "",
+  "role": {
+    "tr": "",
+    "en": ""
+  },
+  "summary": {
+    "tr": "Bu yerleştirme, toplumsal şiddet olaylarını ve etkilerini ele alan interaktif bir deneyim sunuyor. Ziyaretçiler, masumiyeti temsil eden ışık halkalarının altından geçerken, şiddet mağdurlarının anılarına tanıklık ediyor. Arkadan gelen ziyaretçilerin gölgeleri, masumiyet kavramını sorgulatan bir boyut katıyor.",
+    "en": "This installation offers an interactive experience addressing social violence and its effects. As visitors walk beneath rings of light symbolizing innocence, they witness the memories of violence victims. The shadows of approaching visitors add a dimension that questions the concept of innocence."
+  },
+  "tools": [
+    {
+      "name": {
+        "tr": "Mikrodenetleyici ve C++ yazılımı",
+        "en": "Microcontroller and C++ software"
+      }
+    },
+    {
+      "name": {
+        "tr": "PCB üzerinde güç yönetimi",
+        "en": "Power management on PCB"
+      }
+    },
+    {
+      "name": {
+        "tr": "Sensör ve LED kontrol sistemleri",
+        "en": "Sensor and LED control systems"
+      }
+    }
+  ],
+  "link": "https://eca.unwomen.org/en/news/stories/2019/11/un-women-urges-to-light-the-dark",
+  "captions": {}
+}

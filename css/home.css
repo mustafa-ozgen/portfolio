@@ -1,0 +1,67 @@
+/* Ana sayfa: açılış, vitrin, hizmetler, deneyim */
+.opening { min-height: 100vh; padding-bottom: clamp(2rem, 4vw, 3.5rem); background: var(--stage); color: var(--stage-text); }
+.hero { display: grid; grid-template-columns: minmax(0, 2fr) minmax(18rem, 1fr); gap: 2rem clamp(2rem, 6vw, 6rem); align-items: end; padding-block: clamp(1.75rem, 3vw, 3rem) clamp(1.75rem, 2.6vw, 2.5rem); }
+.hero h1 { font-size: clamp(2.125rem, 3.7vw, 3.75rem); }
+.hero p { max-width: 34rem; color: var(--stage-muted); font-size: 1.125rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+
+.showcase { display: grid; grid-template-columns: minmax(0, 2.35fr) minmax(16rem, 1fr); gap: clamp(1.25rem, 2.5vw, 2.5rem); }
+.stage { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 4px; background: #1b1f22; }
+.slide { position: absolute; inset: 0; }
+.slide.entering { animation: slide-in .6s var(--ease); }
+.slide img, .slide video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.slide video { opacity: 0; transition: opacity .5s; }
+.slide video.ready { opacity: 1; }
+@keyframes slide-in { from { opacity: 0; } }
+.stage-toggle { position: absolute; right: 1rem; bottom: 1rem; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 0; border-radius: 4px; background: rgb(16 18 20 / .8); color: #fff; }
+.stage-toggle:hover { background: #101214; }
+.stage-toggle svg { width: 1rem; fill: currentColor; }
+.stage-list { display: flex; flex-direction: column; }
+.stage-list li { position: relative; flex: 1; border-top: 1px solid var(--stage-line); }
+.stage-list li::before { content: ''; position: absolute; inset: -1px 0 auto; height: 2px; background: var(--stage-text); transform: scaleX(0); transform-origin: left; }
+.stage-list li.active::before { transform: none; }
+.running .stage-list li.active::before { animation: progress var(--slide-time) linear; }
+@keyframes progress { from { transform: scaleX(0); } }
+.stage-list a { display: grid; grid-template-columns: 1fr auto; align-content: center; align-items: center; height: 100%; padding-block: .85rem; color: var(--stage-muted); text-decoration: none; }
+.stage-list strong { color: inherit; font-size: 1.1875rem; font-weight: 600; line-height: 1.3; }
+.stage-list span { grid-column: 1; font-size: .9375rem; }
+.stage-list .arrow { grid-area: 1 / 2 / span 2; opacity: 0; }
+.stage-list a:hover, .stage-list .active a { color: var(--stage-text); }
+.stage-list .active .arrow { opacity: 1; }
+
+.places { display: flex; flex-wrap: wrap; align-items: baseline; gap: .75rem 3rem; margin-top: clamp(2rem, 3.5vw, 3rem); }
+.places h2 { font-size: 1rem; font-stretch: 100%; font-weight: 400; letter-spacing: 0; color: var(--stage-muted); }
+.places ul { display: flex; flex-wrap: wrap; gap: .5rem clamp(1.5rem, 3.5vw, 3.5rem); }
+.places li { font-size: 1.1875rem; font-stretch: 112%; font-weight: 600; }
+
+.services { padding-top: var(--band); }
+.services > h2 { margin-bottom: clamp(2.5rem, 4vw, 4rem); }
+.service { display: grid; grid-template-columns: minmax(16rem, 1fr) minmax(0, 2.35fr); gap: 2rem clamp(2rem, 5vw, 5rem); padding-block: clamp(2.5rem, 4.5vw, 4.5rem); border-top: 1px solid var(--line); }
+.service-text { position: sticky; top: calc(var(--header) + 2rem); align-self: start; }
+.service-text p { margin-block: 1rem 1.25rem; color: var(--muted); }
+.service-text li { padding-block: .55rem; border-top: 1px solid var(--line); font-weight: 500; }
+.service-text .text-link { margin-top: 1rem; }
+.service-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem 1.75rem; }
+.card-wide { grid-column: 1 / -1; }
+
+.experience { display: grid; grid-template-columns: minmax(16rem, 1fr) minmax(0, 2.35fr); gap: 2.5rem clamp(2rem, 5vw, 5rem); padding-block: var(--band); }
+.experience-intro p { margin-top: 1.25rem; color: var(--muted); }
+.jobs > li { display: grid; grid-template-columns: 13rem 1fr; gap: .5rem 2rem; padding-block: 1.75rem; border-top: 1px solid var(--line); }
+.job-time { color: var(--muted); }
+.job-time span { display: block; }
+.jobs h3 { font-size: 1.375rem; }
+.job-title { margin-block: .25rem .75rem; font-weight: 600; }
+.jobs ul { max-width: 65ch; padding-left: 1.1rem; list-style: disc; color: var(--muted); }
+
+@media (max-width: 1000px) {
+  .opening { min-height: 0; }
+  .hero, .showcase, .service, .experience { grid-template-columns: minmax(0, 1fr); }
+  .service-text { position: static; }
+}
+@media (max-width: 640px) {
+  .stage { margin-inline: calc(var(--gutter) * -1); border-radius: 0; }
+  .service-cards { grid-template-columns: minmax(0, 1fr); }
+  .card-wide .card-media { aspect-ratio: 16 / 10; }
+  .jobs > li { grid-template-columns: 1fr; }
+  .job-time span { display: inline; margin-left: .75rem; }
+}

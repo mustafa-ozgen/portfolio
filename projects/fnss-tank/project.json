@@ -1,0 +1,63 @@
+{
+  "draft": false,
+  "featured": true,
+  "order": 20,
+  "category": "3d-pipeline",
+  "title": {
+    "en": "FNSS Tank Reference Modeling & Texturing",
+    "tr": "FNSS Tank Referans Modelleme & Texturing"
+  },
+  "subtitle": {
+    "en": "Defense Industry Digital Asset Pipeline",
+    "tr": "Savunma Sanayi Dijital Varlık Pipeline'ı"
+  },
+  "client": "FNSS",
+  "year": "",
+  "role": {
+    "tr": "",
+    "en": ""
+  },
+  "summary": {
+    "tr": "Bu proje, FNSS için yüksek kaliteli tank modeli oluşturmaya odaklanan kapsamlı bir savunma sanayi dijital varlık pipeline'ını gösteriyor. İş akışı, detaylı referans tabanlı modelleme, gelişmiş PBR texturing süreçleri ve mekanik sistem implementasyonunu içeriyor. Model, çoklu kamuflaj desenleri ve tam fonksiyonel mekanik bileşenler içeriyor, hem gerçek zamanlı oyun motorları hem de yüksek kaliteli render pipeline'ları için optimize edilmiş durumda. Proje, savunma sanayi uygulamaları için teknik varlık oluşturma, UV optimizasyonu ve materyal üretimi konularındaki uzmanlığı gösteriyor.",
+    "en": "This project demonstrates a comprehensive digital asset pipeline for defense industry applications, focusing on the creation of a high-fidelity tank model for FNSS. The workflow encompasses detailed reference-based modeling, advanced PBR texturing workflows, and mechanical system implementation. The model features multiple camouflage patterns and fully functional mechanical components, optimized for both real-time game engines and high-quality rendering pipelines. The project showcases expertise in technical asset creation, UV optimization, and material authoring for defense industry applications."
+  },
+  "tools": [
+    {
+      "name": "Cinema 4D",
+      "use": {
+        "tr": "Yüksek detaylı modelleme, mekanik rigging ve UV optimizasyonu",
+        "en": "High-poly modeling, mechanical rigging, and UV optimization"
+      }
+    },
+    {
+      "name": "Substance Painter",
+      "use": {
+        "tr": "PBR materyal iş akışları ve doku üretimi",
+        "en": "PBR material workflows and texture authoring"
+      }
+    },
+    {
+      "name": "Marmoset Toolbag",
+      "use": {
+        "tr": "Gerçek zamanlı önizleme ve materyal doğrulama",
+        "en": "Real-time preview and material validation"
+      }
+    },
+    {
+      "name": "Materialize",
+      "use": {
+        "tr": "Doku işleme ve optimizasyonu",
+        "en": "Texture processing and optimization"
+      }
+    },
+    {
+      "name": "Unity Engine",
+      "use": {
+        "tr": "Teknik implementasyon ve performans testi",
+        "en": "Technical implementation and performance testing"
+      }
+    }
+  ],
+  "link": "",
+  "captions": {}
+}

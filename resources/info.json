@@ -1,224 +1,237 @@
 {
-    "about": {
-        "tr": {
-            "description": "3D sanat, real-time teknoloji ve etkileşimli sistemlerin kesişiminde çalışan Senior 3D Artist & Technical Artist.<br /><br />Çalışmalar; Unity ve Unreal Engine, 3D asset üretimi, shader ve material sistemleri, VFX, animasyon, optimizasyon ve özel araç geliştirme alanlarını kapsıyor. Ayrıca embedded systems ve hardware-software integration konusunda deneyim bulunuyor.<br /><br />Projeler; oyunlar, VR, XR, interaktif kurulumlar, dijital sanat ve real-time 3D çalışmalarından oluşuyor.<br /><br />Çalışma alanlarım:<br />• Gerçek zamanlı 3D görselleştirme ve interaktif içerik üretimi<br />• Oyun motorları (Unity, Unreal Engine) üzerinde teknik sanatçılık<br />• Shader geliştirme ve materyal sistemleri optimizasyonu<br />• VFX & animasyon sistemleri tasarımı ve implementasyonu<br />• Gömülü sistemler ve mikrodenetleyici tabanlı donanım entegrasyonu<br />• Performans odaklı asset pipeline yönetimi.",
-          "experience": [
-            {
-              "company": "RigidPoly Fab",
-              "title": "Founder and Creative Director",
-              "period": "Mayıs 2024 – Halen",
-              "startDate": "2024-05-01",
-              "responsibilities": [
-               "Tasarım, 3D sanat ve kod aracılığıyla dijital deneyimler üreten bağımsız bir stüdyo.\nOyunlar, etkileşimli görseller ve yaratıcı araçlar geliştiriyorum; multidisipliner bir yaklaşımla çalışıyorum."
-              ]
-            },
-            {
-              "company": "RestPlay",
-              "title": "Motion Graphic Artist & Senior 3D Generalist",
-              "period": "Ekim 2022 – Halen",
-              "startDate": "2022-10-01",
-              "responsibilities": [
-                "3D realistik ve stilize görselleştirme",
-                "2D animasyon ve asset üretimi",
-                "Unity Engine tabanlı projelerde teknik sanatçılık",
-                "Shader geliştirme ve materyal sistemleri optimizasyonu",
-                "VFX & animasyon sistemleri tasarımı ve implementasyonu",
-                "Performans odaklı asset pipeline yönetimi"
-              ]
-            },
-            {
-              "company": "Reo-Tek",
-              "title": "Senior 3D Artist / Unity Technical Artist",
-              "period": "Ocak 2022 – Ekim 2022",
-              "responsibilities": [
-                "Gerçek zamanlı 3D içerik üretimi ve Unity entegrasyonu",
-                "Teknik sanatçılık ve asset pipeline yönetimi",
-                "Gömülü sistemler ve mikrodenetleyici tabanlı donanım entegrasyonu",
-                "Özel yazılım altyapıları tasarımı ve implementasyonu"
-              ]
-            },
-            {
-              "company": "RoofStacks",
-              "title": "Senior 3D Generalist",
-              "period": "Aralık 2021 – Ocak 2022",
-              "responsibilities": [
-                "3D varlık üretimi ve görselleştirme",
-                "Oyun odaklı içerik geliştirme",
-                "Asset optimizasyonu ve performans iyileştirmeleri"
-              ]
-            },
-            {
-              "company": "GoArt Worlds",
-              "title": "Senior 3D Generalist",
-              "period": "Aralık 2021 – Ocak 2022",
-              "responsibilities": [
-                "Gerçek zamanlı dijital dünya üretimi",
-                "3D genel içerik geliştirme süreçleri",
-                "Performans odaklı asset yönetimi"
-              ]
-            },
-            {
-              "company": "Reo-Tek",
-              "title": "3D Artist, Embedded Software Developer, Elektrik-Elektronik Teknikeri",
-              "period": "Temmuz 2019 – Aralık 2021",
-              "responsibilities": [
-                "3D modelleme ve görselleştirme",
-                "Gömülü sistem yazılımları geliştirme",
-                "Elektronik donanım tasarımı ve implementasyonu",
-                "Donanım-yazılım entegrasyonu ve optimizasyonu"
-              ]
-            }
-          ]
-        },
-        "en": {
-            "description": "Senior 3D Artist & Technical Artist working at the intersection of 3D art, real-time technology, and interactive systems.<br /><br />Work spans Unity and Unreal Engine, 3D asset production, shaders and materials, VFX, animation, optimization, and custom tools, with a background in embedded systems and hardware-software integration.<br /><br />Projects cover games, VR, XR, interactive installations, digital art, and real-time 3D.<br /><br />Areas of expertise:<br />• Real-time 3D visualization and interactive content development<br />• Technical art for game engines (Unity, Unreal Engine)<br />• Shader development and material systems optimization<br />• VFX & animation systems design and implementation<br />• Embedded systems and microcontroller-based hardware integration<br />• Performance-focused asset pipeline management.",
-          "experience": [
-            {
-              "company": "RigidPoly Fab",
-              "title": "Founder and Creative Director",
-              "period": "May 2024 – Present",
-              "startDate": "2024-05-01",
-              "responsibilities": [
-                "An independent studio focused on crafting digital experiences through design, 3D art, and code.\nBuilding games, interactive visuals, and creative tools with a multidisciplinary mindset."
-              ]
-            },
-            {
-              "company": "RestPlay",
-              "title": "Motion Graphic Artist & Senior 3D Generalist",
-              "period": "October 2022 – Present",
-              "startDate": "2022-10-01",
-              "responsibilities": [
-                "3D realistic and stylized visualization",
-                "2D animation and asset production",
-                "Technical artistry for Unity Engine projects",
-                "Shader development and material systems optimization",
-                "VFX & animation systems design and implementation",
-                "Performance-focused asset pipeline management"
-              ]
-            },
-            {
-              "company": "Reo-Tek",
-              "title": "Senior 3D Artist / Unity Technical Artist",
-              "period": "January 2022 – October 2022",
-              "responsibilities": [
-                "Real-time 3D content production and Unity integration",
-                "Technical artistry and asset pipeline management",
-                "Embedded systems and microcontroller-based hardware integration",
-                "Custom software infrastructure design and implementation"
-              ]
-            },
-            {
-              "company": "RoofStacks",
-              "title": "Senior 3D Generalist",
-              "period": "December 2021 – January 2022",
-              "responsibilities": [
-                "3D asset creation and visualization",
-                "Game-oriented content development",
-                "Asset optimization and performance improvements"
-              ]
-            },
-            {
-              "company": "GoArt Worlds",
-              "title": "Senior 3D Generalist",
-              "period": "December 2021 – January 2022",
-              "responsibilities": [
-                "Real-time digital world production",
-                "General 3D content development processes",
-                "Performance-focused asset management"
-              ]
-            },
-            {
-              "company": "Reo-Tek",
-              "title": "3D Artist, Embedded Software Developer, Electrical & Electronics Technician",
-              "period": "July 2019 – December 2021",
-              "responsibilities": [
-                "3D modeling and visualization",
-                "Embedded systems software development",
-                "Electronic hardware design and implementation",
-                "Hardware-software integration and optimization"
-              ]
-            }
-          ]
-        }
+  "name": "Mustafa Özgen",
+  "role": {
+    "tr": "Founder & Creative Director · Senior 3D & Technical Artist",
+    "en": "Founder & Creative Director · Senior 3D & Technical Artist"
+  },
+  "headline": {
+    "tr": "3D sanatı, yazılımı ve elektroniği etkileşimli deneyimlere dönüştürüyorum.",
+    "en": "I turn 3D art, software and electronics into interactive experiences."
+  },
+  "intro": {
+    "tr": "RigidPoly Fab'ın kurucusu; gerçek zamanlı 3D, Unity, Unreal Engine ve etkileşimli medya alanlarında çalışan Senior 3D Artist & Technical Artist.",
+    "en": "Founder of RigidPoly Fab and Senior 3D Artist & Technical Artist working across real-time 3D, Unity, Unreal Engine, and interactive media."
+  },
+  "about": {
+    "tr": [
+      "3D asset üretimi, shader ve materyal geliştirme, VFX, animasyon, optimizasyon ve teknik sanat pipeline'ları üzerine çalışıyorum. Gömülü sistemler ile donanım-yazılım entegrasyonu altyapısına sahibim; işlerim oyun, VR, XR ve etkileşimli kurulumları kapsıyor.",
+      "RigidPoly Fab'ın kurucusuyum. Bağımsız olarak geliştirilip Steam'de yayınlanan Marble Odyssey: Sandbox'ın tek geliştiricisiyim."
+    ],
+    "en": [
+      "My experience includes 3D asset production, shader and material development, VFX, animation, optimization, and technical art pipelines. I have a background in embedded systems and hardware-software integration, with work spanning games, VR, XR, and interactive installations.",
+      "I am the founder of RigidPoly Fab and the solo developer of Marble Odyssey: Sandbox, an independently developed and published Steam game."
+    ]
+  },
+  "experience": [
+    {
+      "company": "RigidPoly Fab",
+      "title": "Founder & Creative Director",
+      "period": {
+        "tr": "Mayıs 2024 – Halen",
+        "en": "May 2024 – Present"
+      },
+      "startDate": "2024-05-01",
+      "details": {
+        "tr": [
+          "Tasarım, 3D sanat ve kod aracılığıyla dijital deneyimler üreten bağımsız bir stüdyo.",
+          "Oyunlar, etkileşimli görseller ve yaratıcı araçlar geliştiriyorum; multidisipliner bir yaklaşımla çalışıyorum."
+        ],
+        "en": [
+          "An independent studio focused on crafting digital experiences through design, 3D art, and code.",
+          "Building games, interactive visuals, and creative tools with a multidisciplinary mindset."
+        ]
+      }
     },
-    "contact": {
-        "business": {
-            "email": "mustafaozgen91@gmail.com",
-            "titles": {
-                "tr": "İş Teklifleri ve Sponsorluk",
-                "en": "Business Inquiries & Sponsorship"
-            }
-        },
-        "social": {
-            "titles": {
-                "tr": "Sosyal Medya - İçerikler",
-                "en": "Social Media - Contents"
-            },
-            "links": [
-                {
-                    "name": "LinkedIn",
-                    "url": "https://www.linkedin.com/in/mustafa-ozgen/",
-                    "icon": "linkedin"
-                },
-                {
-                    "name": "Sketchfab",
-                    "url": "https://sketchfab.com/mustafaozgen",
-                    "icon": "sketchfab"
-                },
-                {
-                    "name": "ArtStation",
-                    "url": "https://mustafaozgen.artstation.com/",
-                    "icon": "artstation"
-                },
-                {
-                    "name": "YouTube",
-                    "url": "https://www.youtube.com/c/MustafaÖzgen",
-                    "icon": "youtube"
-                }
-            ]
-        },
-        "company": {
-            "title": {
-                "tr": "RigidPoly Fab - Sosyal Medya",
-                "en": "RigidPoly Fab - Social Media"
-            },
-            "links": [
-                {
-                    "name": "Website",
-                    "url": "https://rigidpoly.com/",
-                    "icon": "globe"
-                },
-                {
-                    "name": "LinkedIn",
-                    "url": "https://www.linkedin.com/company/rigidpolyfab",
-                    "icon": "linkedin"
-                },
-                {
-                    "name": "YouTube",
-                    "url": "https://www.youtube.com/@RigidPolyFab",
-                    "icon": "youtube"
-                },
-                {
-                    "name": "X",
-                    "url": "https://x.com/rigidpolyfab",
-                    "icon": "x"
-                },
-                {
-                    "name": "Instagram",
-                    "url": "https://www.instagram.com/rigidpolyfab/",
-                    "icon": "instagram"
-                },
-                {
-                    "name": "Discord",
-                    "url": "https://discord.gg/HvVZfpGMCu",
-                    "icon": "discord"
-                },
-                {
-                    "name": "Email",
-                    "url": "mailto:hello@rigidpoly.com",
-                    "icon": "envelope"
-                }
-            ]
-        }
+    {
+      "company": "RestPlay",
+      "title": "Unity Technical Artist & Senior 3D Generalist",
+      "period": {
+        "tr": "Ekim 2022 – Halen",
+        "en": "October 2022 – Present"
+      },
+      "startDate": "2022-10-01",
+      "details": {
+        "tr": [
+          "3D realistik ve stilize görselleştirme",
+          "2D animasyon ve asset üretimi",
+          "Unity Engine tabanlı projelerde teknik sanatçılık",
+          "Shader geliştirme ve materyal sistemleri optimizasyonu",
+          "VFX & animasyon sistemleri tasarımı ve implementasyonu",
+          "Performans odaklı asset pipeline yönetimi"
+        ],
+        "en": [
+          "3D realistic and stylized visualization",
+          "2D animation and asset production",
+          "Technical artistry for Unity Engine projects",
+          "Shader development and material systems optimization",
+          "VFX & animation systems design and implementation",
+          "Performance-focused asset pipeline management"
+        ]
+      }
+    },
+    {
+      "company": "Reo-tek",
+      "title": "Unity Technical Artist & Senior 3D Generalist",
+      "period": {
+        "tr": "Ocak 2022 – Ekim 2022",
+        "en": "January 2022 – October 2022"
+      },
+      "details": {
+        "tr": [
+          "Gerçek zamanlı 3D içerik üretimi ve Unity entegrasyonu",
+          "Teknik sanatçılık ve asset pipeline yönetimi",
+          "Gömülü sistemler ve mikrodenetleyici tabanlı donanım entegrasyonu",
+          "Özel yazılım altyapıları tasarımı ve implementasyonu"
+        ],
+        "en": [
+          "Real-time 3D content production and Unity integration",
+          "Technical artistry and asset pipeline management",
+          "Embedded systems and microcontroller-based hardware integration",
+          "Custom software infrastructure design and implementation"
+        ]
+      }
+    },
+    {
+      "company": "RoofStacks",
+      "title": "Senior 3D Generalist",
+      "period": {
+        "tr": "Aralık 2021 – Ocak 2022",
+        "en": "December 2021 – January 2022"
+      },
+      "details": {
+        "tr": [
+          "3D varlık üretimi ve görselleştirme",
+          "Oyun odaklı içerik geliştirme",
+          "Asset optimizasyonu ve performans iyileştirmeleri"
+        ],
+        "en": [
+          "3D asset creation and visualization",
+          "Game-oriented content development",
+          "Asset optimization and performance improvements"
+        ]
+      }
+    },
+    {
+      "company": "GoArt",
+      "title": "Senior 3D Generalist",
+      "period": {
+        "tr": "Aralık 2021 – Ocak 2022",
+        "en": "December 2021 – January 2022"
+      },
+      "details": {
+        "tr": [
+          "Gerçek zamanlı dijital dünya üretimi",
+          "3D genel içerik geliştirme süreçleri",
+          "Performans odaklı asset yönetimi"
+        ],
+        "en": [
+          "Real-time digital world production",
+          "General 3D content development processes",
+          "Performance-focused asset management"
+        ]
+      }
+    },
+    {
+      "company": "Reo-tek",
+      "title": "3D Artist & Embedded Systems Developer",
+      "period": {
+        "tr": "Temmuz 2019 – Aralık 2021",
+        "en": "July 2019 – December 2021"
+      },
+      "details": {
+        "tr": [
+          "3D modelleme ve görselleştirme",
+          "Gömülü sistem yazılımları geliştirme",
+          "Elektronik donanım tasarımı ve implementasyonu",
+          "Donanım-yazılım entegrasyonu ve optimizasyonu"
+        ],
+        "en": [
+          "3D modeling and visualization",
+          "Embedded systems software development",
+          "Electronic hardware design and implementation",
+          "Hardware-software integration and optimization"
+        ]
+      }
     }
-} 
+  ],
+  "contact": {
+    "business": {
+      "email": "mustafaozgen91@gmail.com",
+      "titles": {
+        "tr": "İş Teklifleri ve Sponsorluk",
+        "en": "Business Inquiries & Sponsorship"
+      }
+    },
+    "social": {
+      "titles": {
+        "tr": "Sosyal Medya - İçerikler",
+        "en": "Social Media - Contents"
+      },
+      "links": [
+        {
+          "name": "LinkedIn",
+          "url": "https://www.linkedin.com/in/mustafa-ozgen/",
+          "icon": "linkedin"
+        },
+        {
+          "name": "Sketchfab",
+          "url": "https://sketchfab.com/mustafaozgen",
+          "icon": "sketchfab"
+        },
+        {
+          "name": "ArtStation",
+          "url": "https://mustafaozgen.artstation.com/",
+          "icon": "artstation"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/c/MustafaÖzgen",
+          "icon": "youtube"
+        }
+      ]
+    },
+    "company": {
+      "title": {
+        "tr": "RigidPoly Fab - Sosyal Medya",
+        "en": "RigidPoly Fab - Social Media"
+      },
+      "links": [
+        {
+          "name": "Website",
+          "url": "https://rigidpoly.com/",
+          "icon": "globe"
+        },
+        {
+          "name": "LinkedIn",
+          "url": "https://www.linkedin.com/company/rigidpolyfab",
+          "icon": "linkedin"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://www.youtube.com/@RigidPolyFab",
+          "icon": "youtube"
+        },
+        {
+          "name": "X",
+          "url": "https://x.com/rigidpolyfab",
+          "icon": "x"
+        },
+        {
+          "name": "Instagram",
+          "url": "https://www.instagram.com/rigidpolyfab/",
+          "icon": "instagram"
+        },
+        {
+          "name": "Discord",
+          "url": "https://discord.gg/HvVZfpGMCu",
+          "icon": "discord"
+        },
+        {
+          "name": "Email",
+          "url": "mailto:hello@rigidpoly.com",
+          "icon": "envelope"
+        }
+      ]
+    }
+  }
+}

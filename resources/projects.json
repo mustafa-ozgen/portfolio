@@ -1,313 +1,797 @@
 {
-    "categories": {
-        "museum": {
-            "en": "Museum Applications",
-            "tr": "Müze Uygulamaları"
+  "projects": [
+    {
+      "slug": "yesilcam-telefonda",
+      "category": "museum",
+      "group": "experiences",
+      "featured": true,
+      "order": 10,
+      "title": {
+        "en": "Yeşilçam on the Line",
+        "tr": "Yeşilçam Telefonda"
+      },
+      "subtitle": {
+        "tr": "Etkileşimli Kurulum",
+        "en": "Interactive Installation"
+      },
+      "client": {
+        "tr": "İstanbul Sinema Müzesi",
+        "en": "Istanbul Cinema Museum"
+      },
+      "year": "",
+      "tools": [
+        {
+          "tr": "Raspberry Pi ve Raspbian OS",
+          "en": "Raspberry Pi and Raspbian OS"
         },
-        "interactive": {
-            "en": "Interactive Applications",
-            "tr": "Etkileşimli Uygulamalar"
+        {
+          "tr": "Python ile gömülü sistem yazılımı",
+          "en": "Embedded system software with Python"
         },
-        "digital-art": {
-            "en": "Digital Art & Animation",
-            "tr": "Dijital Sanat & Animasyon"
-        },
-        "game": {
-            "en": "Game Development",
-            "tr": "Oyun Geliştirme"
-        },
-        "3d-pipeline": {
-            "en": "3D Pipeline & Tools",
-            "tr": "3D Pipeline & Araçlar"
-        },
-        "virtual-reality": {
-            "en": "Virtual & Augmented Reality",
-            "tr": "Sanal & Artırılmış Gerçeklik"
+        {
+          "tr": "Sensör entegrasyonu ve donanım kontrolü",
+          "en": "Sensor integration and hardware control"
         }
+      ],
+      "cover": [
+        {
+          "file": "thumbnail-webp-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "thumbnail-webp-1280.webp",
+          "w": 1280,
+          "h": 720
+        }
+      ],
+      "focus": "50% 50%",
+      "preview": "preview.mp4"
     },
-    "projects": [
+    {
+      "slug": "fnss-tank",
+      "category": "3d-pipeline",
+      "group": "visuals",
+      "featured": true,
+      "order": 20,
+      "title": {
+        "en": "FNSS Tank Reference Modeling & Texturing",
+        "tr": "FNSS Tank Referans Modelleme & Texturing"
+      },
+      "subtitle": {
+        "en": "Defense Industry Digital Asset Pipeline",
+        "tr": "Savunma Sanayi Dijital Varlık Pipeline'ı"
+      },
+      "client": "FNSS",
+      "year": "",
+      "tools": [
+        "Cinema 4D",
+        "Substance Painter",
+        "Marmoset Toolbag",
+        "Materialize",
+        "Unity Engine"
+      ],
+      "cover": [
         {
-            "category": "game",
-            "folder": "idle-energy-master",
-            "title": {
-                "en": "Idle Energy Master",
-                "tr": "Idle Energy Master"
-            },
-            "subtitle": {
-                "en": "Mobile Game",
-                "tr": "Mobil Oyun"
-            },
-            "description": {
-                "en": "Idle Energy Master is a casual mobile game where players collect coins to develop wind turbines, solar panels, and nuclear plants. The game features a day-night cycle, allowing players to expand their area and unlock new platforms to increase earnings. This fun, relaxing, and stylized idle game offers an engaging experience for players looking to manage resources and grow their energy empire.\n\nSoftware and applications used:\n• Unity Engine (Custom systems with C#)\n• Cinema 4D (3D modeling and animation)\n• Substance Painter (PBR material design)\n• Audacity (Sound design and optimization)\n• Octane Render (Photorealistic rendering)\n• Figma (UI/UX design)",
-                "tr": "Idle Energy Master, casual bir mobil oyun olup, oyuncular rüzgar türbinleri, güneş panelleri ve nükleer santralleri geliştirmek için coin toplar. Oyun, gece-gündüz döngüsü ile oyuncuların alanlarını genişletmelerine ve yeni platformlar açarak kazançlarını artırmalarına olanak tanır. Bu eğlenceli, sakin ve stilize idle oyun, kaynakları yönetmek ve enerji imparatorluklarını büyütmek isteyen oyuncular için etkileyici bir deneyim sunar.\n\nKullanılan yazılım ve uygulamalar:\n• Unity Engine (C# ile özel sistemler)\n• Cinema 4D (3D modelleme ve animasyon)\n• Substance Painter (PBR materyal tasarımı)\n• Audacity (Ses tasarımı ve optimizasyonu)\n• Octane Render (Fotorealistik render)\n• Figma (UI/UX tasarımı)"
-            },
-            "media": ["1.gif", "2.webp", "3.mp4"],
-            "link": "https://youtu.be/12TehWtX1kw"
+          "file": "thumbnail-webp-640.webp",
+          "w": 640,
+          "h": 360
         },
         {
-            "category": "game",
-            "folder": "carboy-loop",
-            "title": {
-                "en": "Carboy Loop",
-                "tr": "Carboy Loop"
-            },
-            "subtitle": {
-                "en": "Mobile Game",
-                "tr": "Mobil Oyun"
-            },
-            "description": {
-                "tr": "Carboy Loop, geliştirmiş olduğum özgün bir hibrit-kasual mobil oyun projesidir. Oyuncuları eğlenceli ve bağımlılık yapıcı bir deneyime davet eden bu proje, modern mobil oyun tasarım prensiplerini başarıyla uygulamaktadır. Optimize edilmiş performans ve akıcı oynanış deneyimi, Unity'nin güçlü fizik motoru ve özel shader sistemleri ile desteklenmektedir.\n\nKullanılan yazılım ve uygulamalar:\n• Unity Engine (C# ile özel sistemler)\n• Cinema 4D (3D modeling and animation)\n• Substance Painter (PBR material design)\n• Audacity (Sound design and optimization)",
-                "en": "Carboy Loop is an original hybrid-casual mobile game project that I developed. This project successfully implements modern mobile game design principles, inviting players to an entertaining and addictive experience. Optimized performance and smooth gameplay are supported by Unity's powerful physics engine and custom shader systems.\n\nSoftware and applications used:\n• Unity Engine (Custom systems with C#)\n• Cinema 4D (3D modeling and animation)\n• Substance Painter (PBR material design)\n• Audacity (Sound design and optimization)"
-            },
-            "media": ["1.gif", "2.webp", "3.mp4"],
-            "link": ""
-        },
-        {
-            "category": "interactive",
-            "folder": "gobeklitepe-gathering",
-            "title": {
-                "en": "Gobeklitepe - The Gathering",
-                "tr": "Göbeklitepe - Toplanış"
-            },
-            "subtitle": {
-                "en": "Cer Modern",
-                "tr": "Cer Modern"
-            },
-            "description": {
-                "tr": "Bu interaktif kurulum, Göbeklitepe'nin dairesel alanlarındaki 12 taştan esinlenerek tasarlanmış platformları içeriyor. Her platformda, ziyaretçilerin ellerini yerleştirebileceği özel oyuklar bulunuyor. Ziyaretçiler ellerini bu oyuklara yerleştirdiğinde, sensörler aracılığıyla algılanan hareketler, mikrodenetleyici üzerinden sisteme aktarılarak 360 derece projeksiyon alanında görsel bir deneyime dönüşüyor. Bu sistem, günümüz insanı ile Göbeklitepe insanları arasında interaktif bir köprü kuruyor.\n\nKullanılan yazılım ve uygulamalar:\n• Arduino ve LDR sensör ağı\n• Serial port üzerinden gerçek zamanlı veri iletişimi",
-                "en": "This interactive installation features platforms inspired by the 12 stones in Göbeklitepe's circular areas. Each platform contains specially designed cavities for visitors to place their hands. When visitors place their hands in these cavities, movements detected through sensors are transmitted via microcontroller to create a visual experience in the 360-degree projection area. This system builds an interactive bridge between modern humans and the people of Göbeklitepe.\n\nSoftware and applications used:\n• Arduino and LDR sensor network\n• Real-time data communication via serial port"
-            },
-            "media": ["1.gif", "2.webp", "3.mp4"],
-            "link": "https://en.reo-tek.com/gobeklitepe-the-gathering-sergisi"
-        },        {
-            "category": "museum",
-            "folder": "yesilcam-telefonda",
-            "title": {
-                "en": "Yeşilçam on the Line",
-                "tr": "Yeşilçam Telefonda"
-            },
-            "subtitle": {
-                "en": "Istanbul Cinema Museum",
-                "tr": "İstanbul Sinema Müzesi"
-            },
-            "description": {
-                "tr": "İstanbul Sinema Müzesi için tasarlanan bu etkileşimli deneyim, klasik Türk sinemasının telefon sahnelerini canlandırıyor. Ziyaretçiler, retro telefon ahizesini kaldırdıklarında, ekranda oynayan sahnedeki oyuncunun sesi gerçek zamanlı olarak ahizeden duyuluyor. 20 farklı filmden seçilen sahneler, her etkileşimde rastgele olarak oynatılıyor.\n\nKullanılan yazılım ve uygulamalar:\n• Raspberry Pi ve Raspbian OS\n• Python ile gömülü sistem yazılımı\n• Sensör entegrasyonu ve donanım kontrolü",
-                "en": "This interactive experience for the Istanbul Cinema Museum brings to life phone scenes from classic Turkish cinema. When visitors lift the retro phone handset, the actor's voice from the scene playing on screen is heard in real-time through the handset. Scenes from 20 different films play randomly with each interaction.\n\nSoftware and applications used:\n• Raspberry Pi and Raspbian OS\n• Embedded system software with Python\n• Sensor integration and hardware control"
-            },
-            "media": ["1.gif", "2.webp", "3.mp4"],
-            "link": "https://en.reo-tek.com/yesilcam-telefonda"
-        },        {
-            "category": "museum",
-            "folder": "kameradan-hikayeye",
-            "title": {
-                "en": "From Camera to Story",
-                "tr": "Kameradan Hikayeye"
-            },
-            "subtitle": {
-                "en": "Istanbul Cinema Museum",
-                "tr": "İstanbul Sinema Müzesi"
-            },
-            "description": {
-                "tr": "İstanbul Sinema Müzesi'nde sergilenen bu interaktif kurulum, sinema tarihine yön veren dört ikonik kamerayı keşfediyor. Bell & Howell, Pathe, Super 8 ve Arriflex kameralarının teknik özellikleri, kamera arkası görüntüler ve dönem bilgileri, dokunmatik ekranlarda sunuluyor. Holosonics teknolojisi ile çalışan noktasal hoparlörler, sesli anlatımı sadece ünitenin önünde duyulabilir kılıyor.\n\nKullanılan yazılım ve uygulamalar:\n• JavaScript tabanlı interaktif frameworkler\n• Dokunmatik ekran sistemleri\n• Holosonics Audio Spotlight\n• Medya senkronizasyon yazılımları",
-                "en": "This interactive installation at the Istanbul Cinema Museum explores four iconic cameras that shaped cinema history. Technical specifications, behind-the-scenes footage, and historical context of Bell & Howell, Pathe, Super 8, and Arriflex cameras are presented on touchscreens. Using Holosonics directional speakers, audio narration is only audible directly in front of each unit.\n\nSoftware and applications used:\n• JavaScript-based interactive frameworks\n• Touchscreen systems\n• Holosonics Audio Spotlight\n• Media synchronization software"
-            },
-            "media": ["1.gif", "2.webp", "3.mp4"],
-            "link": "https://en.reo-tek.com/kameradan-hikayeye"
-        },        {
-            "category": "interactive",
-            "folder": "karanligi-aydinlat",
-            "title": {
-                "en": "Light the Dark",
-                "tr": "Karanlığı Aydınlat"
-            },
-            "subtitle": {
-                "en": "UN Women",
-                "tr": "UN Women"
-            },
-            "description": {
-                "tr": "Bu yerleştirme, toplumsal şiddet olaylarını ve etkilerini ele alan interaktif bir deneyim sunuyor. Ziyaretçiler, masumiyeti temsil eden ışık halkalarının altından geçerken, şiddet mağdurlarının anılarına tanıklık ediyor. Arkadan gelen ziyaretçilerin gölgeleri, masumiyet kavramını sorgulatan bir boyut katıyor.\n\nKullanılan yazılım ve uygulamalar:\n• Mikrodenetleyici ve C++ yazılımı\n• PCB üzerinde güç yönetimi\n• Sensör ve LED kontrol sistemleri",
-                "en": "This installation offers an interactive experience addressing social violence and its effects. As visitors walk beneath rings of light symbolizing innocence, they witness the memories of violence victims. The shadows of approaching visitors add a dimension that questions the concept of innocence.\n\nSoftware and applications used:\n• Microcontroller and C++ software\n• Power management on PCB\n• Sensor and LED control systems"
-            },
-            "media": ["1.gif", "2.webp", "3.mp4"],
-            "link": "https://eca.unwomen.org/en/news/stories/2019/11/un-women-urges-to-light-the-dark"
-        },        {
-            "category": "virtual-reality",
-            "folder": "tedas-digital-workshop",
-            "title": {
-                "en": "TEDAŞ Digital Workshop",
-                "tr": "TEDAŞ Dijital Atölye"
-            },
-            "subtitle": {
-                "en": "AR/VR Training Platform",
-                "tr": "AR/VR Eğitim Platformu"
-            },
-            "description": {
-                "en": "As the lead 3D artist and technical director for TEDAŞ's digital training platform, I spearheaded the development of high-fidelity 3D assets and interactive educational content. My technical expertise in PBR texturing and material creation enabled the production of photorealistic workshop environments. I implemented advanced lighting techniques through light baking and environment design, ensuring optimal performance across AR/VR and tablet platforms. The project's success was largely driven by my implementation of custom animation systems and optimization strategies in Unity Engine, resulting in a seamless and immersive training experience.\n\nTechnical implementation and tools:\n• Cinema 4D (High-poly modeling and UV optimization)\n• Substance Painter (Custom PBR material workflows)\n• Photoshop (Texture atlas creation and optimization)\n• GIMP (Additional texture processing)\n• Unity Engine (Custom shader development and optimization)",
-                "tr": "TEDAŞ'ın dijital eğitim platformunda baş 3D sanatçı ve teknik direktör olarak, yüksek kaliteli 3D varlıkların ve interaktif eğitim içeriklerinin geliştirilmesine öncülük ettim. PBR texturing ve materyal oluşturma konusundaki teknik uzmanlığım, fotorealistik atölye ortamlarının üretilmesini sağladı. Light baking ve environment design tekniklerini kullanarak gelişmiş aydınlatma sistemleri uyguladım, böylece AR/VR ve tablet platformlarında optimum performans elde edildi. Unity Engine'de özel animasyon sistemleri ve optimizasyon stratejileri geliştirerek, kesintisiz ve sürükleyici bir eğitim deneyimi oluşturdum.\n\nTeknik uygulama ve araçlar:\n• Cinema 4D (Yüksek detaylı modelleme ve UV optimizasyonu)\n• Substance Painter (Özel PBR materyal iş akışları)\n• Photoshop (Texture atlas oluşturma ve optimizasyonu)\n• GIMP (Ek doku işleme)\n• Unity Engine (Özel shader geliştirme ve optimizasyon)"
-            },
-            "media": ["1.gif", "2.webp", "3.mp4"],
-            "link": "https://www.youtube.com/watch?v=G4m1dRfdEDI"
-        },         {
-            "category": "digital-art",
-            "folder": "hybrid-reality",
-            "title": {
-              "en": "Hybrid Reality",
-              "tr": "Hibrit Gerçeklik"
-            },
-            "subtitle": {
-              "en": "Real-Time & Offline Rendering Experiments",
-              "tr": "Gerçek Zamanlı ve Statik Render Deneyleri"
-            },
-            "description": {
-              "en": "Hybrid Reality is a project that reconstructs physically complex or hazardous real-world setups in virtual environments, visualized through both real-time game engines and offline rendering pipelines. It combines modeling, physics simulation, animation, and rendering workflows to deliver cinematic and interactive outputs. Designed for educational content, experimental studies, or social media purposes, the project blends realism with technical artistry, offering an interdisciplinary approach to digital scene creation.\n\nSoftware and applications used:\n• Unity / Unreal Engine (Real-time simulation and rendering)\n• Cinema 4D (3D modeling and animation)\n• Substance Painter (PBR texture design)\n• Octane Render (Photorealistic offline rendering)\n• GIMP (Texture editing and post-production)",
-              "tr": "Hibrit Gerçeklik, fiziksel olarak karmaşık veya tehlikeli sahne kurulumlarını sanal ortama taşıyarak, hem gerçek zamanlı oyun motorları hem de offline render araçlarıyla yeniden görselleştiren bir projedir. Bu çalışma, sinematik ve etkileşimli çıktılar üretmek amacıyla modelleme, fizik simülasyonu, animasyon ve render tekniklerini bütüncül bir yapıda bir araya getirir. Eğitim içerikleri, deneysel çalışmalar veya sosyal medya platformları için gerçekçiliği teknik estetikle harmanlayan bu proje, dijital sahne üretiminde disiplinler arası bir yaklaşım sunar.\n\nKullanılan yazılım ve uygulamalar:\n• Unity / Unreal Engine (Gerçek zamanlı simülasyon ve render)\n• Cinema 4D (3D modelleme ve animasyon)\n• Substance Painter (PBR doku tasarımı)\n• Octane Render (Fotogerçekçi offline render)\n• GIMP (Doku düzenleme ve post-prodüksiyon)"
-            },
-            "media": ["1.gif", "2.webp", "3.mp4"],
-            "link": "https://youtu.be/8Hd67fySYJI"
-          },
-          {
-            "category": "digital-art",
-            "folder": "pixar-intro",
-            "title": {
-                "en": "Pixar Intro",
-                "tr": "Pixar Intro"
-            },
-            "subtitle": {
-                "en": "Interactive 3D Scene Recreation",
-                "tr": "İnteraktif 3D Sahne"
-            },
-            "description": {
-                "en": "This project recreates the Pixar intro scene in a game engine, allowing for interactive manipulation of time, FPS, lighting, and physical environment. It demonstrates how to use Unity Engine to create a dynamic and engaging experience, enabling users to explore various aspects of the scene in real-time.\n\nSoftware and applications used:\n• Unity Engine (Transform library, SRP/URP/HDRP)\n• Cinema 4D (3D modeling and UV mapping)\n• Substance Painter (PBR material design)",
-                "tr": "Bu proje, Pixar intro sahnesini bir oyun motorunda yeniden yapılandırır ve zaman, FPS, ışıklandırma ve fiziksel ortam üzerinde interaktif müdahale imkanı sunar. Unity Engine kullanarak dinamik ve etkileyici bir deneyim oluşturma yöntemlerini gösterir, kullanıcıların sahnenin çeşitli yönlerini gerçek zamanlı olarak keşfetmesine olanak tanır.\n\nKullanılan yazılım ve uygulamalar:\n• Unity Engine (Transform kütüphanesi, SRP/URP/HDRP)\n• Cinema 4D (3D modelleme ve UV haritalama)\n• Substance Painter (PBR materyal tasarımı)"
-            },
-            "media": ["1.gif", "2.webp", "3.mp4"],
-            "link": ""
-        },
-        {
-            "category": "digital-art",
-            "folder": "dance-showreel",
-            "title": {
-                "en": "Dance Showreel",
-                "tr": "Dans Showreel"
-            },
-            "subtitle": {
-                "en": "Motion Graphics & Character Animation",
-                "tr": "Motion Graphics & Karakter Animasyonu"
-            },
-            "description": {
-                "tr": "Bu proje, 3D karakter animasyonu ve motion graphics tekniklerini bir araya getiren yenilikçi bir dans gösterisi sunuyor. Cinema 4D'de oluşturulan humanoid karakterler, Mixamo'dan alınan temel rig yapısı üzerine özel motion teknikleri uygulanarak canlandırılıyor. Her karakter, seçilen müzik ritmine uygun olarak farklı dans stillerini sergiliyor ve Cinema 4D'nin gelişmiş animasyon araçları kullanılarak her sekans, özgün sanat tarzlarını yansıtacak şekilde tasarlanıyor. Octane Render ile gerçekleştirilen yüksek kaliteli render işlemleri, projeye sinematik bir derinlik katıyor.\n\nKullanılan yazılım ve uygulamalar:\n• Cinema 4D (Karakter modelleme, motion teknikleri ve animasyon)\n• Mixamo (Temel karakter rig yapısı)\n• Octane Render (Fotorealistik render ve ışıklandırma)",
-                "en": "This project presents an innovative dance showcase that combines 3D character animation and motion graphics techniques. Humanoid characters created in Cinema 4D are animated using custom motion techniques applied to the base rig structure from Mixamo. Each character performs various dance styles synchronized with the selected music rhythm, with each sequence designed using Cinema 4D's advanced animation tools to reflect unique artistic styles. High-quality rendering with Octane Render adds cinematic depth to the project.\n\nSoftware and applications used:\n• Cinema 4D (Character modeling, motion techniques and animation)\n• Mixamo (Base character rig structure)\n• Octane Render (Photorealistic rendering and lighting)"
-            },
-            "media": ["1.gif", "2.webp", "3.mp4"],
-            "link": "https://youtu.be/HqiBT2eZFhE"
-        },
-        {
-            "category": "digital-art",
-            "folder": "motioncapture-toart",
-            "title": {
-                "en": "Motion Capture to Art",
-                "tr": "Motion Capture to Art"
-            },
-            "subtitle": {
-                "en": "Real-Time Motion Capture & Visual Art",
-                "tr": "Gerçek Zamanlı Motion Capture & Görsel Sanat"
-            },
-            "description": {
-                "tr": "Bu proje, gerçek dansçıların hareket verilerini kullanarak sanal ortamda sanatsal ve soyut bir deneyim sunuyor. Motion capture verileri, TouchDesigner üzerinden gerçek zamanlı olarak görselleştirilebiliyor ve kamera görüntüsünden pose algılama teknolojisi ile 2D görüntüden 3D ortama anlık insan pozisyonu aktarımı yapılabiliyor. Her sekans, ham insan hareketini büyüleyici görsel sanata dönüştürüyor ve motion graph teknikleri ile ifade edici dijital koreografiyi harmanlıyor. Cinema 4D'nin gelişmiş animasyon araçları kullanılarak her sahne, özgün sanat tarzlarını yansıtacak şekilde tasarlanıyor.\n\nKullanılan yazılım ve uygulamalar:\n• TouchDesigner (Gerçek zamanlı görselleştirme ve interaktif sistemler)\n• Cinema 4D (Karakter modelleme ve motion teknikleri)\n• Motion Capture ve Pose Estimation sistemleri\n• Octane Render (Fotorealistik render ve ışıklandırma)\n• Python (Veri işleme ve analiz)",
-                "en": "This project presents an artistic and abstract experience using real dancer motion data in a virtual environment. The motion capture data can be visualized in real-time through TouchDesigner, and human poses can be transferred from 2D camera feed to 3D space using pose estimation technology. Each sequence transforms raw human movement into captivating visual art, blending motion graph techniques with expressive digital choreography. Using Cinema 4D's advanced animation tools, each scene is designed to reflect unique artistic styles.\n\nSoftware and applications used:\n• TouchDesigner (Real-time visualization and interactive systems)\n• Cinema 4D (Character modeling and motion techniques)\n• Motion Capture and Pose Estimation systems\n• Octane Render (Photorealistic rendering and lighting)\n• Python (Data processing and analysis)"
-            },
-            "media": ["1.gif", "2.webp", "3.mp4"],
-            "link": "https://youtu.be/gF7Cg6mt__Y"
-        },
-        {
-            "category": "3d-pipeline",
-            "folder": "autoasset-3d",
-            "title": {
-                "en": "AutoAsset3D",
-                "tr": "AutoAsset3D"
-            },
-            "subtitle": {
-                "en": "AI-Powered 2D to 3D Asset Pipeline",
-                "tr": "Yapay Zeka Destekli 2D'den 3D'ye Varlık Dönüşümü"
-            },
-            "description": {
-                "en": "AutoAsset3D is an innovative pipeline that transforms 2D objects into game-ready 3D assets using artificial intelligence and various specialized tools. The system processes input images through a carefully designed workflow, producing optimized low-poly 3D models with texture optimization, making them immediately usable across all major game engines. This automated solution significantly reduces the time and technical expertise required for 3D asset creation.\n\nSoftware and applications used:\n• Trellis AI (AI-powered image processing)\n• Meshlab (3D mesh optimization)\n• Cinema 4D (3D modeling and refinement)\n• Substance Painter (Texture optimization)\n• Unity (Final asset testing and validation)",
-                "tr": "AutoAsset3D, yapay zeka ve çeşitli özel araçlar kullanarak 2D objeleri oyuna hazır 3D varlıklara dönüştüren yenilikçi bir pipeline'dır. Sistem, giriş görüntülerini özenle tasarlanmış bir iş akışı üzerinden işleyerek, doku optimizasyonu yapılmış low-poly 3D modeller üretir ve bunları tüm büyük oyun motorlarında kullanıma hazır hale getirir. Bu otomatik çözüm, 3D varlık oluşturma için gereken süreyi ve teknik uzmanlığı önemli ölçüde azaltır.\n\nKullanılan yazılım ve uygulamalar:\n• Trellis AI (Yapay zeka destekli görüntü işleme)\n• Meshlab (3D mesh optimizasyonu)\n• Cinema 4D (3D modelleme ve iyileştirme)\n• Substance Painter (Doku optimizasyonu)\n• Unity (Final varlık testi ve doğrulama)"
-            },
-            "media": ["1.gif", "2.webp", "3.mp4"],
-            "link": ""
-        },
-        {
-            "category": "virtual-reality",
-            "folder": "artvision-vr",
-            "title": {
-                "en": "Artvision VR",
-                "tr": "Artvision VR"
-            },
-            "subtitle": {
-                "en": "Virtual Gallery Experiment",
-                "tr": "Sanal Galeri Deneyimi"
-            },
-            "description": {
-                "tr": "Bu yenilikçi sanal gerçeklik projesi, müze deneyimini dijital ortama taşıyarak ziyaretçi-eser etkileşimini bilimsel metodlarla analiz ediyor. Dinamik sergi alanında sekiz farklı eserin rastgele yerleşimini sağlayan sistem, ziyaretçi davranışlarını detaylı olarak inceliyor. Unity HDRP ile optimize edilmiş görsel kalite ve Steam VR entegrasyonu, geniş donanım yelpazesinde sorunsuz deneyim sunuyor.\n\nKullanılan yazılım ve uygulamalar:\n• Unity 6 HDRP ve Cinema 4D\n• Steam VR entegrasyonu\n• Özel veri toplama ve analiz sistemleri\n• HighSpec/LowSpec optimizasyonu",
-                "en": "This innovative virtual reality project redefines the museum experience in the digital realm while analyzing visitor-artwork interactions through scientific methods. The system enables random placement of eight different artworks in a dynamic exhibition space, allowing detailed analysis of visitor behavior. Optimized visual quality with Unity HDRP and Steam VR integration ensures a seamless experience across a wide range of hardware.\n\nSoftware and applications used:\n• Unity 6 HDRP and Cinema 4D\n• Steam VR integration\n• Custom data collection and analysis systems\n• HighSpec/LowSpec optimization"
-            },
-            "media": ["1.gif", "2.webp", "3.mp4"],
-            "link": "https://www.sciencedirect.com/science/article/pii/S0001691826005500"
-        },
-        {
-            "category": "3d-pipeline",
-            "folder": "fnss-tank",
-            "title": {
-                "en": "FNSS Tank Reference Modeling & Texturing",
-                "tr": "FNSS Tank Referans Modelleme & Texturing"
-            },
-            "subtitle": {
-                "en": "Defense Industry Digital Asset Pipeline",
-                "tr": "Savunma Sanayi Dijital Varlık Pipeline'ı"
-            },
-            "description": {
-                "en": "This project demonstrates a comprehensive digital asset pipeline for defense industry applications, focusing on the creation of a high-fidelity tank model for FNSS. The workflow encompasses detailed reference-based modeling, advanced PBR texturing workflows, and mechanical system implementation. The model features multiple camouflage patterns and fully functional mechanical components, optimized for both real-time game engines and high-quality rendering pipelines. The project showcases expertise in technical asset creation, UV optimization, and material authoring for defense industry applications.\n\nSoftware and applications used:\n• Cinema 4D (High-poly modeling, mechanical rigging, and UV optimization)\n• Substance Painter (PBR material workflows and texture authoring)\n• Marmoset Toolbag (Real-time preview and material validation)\n• Materialize (Texture processing and optimization)\n• Unity Engine (Technical implementation and performance testing)",
-                "tr": "Bu proje, FNSS için yüksek kaliteli tank modeli oluşturmaya odaklanan kapsamlı bir savunma sanayi dijital varlık pipeline'ını gösteriyor. İş akışı, detaylı referans tabanlı modelleme, gelişmiş PBR texturing süreçleri ve mekanik sistem implementasyonunu içeriyor. Model, çoklu kamuflaj desenleri ve tam fonksiyonel mekanik bileşenler içeriyor, hem gerçek zamanlı oyun motorları hem de yüksek kaliteli render pipeline'ları için optimize edilmiş durumda. Proje, savunma sanayi uygulamaları için teknik varlık oluşturma, UV optimizasyonu ve materyal üretimi konularındaki uzmanlığı gösteriyor.\n\nKullanılan yazılım ve uygulamalar:\n• Cinema 4D (Yüksek detaylı modelleme, mekanik rigging ve UV optimizasyonu)\n• Substance Painter (PBR materyal iş akışları ve doku üretimi)\n• Marmoset Toolbag (Gerçek zamanlı önizleme ve materyal doğrulama)\n• Materialize (Doku işleme ve optimizasyonu)\n• Unity Engine (Teknik implementasyon ve performans testi)"
-            },
-            "media": ["1.gif", "2.webp", "3.mp4"],
-            "link": ""
-        },
-        {
-            "category": "game",
-            "folder": "hyper-drive",
-            "title": {
-                "en": "Hyper Drive",
-                "tr": "Hyper Drive"
-            },
-            "subtitle": {
-                "en": "Arcade Vehicle Sports Game",
-                "tr": "Arcade Araç Spor Oyunu"
-            },
-            "description": {
-                "en": "Hyper Drive, which I developed, is a test project of an arcade-style vehicle sports game inspired by Rocket League, featuring fast-paced matches where players control futuristic vehicles to score goals. The game combines arcade-style driving physics with strategic ball control mechanics, where vehicles can manipulate a special ball. Players compete in a futuristic arena with two goal pipes, engaging in impactful vehicle-to-vehicle collisions. The project emphasizes technical excellence through its sophisticated visual effects system, realistic collision response, and AI-generated voice lines that enhance the futuristic atmosphere. The universal input system supports both joystick and keyboard controls, making it accessible for both single and multiplayer modes.\n\nSoftware and applications used:\n• Unity Engine (Arcade physics, networking, and visual effects)\n• Cinema 4D (3D modeling and environment design)\n• Substance Painter (PBR material creation)\n• ElevenLabs.io (AI voice generation)\n• Envato Elements (Background music)",
-                "tr": "Geliştirmiş olduğum Hyper Drive, Rocket League'dan ilham alan, oyuncuların fütüristik araçları kontrol ederek gol atmaya çalıştığı, hızlı tempolu maçlar sunan bir arcade tarzı araç spor oyunu test projesidir. Oyun, arcade tarzı sürüş fiziğini stratejik top kontrol mekanikleriyle birleştirir ve araçların özel bir topu manipüle edebildiği bir sistem sunar. Oyuncular, iki gol borusu bulunan fütüristik bir arenada, etkileyici bir his ile araçtan araca çarpışmalar gerçekleştirir. Proje, sofistike görsel efekt sistemi, gerçekçi çarpışma tepkisi ve fütüristik atmosferi güçlendiren yapay zeka ile üretilmiş seslendirmeler aracılığıyla teknik mükemmelliği vurgular. Evrensel giriş sistemi, hem joystick hem de klavye kontrolünü destekleyerek, hem tek oyunculu hem de çok oyunculu modlar için erişilebilir bir deneyim sunar.\n\nKullanılan yazılım ve uygulamalar:\n• Unity Engine (Arcade fiziği, ağ yapısı ve görsel efektler)\n• Cinema 4D (3D modelleme ve çevre tasarımı)\n• Substance Painter (PBR materyal oluşturma)\n• ElevenLabs.io (Yapay zeka ses üretimi)\n• Envato Elements (Arkaplan müziği)"
-            },
-            "media": ["1.gif", "2.webp", "3.mp4"],
-            "link": "https://youtu.be/7pBXQeXOM4M"
-        },
-        {
-            "category": "game",
-            "folder": "marbleodyssey-sandbox",
-            "title": {
-                "en": "Marble Odyssey: Sandbox",
-                "tr": "Marble Odyssey: Sandbox"
-            },
-            "subtitle": {
-                "en": "Sandbox Game",
-                "tr": "Sandbox Oyunu"
-            },
-            "description": {
-                "en": "Marble Odyssey: Sandbox is a mesmerizing marble simulator game set in a stunning space nebula environment. Build intricate marble runs on a beautiful grid-based wooden table with 6 different color themes. Place over 50 different cubic platforms including paths, holes, ramps, and solid blocks. Use 5 unique mechanical blocks to create automated marble systems - timed marble generators, elevators, pushers, and speed boosters. Choose from 90 marble variants with customizable color themes and experience complete creative freedom with free-look camera controls. The game delivers an exceptional audiovisual experience with realistic physics simulation and immersive sound design, where every detail from friction sounds to collision intensity is meticulously crafted.\n\nI independently handled the entire design, development, and publishing process for this project, from initial concept to Steam release.",
-                "tr": "Marble Odyssey: Sandbox, etkileyici bir uzay nebulası ortamında geçen büyüleyici bir misket simülatör oyunudur. 6 farklı renk temasına sahip güzel bir grid tabanlı ahşap masa üzerinde karmaşık misket parkurları inşa edin. Yollar, delikler, rampalar ve solid bloklar dahil 50'den fazla farklı kübik platform yerleştirin. Otomatik misket sistemleri oluşturmak için 5 benzersiz mekanik blok kullanın - zaman ayarlı misket üreticileri, asansörler, iticiler ve hızlandırıcılar. Özelleştirilebilir renk temalarına sahip 90 misket çeşidinden seçim yapın ve serbest kamera kontrolleri ile tam yaratıcı özgürlüğü yaşayın. Oyun, gerçekçi fizik simülasyonu ve etkileyici ses tasarımı ile olağanüstü bir görsel-işitsel deneyim sunuyor, sürtünme seslerinden çarpışma şiddetine kadar her detay titizlikle işlenmiş.\n\nBu projenin tasarım, geliştirme ve yayınlama sürecini başlangıç konseptinden Steam yayınına kadar bağımsız olarak yürüttüm."
-            },
-            "media": ["1.gif", "2.gif", "3.mp4"],
-            "link": "https://store.steampowered.com/app/4182560/Marble_Odyssey_Sandbox/"
+          "file": "thumbnail-webp-1280.webp",
+          "w": 1280,
+          "h": 720
         }
-    ]
+      ],
+      "focus": "50% 50%",
+      "preview": "preview.mp4"
+    },
+    {
+      "slug": "marbleodyssey-sandbox",
+      "category": "game",
+      "group": "games",
+      "featured": true,
+      "order": 30,
+      "title": {
+        "en": "Marble Odyssey: Sandbox",
+        "tr": "Marble Odyssey: Sandbox"
+      },
+      "subtitle": {
+        "en": "Sandbox Game",
+        "tr": "Sandbox Oyunu"
+      },
+      "client": "",
+      "year": "2025",
+      "tools": [],
+      "cover": [
+        {
+          "file": "thumbnail-webp-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "thumbnail-webp-1280.webp",
+          "w": 1280,
+          "h": 720
+        }
+      ],
+      "focus": "50% 50%",
+      "preview": "preview.mp4"
+    },
+    {
+      "slug": "gobeklitepe-gathering",
+      "category": "interactive",
+      "group": "experiences",
+      "featured": true,
+      "order": 40,
+      "title": {
+        "en": "Gobeklitepe - The Gathering",
+        "tr": "Göbeklitepe - Toplanış"
+      },
+      "subtitle": {
+        "tr": "Etkileşimli Kurulum",
+        "en": "Interactive Installation"
+      },
+      "client": "Cer Modern",
+      "year": "",
+      "tools": [
+        {
+          "tr": "Arduino ve LDR sensör ağı",
+          "en": "Arduino and LDR sensor network"
+        },
+        {
+          "tr": "Serial port üzerinden gerçek zamanlı veri iletişimi",
+          "en": "Real-time data communication via serial port"
+        }
+      ],
+      "cover": [
+        {
+          "file": "thumbnail-webp-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "thumbnail-webp-1280.webp",
+          "w": 1280,
+          "h": 720
+        }
+      ],
+      "focus": "50% 50%",
+      "preview": "preview.mp4"
+    },
+    {
+      "slug": "tedas-digital-workshop",
+      "category": "virtual-reality",
+      "group": "immersive",
+      "featured": true,
+      "order": 50,
+      "title": {
+        "en": "TEDAŞ Digital Workshop",
+        "tr": "TEDAŞ Dijital Atölye"
+      },
+      "subtitle": {
+        "en": "AR/VR Training Platform",
+        "tr": "AR/VR Eğitim Platformu"
+      },
+      "client": "TEDAŞ",
+      "year": "",
+      "tools": [
+        "Cinema 4D",
+        "Substance Painter",
+        "Photoshop",
+        "GIMP",
+        "Unity Engine"
+      ],
+      "cover": [
+        {
+          "file": "thumbnail-webp-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "thumbnail-webp-1280.webp",
+          "w": 1280,
+          "h": 720
+        }
+      ],
+      "focus": "50% 50%",
+      "preview": "preview.mp4"
+    },
+    {
+      "slug": "kameradan-hikayeye",
+      "category": "museum",
+      "group": "experiences",
+      "featured": false,
+      "order": 60,
+      "title": {
+        "en": "From Camera to Story",
+        "tr": "Kameradan Hikayeye"
+      },
+      "subtitle": {
+        "tr": "Etkileşimli Kurulum",
+        "en": "Interactive Installation"
+      },
+      "client": {
+        "tr": "İstanbul Sinema Müzesi",
+        "en": "Istanbul Cinema Museum"
+      },
+      "year": "",
+      "tools": [
+        {
+          "tr": "JavaScript tabanlı interaktif frameworkler",
+          "en": "JavaScript-based interactive frameworks"
+        },
+        {
+          "tr": "Dokunmatik ekran sistemleri",
+          "en": "Touchscreen systems"
+        },
+        "Holosonics Audio Spotlight",
+        {
+          "tr": "Medya senkronizasyon yazılımları",
+          "en": "Media synchronization software"
+        }
+      ],
+      "cover": [
+        {
+          "file": "thumbnail-webp-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "thumbnail-webp-1280.webp",
+          "w": 1280,
+          "h": 720
+        }
+      ],
+      "focus": "50% 50%",
+      "preview": "preview.mp4"
+    },
+    {
+      "slug": "karanligi-aydinlat",
+      "category": "interactive",
+      "group": "experiences",
+      "featured": false,
+      "order": 70,
+      "title": {
+        "en": "Light the Dark",
+        "tr": "Karanlığı Aydınlat"
+      },
+      "subtitle": {
+        "tr": "Etkileşimli Kurulum",
+        "en": "Interactive Installation"
+      },
+      "client": "UN Women",
+      "year": "",
+      "tools": [
+        {
+          "tr": "Mikrodenetleyici ve C++ yazılımı",
+          "en": "Microcontroller and C++ software"
+        },
+        {
+          "tr": "PCB üzerinde güç yönetimi",
+          "en": "Power management on PCB"
+        },
+        {
+          "tr": "Sensör ve LED kontrol sistemleri",
+          "en": "Sensor and LED control systems"
+        }
+      ],
+      "cover": [
+        {
+          "file": "thumbnail-webp-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "thumbnail-webp-1280.webp",
+          "w": 1280,
+          "h": 720
+        }
+      ],
+      "focus": "50% 50%",
+      "preview": "preview.mp4"
+    },
+    {
+      "slug": "modular-industrial-warehouse-pack",
+      "category": "asset-packs",
+      "group": "visuals",
+      "featured": false,
+      "order": 75,
+      "title": {
+        "tr": "Modular Industrial Warehouse Pack",
+        "en": "Modular Industrial Warehouse Pack"
+      },
+      "subtitle": {
+        "tr": "Unity Asset Store Paketi",
+        "en": "Unity Asset Store Package"
+      },
+      "client": "",
+      "year": "2026",
+      "tools": [
+        "Unity 6",
+        "PBR"
+      ],
+      "cover": [
+        {
+          "file": "cover-png-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "cover-png-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "cover-png-1920.webp",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "file": "cover-png-2560.webp",
+          "w": 2560,
+          "h": 1440
+        },
+        {
+          "file": "cover-png-3840.webp",
+          "w": 3840,
+          "h": 2160
+        }
+      ],
+      "focus": "0% 50%",
+      "preview": null
+    },
+    {
+      "slug": "artvision-vr",
+      "category": "virtual-reality",
+      "group": "immersive",
+      "featured": false,
+      "order": 80,
+      "title": {
+        "en": "Artvision VR",
+        "tr": "Artvision VR"
+      },
+      "subtitle": {
+        "en": "Virtual Gallery Experiment",
+        "tr": "Sanal Galeri Deneyimi"
+      },
+      "client": "",
+      "year": "",
+      "tools": [
+        {
+          "tr": "Unity 6 HDRP ve Cinema 4D",
+          "en": "Unity 6 HDRP and Cinema 4D"
+        },
+        {
+          "tr": "Steam VR entegrasyonu",
+          "en": "Steam VR integration"
+        },
+        {
+          "tr": "Özel veri toplama ve analiz sistemleri",
+          "en": "Custom data collection and analysis systems"
+        },
+        {
+          "tr": "HighSpec/LowSpec optimizasyonu",
+          "en": "HighSpec/LowSpec optimization"
+        }
+      ],
+      "cover": [
+        {
+          "file": "thumbnail-webp-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "thumbnail-webp-1280.webp",
+          "w": 1280,
+          "h": 720
+        }
+      ],
+      "focus": "50% 50%",
+      "preview": "preview.mp4"
+    },
+    {
+      "slug": "hyper-drive",
+      "category": "game",
+      "group": "games",
+      "featured": false,
+      "order": 90,
+      "title": {
+        "en": "Hyper Drive",
+        "tr": "Hyper Drive"
+      },
+      "subtitle": {
+        "en": "Arcade Vehicle Sports Game",
+        "tr": "Arcade Araç Spor Oyunu"
+      },
+      "client": "",
+      "year": "",
+      "tools": [
+        "Unity Engine",
+        "Cinema 4D",
+        "Substance Painter",
+        "ElevenLabs.io",
+        "Envato Elements"
+      ],
+      "cover": [
+        {
+          "file": "thumbnail-webp-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "thumbnail-webp-1280.webp",
+          "w": 1280,
+          "h": 720
+        }
+      ],
+      "focus": "50% 50%",
+      "preview": "preview.mp4"
+    },
+    {
+      "slug": "motioncapture-toart",
+      "category": "digital-art",
+      "group": "visuals",
+      "featured": false,
+      "order": 100,
+      "title": {
+        "en": "Motion Capture to Art",
+        "tr": "Motion Capture to Art"
+      },
+      "subtitle": {
+        "en": "Real-Time Motion Capture & Visual Art",
+        "tr": "Gerçek Zamanlı Motion Capture & Görsel Sanat"
+      },
+      "client": "",
+      "year": "",
+      "tools": [
+        "TouchDesigner",
+        "Cinema 4D",
+        {
+          "tr": "Motion Capture ve Pose Estimation sistemleri",
+          "en": "Motion Capture and Pose Estimation systems"
+        },
+        "Octane Render",
+        "Python"
+      ],
+      "cover": [
+        {
+          "file": "thumbnail-webp-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "thumbnail-webp-1280.webp",
+          "w": 1280,
+          "h": 720
+        }
+      ],
+      "focus": "50% 50%",
+      "preview": "preview.mp4"
+    },
+    {
+      "slug": "game-cases-collection-pack",
+      "category": "asset-packs",
+      "group": "visuals",
+      "featured": false,
+      "order": 105,
+      "title": {
+        "tr": "Game Cases Collection Pack",
+        "en": "Game Cases Collection Pack"
+      },
+      "subtitle": {
+        "tr": "Unity Asset Store Paketi",
+        "en": "Unity Asset Store Package"
+      },
+      "client": "",
+      "year": "2026",
+      "tools": [
+        "Unity 6",
+        "Shader Graph"
+      ],
+      "cover": [
+        {
+          "file": "cover-png-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "cover-png-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "cover-png-1920.webp",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "file": "cover-png-2560.webp",
+          "w": 2560,
+          "h": 1440
+        },
+        {
+          "file": "cover-png-3840.webp",
+          "w": 3840,
+          "h": 2160
+        }
+      ],
+      "focus": "0% 50%",
+      "preview": null
+    },
+    {
+      "slug": "stylized-mahjong-tiles",
+      "category": "asset-packs",
+      "group": "visuals",
+      "featured": false,
+      "order": 106,
+      "title": {
+        "tr": "Stylized Mahjong Tiles",
+        "en": "Stylized Mahjong Tiles"
+      },
+      "subtitle": {
+        "tr": "Unity Asset Store Paketi",
+        "en": "Unity Asset Store Package"
+      },
+      "client": "",
+      "year": "2026",
+      "tools": [
+        "Unity 6",
+        "PBR"
+      ],
+      "cover": [
+        {
+          "file": "cover-png-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "cover-png-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "cover-png-1920.webp",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "file": "cover-png-2560.webp",
+          "w": 2560,
+          "h": 1440
+        },
+        {
+          "file": "cover-png-3840.webp",
+          "w": 3840,
+          "h": 2160
+        }
+      ],
+      "focus": "0% 50%",
+      "preview": null
+    },
+    {
+      "slug": "hybrid-reality",
+      "category": "digital-art",
+      "group": "visuals",
+      "featured": false,
+      "order": 110,
+      "title": {
+        "en": "Hybrid Reality",
+        "tr": "Hibrit Gerçeklik"
+      },
+      "subtitle": {
+        "en": "Real-Time & Offline Rendering Experiments",
+        "tr": "Gerçek Zamanlı ve Statik Render Deneyleri"
+      },
+      "client": "",
+      "year": "",
+      "tools": [
+        "Unity / Unreal Engine",
+        "Cinema 4D",
+        "Substance Painter",
+        "Octane Render",
+        "GIMP"
+      ],
+      "cover": [
+        {
+          "file": "thumbnail-webp-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "thumbnail-webp-1280.webp",
+          "w": 1280,
+          "h": 720
+        }
+      ],
+      "focus": "50% 50%",
+      "preview": "preview.mp4"
+    },
+    {
+      "slug": "carboy-loop",
+      "category": "game",
+      "group": "games",
+      "featured": false,
+      "order": 120,
+      "title": {
+        "en": "Carboy Loop",
+        "tr": "Carboy Loop"
+      },
+      "subtitle": {
+        "en": "Mobile Game",
+        "tr": "Mobil Oyun"
+      },
+      "client": "",
+      "year": "",
+      "tools": [
+        "Unity Engine",
+        "Cinema 4D",
+        "Substance Painter",
+        "Audacity"
+      ],
+      "cover": [
+        {
+          "file": "thumbnail-webp-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "thumbnail-webp-1280.webp",
+          "w": 1280,
+          "h": 720
+        }
+      ],
+      "focus": "50% 50%",
+      "preview": "preview.mp4"
+    },
+    {
+      "slug": "idle-energy-master",
+      "category": "game",
+      "group": "games",
+      "featured": false,
+      "order": 130,
+      "title": {
+        "en": "Idle Energy Master",
+        "tr": "Idle Energy Master"
+      },
+      "subtitle": {
+        "en": "Mobile Game",
+        "tr": "Mobil Oyun"
+      },
+      "client": "",
+      "year": "",
+      "tools": [
+        "Unity Engine",
+        "Cinema 4D",
+        "Substance Painter",
+        "Audacity",
+        "Octane Render",
+        "Figma"
+      ],
+      "cover": [
+        {
+          "file": "thumbnail-webp-640.webp",
+          "w": 640,
+          "h": 640
+        },
+        {
+          "file": "thumbnail-webp-720.webp",
+          "w": 720,
+          "h": 720
+        }
+      ],
+      "focus": "50% 50%",
+      "preview": "preview.mp4"
+    },
+    {
+      "slug": "autoasset-3d",
+      "category": "3d-pipeline",
+      "group": "visuals",
+      "featured": false,
+      "order": 140,
+      "title": {
+        "en": "AutoAsset3D",
+        "tr": "AutoAsset3D"
+      },
+      "subtitle": {
+        "en": "AI-Powered 2D to 3D Asset Pipeline",
+        "tr": "Yapay Zeka Destekli 2D'den 3D'ye Varlık Dönüşümü"
+      },
+      "client": "",
+      "year": "",
+      "tools": [
+        "Trellis AI",
+        "Meshlab",
+        "Cinema 4D",
+        "Substance Painter",
+        "Unity"
+      ],
+      "cover": [
+        {
+          "file": "thumbnail-webp-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "thumbnail-webp-1280.webp",
+          "w": 1280,
+          "h": 720
+        }
+      ],
+      "focus": "50% 50%",
+      "preview": "preview.mp4"
+    },
+    {
+      "slug": "dance-showreel",
+      "category": "digital-art",
+      "group": "visuals",
+      "featured": false,
+      "order": 150,
+      "title": {
+        "en": "Dance Showreel",
+        "tr": "Dans Showreel"
+      },
+      "subtitle": {
+        "en": "Motion Graphics & Character Animation",
+        "tr": "Motion Graphics & Karakter Animasyonu"
+      },
+      "client": "",
+      "year": "",
+      "tools": [
+        "Cinema 4D",
+        "Mixamo",
+        "Octane Render"
+      ],
+      "cover": [
+        {
+          "file": "thumbnail-webp-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "thumbnail-webp-1280.webp",
+          "w": 1280,
+          "h": 720
+        }
+      ],
+      "focus": "50% 50%",
+      "preview": "preview.mp4"
+    },
+    {
+      "slug": "pixar-intro",
+      "category": "digital-art",
+      "group": "visuals",
+      "featured": false,
+      "order": 160,
+      "title": {
+        "en": "Pixar Intro",
+        "tr": "Pixar Intro"
+      },
+      "subtitle": {
+        "en": "Interactive 3D Scene Recreation",
+        "tr": "İnteraktif 3D Sahne"
+      },
+      "client": "",
+      "year": "",
+      "tools": [
+        "Unity Engine",
+        "Cinema 4D",
+        "Substance Painter"
+      ],
+      "cover": [
+        {
+          "file": "thumbnail-webp-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "thumbnail-webp-1280.webp",
+          "w": 1280,
+          "h": 720
+        }
+      ],
+      "focus": "50% 50%",
+      "preview": "preview.mp4"
+    }
+  ]
 }

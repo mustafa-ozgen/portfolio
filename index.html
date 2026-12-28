@@ -1,74 +1,39 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-root="./" data-page="home">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Mustafa Özgen - Interactive Media Artist & Developer specializing in VR/AR, Game Development, and Digital Art. Portfolio showcasing museum installations, interactive experiences, and innovative digital projects." />
-  <meta name="keywords" content="Mustafa Özgen, Interactive Media Artist, VR Developer, AR Developer, Game Developer, Digital Artist, Unity Developer, Cinema 4D, Museum Installations, Interactive Installations, Virtual Reality, Augmented Reality, 3D Artist, Motion Graphics" />
-  <meta name="author" content="Mustafa Özgen" />
-  <meta name="robots" content="index, follow" />
-  <meta name="google-site-verification" content="CCCajyRLw9YAFfZCXzZucilgRYz_2w7uzUtKKcObHAo" />
-  <meta property="og:title" content="Mustafa Özgen - Interactive Media Artist & Developer" />
-  <meta property="og:description" content="Portfolio showcasing innovative digital projects, museum installations, and interactive experiences in VR/AR, Game Development, and Digital Art." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://mustafa-ozgen.github.io/portfolio/" />
-  <meta property="og:image" content="https://mustafa-ozgen.github.io/portfolio/android-chrome-512x512.png" />
-  <meta property="og:site_name" content="Mustafa Özgen Portfolio" />
-  <meta name="theme-color" content="#2563EB" />
-  <title>Mustafa Özgen Portfolio</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-  <link rel="manifest" href="site.webmanifest">
-  <link rel="canonical" href="https://mustafa-ozgen.github.io/portfolio/" />
-  <!-- Fontlar: preconnect + render-blocking olmayan <link> (eski @import kaldırıldı) -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mustafa Özgen | Founder &amp; Creative Director · Senior 3D &amp; Technical Artist</title>
+  <meta name="description" content="Founder of RigidPoly Fab, Senior 3D &amp; Technical Artist. Museum installations, VR/AR training, games, 3D production and animation.">
+  <meta name="author" content="Mustafa Özgen">
+  <meta name="google-site-verification" content="CCCajyRLw9YAFfZCXzZucilgRYz_2w7uzUtKKcObHAo">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Mustafa Özgen", "jobTitle": "Founder & Creative Director, Senior 3D & Technical Artist", "worksFor": {"@type": "Organization", "name": "RigidPoly Fab", "url": "https://rigidpoly.com/"}, "url": "https://mustafa-ozgen.github.io/portfolio/", "sameAs": ["https://www.linkedin.com/in/mustafa-ozgen/", "https://mustafaozgen.artstation.com/", "https://sketchfab.com/mustafaozgen"]}</script>
+  <link rel="canonical" href="https://mustafa-ozgen.github.io/portfolio/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mustafa Özgen">
+  <meta property="og:title" content="Mustafa Özgen | Founder &amp; Creative Director · Senior 3D &amp; Technical Artist">
+  <meta property="og:description" content="Founder of RigidPoly Fab, Senior 3D &amp; Technical Artist. Museum installations, VR/AR training, games, 3D production and animation.">
+  <meta property="og:url" content="https://mustafa-ozgen.github.io/portfolio/">
+  <meta property="og:image" content="https://mustafa-ozgen.github.io/portfolio/projects/yesilcam-telefonda/media/thumbnail-webp-1280.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#101214">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="manifest" href="./site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap">
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/work.css">
+  <link rel="stylesheet" href="./css/home.css">
+  <script type="module" src="./js/main.js"></script>
 </head>
 <body>
-  <div class="terminal">
-    <div class="menu">
-      <button type="button" onclick="showPage('about')" data-tr="Ben Kimim" data-en="About Me">Ben Kimim</button>
-      <button type="button" onclick="showPage('projects')" data-tr="Projelerim" data-en="Projects">Projelerim</button>
-      <button type="button" onclick="showPage('contact')" data-tr="İletişim" data-en="Contact">İletişim</button>
-      <div class="language-selector">
-        <button type="button" onclick="toggleLanguage()" class="lang-btn" aria-label="Switch language">
-          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
-          <span class="current-lang">EN</span>
-        </button>
-      </div>
-    </div>
-
-    <div id="about" class="page">
-      <h1 data-tr="Ben Kimim?" data-en="About Me">Ben Kimim?</h1>
-      <div class="about-content">
-        <div class="profile-container">
-          <div class="profile-image" id="profileImage"></div>
-        </div>
-        <div class="about-text">
-          <p data-tr="" data-en=""></p>
-          <p data-tr="" data-en=""></p>
-        </div>
-      </div>
-    </div>
-
-    <div id="projects" class="page hidden">
-      <h1 data-tr="Projelerim" data-en="Projects">Projelerim</h1>
-      <div id="projects-container">
-        <!-- Projects will be added by JavaScript -->
-      </div>
-    </div>
-
-    <div id="contact" class="page hidden">
-      <h1 data-tr="İletişim" data-en="Contact">İletişim</h1>
-      <div class="contact-container">
-        <!-- Content will be filled by JavaScript -->
-      </div>
-    </div>
-  </div>
-
-  <script src="script.js"></script>
+  <header id="site-header" class="site-header"></header>
+  <main id="main">
+    <div class="opening"><section class="hero wrap"><h1>I turn 3D art, software and electronics into interactive experiences.</h1></section></div>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
 </body>
 </html>

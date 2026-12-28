@@ -1,0 +1,9 @@
+# Ham medya: yerelde kalır, siteye yalnızca dönüştürülmüş "media" klasörü gider
+projects/*/source/
+
+__pycache__/
+tmp-*
+
+# Yalnızca bu bilgisayarda duran notlar
+/CLAUDE.md
+/README.md
