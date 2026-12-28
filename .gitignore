@@ -3,3 +3,7 @@ projects/*/source/
 
 __pycache__/
 tmp-*
+
+# Yerel notlar: yalnızca bilgisayarda kalır
+/CLAUDE.md
+/README.md
