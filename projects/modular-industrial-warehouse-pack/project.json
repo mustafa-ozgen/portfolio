@@ -1,6 +1,5 @@
 {
   "draft": false,
-  "featured": false,
   "order": 75,
   "category": "asset-packs",
   "title": {
@@ -21,6 +20,36 @@
     "tr": "Stilize ve yarı gerçekçi oyunlar için hazırlanmış modüler endüstriyel depo ortamı. Duvar, zemin, çatı ve taşıyıcı parçalar farklı yapılar kurmak üzere birleşiyor; forklift, transpalet, raf, palet ve koli modelleri sahneyi tamamlıyor.\n\nPaket 35 temel mesh, 175 prefab ve 5 renk paleti içeriyor. Mesh ve dokular PC, konsol, mobil ve VR için optimize edildi. RigidPoly Fab tarafından Unity Asset Store'da yayınlandı.",
     "en": "A modular industrial warehouse environment for stylized and semi-realistic games. Walls, floors, roofs and structural parts combine into different buildings, while forklifts, pallet jacks, racks, pallets and boxes complete the scene.\n\nThe pack includes 35 base meshes, 175 prefabs and 5 color palettes. Meshes and textures are optimized for PC, console, mobile and VR. Published by RigidPoly Fab on the Unity Asset Store."
   },
+  "specs": [
+    {
+      "value": "35",
+      "label": {
+        "tr": "temel mesh",
+        "en": "base meshes"
+      }
+    },
+    {
+      "value": "175",
+      "label": {
+        "tr": "prefab",
+        "en": "prefabs"
+      }
+    },
+    {
+      "value": "605",
+      "label": {
+        "tr": "doku",
+        "en": "textures"
+      }
+    },
+    {
+      "value": "5",
+      "label": {
+        "tr": "renk paleti",
+        "en": "color palettes"
+      }
+    }
+  ],
   "tools": [
     {
       "name": "Unity 6",

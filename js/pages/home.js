@@ -1,10 +1,8 @@
 import { arrow, esc, groupUrl, HOME } from '../dom.js';
 import { getLang, pick, t } from '../i18n.js';
 import { loadGroups, loadProjects } from '../store.js';
-import { card, mountCards } from '../components/card.js';
-import { mountShowcase, showcase } from '../components/showcase.js';
-
-const CARDS_PER_SERVICE = 3;
+import { mountSpines, spines } from '../components/spines.js';
+import { mountWall, wall } from '../components/wall.js';
 
 function hero(info) {
   return `<section class="hero wrap">
@@ -22,19 +20,14 @@ function places(projects) {
 }
 
 function service(group, projects) {
-  const shown = projects.slice(0, CARDS_PER_SERVICE);
-  const oddLead = shown.length % 2 === 1;
   return `<section class="service" id="${esc(group.id)}" aria-labelledby="${esc(group.id)}-title">
-    <div class="service-text">
+    <div class="service-text wrap">
       <h3 id="${esc(group.id)}-title">${esc(pick(group.title))}</h3>
-      <p>${esc(pick(group.summary))}</p>
+      <div><p>${esc(pick(group.summary))}</p>
+        <a class="text-link" href="${groupUrl(group.id)}">${t('seeAll', projects.length)}${arrow}</a></div>
       <ul>${pick(group.services).map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
-      <a class="text-link" href="${groupUrl(group.id)}">${t('seeAll', projects.length)}${arrow}</a>
     </div>
-    <div class="service-cards">
-      ${shown.map((p, i) => card(p, { wide: oddLead && i === 0, level: 4,
-        sizes: oddLead && i === 0 ? '(min-width: 1000px) 62vw, 100vw' : '(min-width: 640px) 32vw, 100vw' })).join('')}
-    </div>
+    <div class="wrap">${spines(projects)}</div>
   </section>`;
 }
 
@@ -63,15 +56,14 @@ function experience(info) {
 
 export async function renderHome(main, info) {
   const [groups, projects] = await Promise.all([loadGroups(), loadProjects()]);
-  const featured = projects.filter((p) => p.featured).slice(0, 5);
   main.innerHTML = `
-    <div class="opening">${hero(info)}${showcase(featured)}${places(projects)}</div>
-    <div class="services wrap" id="services">
-      <h2>${t('servicesTitle')}</h2>
+    <div class="opening">${wall(projects, groups)}${hero(info)}${places(projects)}</div>
+    <div class="services" id="services">
+      <h2 class="wrap">${t('servicesTitle')}</h2>
       ${groups.map((g) => [g, projects.filter((p) => p.group === g.id)]).filter(([, list]) => list.length)
         .map(([g, list]) => service(g, list)).join('')}
     </div>
     ${experience(info)}`;
-  mountCards(main);
-  return mountShowcase(main.querySelector('.showcase'), featured);
+  mountSpines(main);
+  mountWall(main.querySelector('.wall-section'), projects);
 }

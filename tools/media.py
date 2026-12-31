@@ -155,7 +155,7 @@ def make_poster(source: Path, folder: Path, stem: str, info: dict) -> dict:
 
 
 def make_preview(source: Path, folder: Path, start: float | None) -> dict:
-    """Kartlarda ve ana sayfa vitrininde dönen kısa, sessiz video."""
+    """Kartlarda ve proje duvarında dönen kısa, sessiz video."""
     info = probe(source)
     if start is None:
         start = info["duration"] * 0.2 if info["duration"] > PREVIEW_SECONDS * 1.3 else 0

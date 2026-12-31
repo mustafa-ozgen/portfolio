@@ -26,6 +26,7 @@ async function render() {
     const info = await loadInfo();
     renderHeader(header, info, page);
     renderFooter(document.getElementById('site-footer'), info);
+    await window.pageShown; // sayfa geçişi sürerken içeriği değiştirmek geçişi iptal eder
     await PAGES[page](main, info);
     document.documentElement.classList.add('rendered');
   } catch (error) {
@@ -35,6 +36,17 @@ async function render() {
   // İçerik sonradan oluştuğu için #services gibi bağlantılara burada gidilir.
   if (location.hash.length > 1) document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: 'instant' });
 }
+
+// Tıklanan görsel, açılan proje sayfasının ana görseline dönüşür.
+main.addEventListener('click', (event) => {
+  let source = event.target.closest('[data-lead]');
+  if (event.target.closest('[data-lead-for]')) source = main.querySelector('.tile.active');
+  if (!source || event.defaultPrevented) return;
+  (source.querySelector('.spine-media') ?? source).style.viewTransitionName = 'lead';
+});
+addEventListener('pageshow', (event) => {
+  if (event.persisted) main.querySelectorAll('[style*="view-transition-name"]').forEach((el) => { el.style.viewTransitionName = ''; });
+});
 
 header.addEventListener('click', (event) => {
   const link = event.target.closest('.lang');

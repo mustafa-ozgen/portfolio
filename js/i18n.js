@@ -1,10 +1,10 @@
 // Arayüz metinleri ve dil seçimi. İçerik metinleri JSON dosyalarında durur.
 const TEXT = {
   tr: {
-    skip: 'İçeriğe geç', menu: 'Menü', work: 'Projeler', services: 'Hizmetler', experience: 'Deneyim', contact: 'İletişim',
+    skip: 'İçeriğe geç', menu: 'Menü', work: 'Projeler', services: 'Uzmanlık', experience: 'Deneyim', contact: 'İletişim',
     switchLang: 'Switch to English', seeWork: 'Projeleri incele', getInTouch: 'İletişime geç',
-    featured: 'Öne çıkan projeler', viewProject: 'Projeyi incele', pause: 'Duraklat', play: 'Oynat',
-    places: 'Kurumlar ve mekânlar', servicesTitle: 'Hizmetler ve projeler',
+    pause: 'Duraklat', play: 'Oynat',
+    places: 'Kurumlar ve mekânlar', servicesTitle: 'Uzmanlık alanları ve projeler',
     seeAll: (n) => `Tüm projeler (${n})`, about: 'Hakkımda', present: (d) => `${d}`,
     contactTitle: 'Bir projeniz mi var?', company: 'RigidPoly Fab', profiles: 'Profiller',
     allWork: 'Tüm projeler', all: 'Tümü', search: 'Proje ara', searchHint: 'Proje, kurum veya araç adı',
@@ -14,10 +14,10 @@ const TEXT = {
     error: 'İçerik yüklenemedi. Sayfayı yenileyin.', years: 'yıl', months: 'ay', top: 'Yukarı dön',
   },
   en: {
-    skip: 'Skip to content', menu: 'Menu', work: 'Projects', services: 'Services', experience: 'Experience', contact: 'Contact',
+    skip: 'Skip to content', menu: 'Menu', work: 'Projects', services: 'Expertise', experience: 'Experience', contact: 'Contact',
     switchLang: 'Türkçeye geç', seeWork: 'View projects', getInTouch: 'Get in touch',
-    featured: 'Featured projects', viewProject: 'View project', pause: 'Pause', play: 'Play',
-    places: 'Institutions and venues', servicesTitle: 'Services and projects',
+    pause: 'Pause', play: 'Play',
+    places: 'Institutions and venues', servicesTitle: 'Expertise and projects',
     seeAll: (n) => `All projects (${n})`, about: 'About', present: (d) => `${d}`,
     contactTitle: 'Have a project in mind?', company: 'RigidPoly Fab', profiles: 'Profiles',
     allWork: 'All projects', all: 'All', search: 'Search projects', searchHint: 'Project, institution or tool',

@@ -4,7 +4,6 @@
       "slug": "yesilcam-telefonda",
       "category": "museum",
       "group": "experiences",
-      "featured": true,
       "order": 10,
       "title": {
         "en": "Yeşilçam on the Line",
@@ -52,7 +51,6 @@
       "slug": "fnss-tank",
       "category": "3d-pipeline",
       "group": "visuals",
-      "featured": true,
       "order": 20,
       "title": {
         "en": "FNSS Tank Reference Modeling & Texturing",
@@ -90,7 +88,6 @@
       "slug": "marbleodyssey-sandbox",
       "category": "game",
       "group": "games",
-      "featured": true,
       "order": 30,
       "title": {
         "en": "Marble Odyssey: Sandbox",
@@ -122,7 +119,6 @@
       "slug": "gobeklitepe-gathering",
       "category": "interactive",
       "group": "experiences",
-      "featured": true,
       "order": 40,
       "title": {
         "en": "Gobeklitepe - The Gathering",
@@ -163,7 +159,6 @@
       "slug": "tedas-digital-workshop",
       "category": "virtual-reality",
       "group": "immersive",
-      "featured": true,
       "order": 50,
       "title": {
         "en": "TEDAŞ Digital Workshop",
@@ -201,7 +196,6 @@
       "slug": "kameradan-hikayeye",
       "category": "museum",
       "group": "experiences",
-      "featured": false,
       "order": 60,
       "title": {
         "en": "From Camera to Story",
@@ -250,7 +244,6 @@
       "slug": "karanligi-aydinlat",
       "category": "interactive",
       "group": "experiences",
-      "featured": false,
       "order": 70,
       "title": {
         "en": "Light the Dark",
@@ -295,7 +288,6 @@
       "slug": "modular-industrial-warehouse-pack",
       "category": "asset-packs",
       "group": "visuals",
-      "featured": false,
       "order": 75,
       "title": {
         "tr": "Modular Industrial Warehouse Pack",
@@ -345,7 +337,6 @@
       "slug": "artvision-vr",
       "category": "virtual-reality",
       "group": "immersive",
-      "featured": false,
       "order": 80,
       "title": {
         "en": "Artvision VR",
@@ -394,7 +385,6 @@
       "slug": "hyper-drive",
       "category": "game",
       "group": "games",
-      "featured": false,
       "order": 90,
       "title": {
         "en": "Hyper Drive",
@@ -432,7 +422,6 @@
       "slug": "motioncapture-toart",
       "category": "digital-art",
       "group": "visuals",
-      "featured": false,
       "order": 100,
       "title": {
         "en": "Motion Capture to Art",
@@ -473,7 +462,6 @@
       "slug": "game-cases-collection-pack",
       "category": "asset-packs",
       "group": "visuals",
-      "featured": false,
       "order": 105,
       "title": {
         "tr": "Game Cases Collection Pack",
@@ -523,7 +511,6 @@
       "slug": "stylized-mahjong-tiles",
       "category": "asset-packs",
       "group": "visuals",
-      "featured": false,
       "order": 106,
       "title": {
         "tr": "Stylized Mahjong Tiles",
@@ -573,7 +560,6 @@
       "slug": "hybrid-reality",
       "category": "digital-art",
       "group": "visuals",
-      "featured": false,
       "order": 110,
       "title": {
         "en": "Hybrid Reality",
@@ -611,7 +597,6 @@
       "slug": "carboy-loop",
       "category": "game",
       "group": "games",
-      "featured": false,
       "order": 120,
       "title": {
         "en": "Carboy Loop",
@@ -648,7 +633,6 @@
       "slug": "idle-energy-master",
       "category": "game",
       "group": "games",
-      "featured": false,
       "order": 130,
       "title": {
         "en": "Idle Energy Master",
@@ -687,7 +671,6 @@
       "slug": "autoasset-3d",
       "category": "3d-pipeline",
       "group": "visuals",
-      "featured": false,
       "order": 140,
       "title": {
         "en": "AutoAsset3D",
@@ -725,7 +708,6 @@
       "slug": "dance-showreel",
       "category": "digital-art",
       "group": "visuals",
-      "featured": false,
       "order": 150,
       "title": {
         "en": "Dance Showreel",
@@ -761,7 +743,6 @@
       "slug": "pixar-intro",
       "category": "digital-art",
       "group": "visuals",
-      "featured": false,
       "order": 160,
       "title": {
         "en": "Pixar Intro",

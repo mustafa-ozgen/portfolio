@@ -11,7 +11,7 @@ I am the founder of RigidPoly Fab and the solo developer of Marble Odyssey: Sand
 
 ## Museum & Interactive Installations
 
-Installations that bring sensors, electronics, software and image together in one visitor experience. Services: Interactive installation development, Projection mapping and projection content, Touchscreen applications, Sensor and microcontroller integration.
+Installations that bring sensors, electronics, software and image together in one visitor experience. Expertise: Interactive installation development, Projection mapping and projection content, Touchscreen applications, Sensor and microcontroller integration.
 
 - [Yeşilçam on the Line](https://mustafa-ozgen.github.io/portfolio/work/yesilcam-telefonda/): Istanbul Cinema Museum. This interactive experience for the Istanbul Cinema Museum brings to life phone scenes from classic Turkish cinema.
 - [Gobeklitepe - The Gathering](https://mustafa-ozgen.github.io/portfolio/work/gobeklitepe-gathering/): Cer Modern. This interactive installation features platforms inspired by the 12 stones in Göbeklitepe's circular areas. Each platform contains specially designed cavities for visitors to place their hands.
@@ -20,14 +20,14 @@ Installations that bring sensors, electronics, software and image together in on
 
 ## VR, AR & Digital Training
 
-Virtual environments for training, research and exhibition, running on headsets, tablets and desktop. Services: AR/VR training content, Virtual gallery and environment design, Real-time performance optimization.
+Virtual environments for training, research and exhibition, running on headsets, tablets and desktop. Expertise: AR/VR training content, Virtual gallery and environment design, Real-time performance optimization.
 
 - [TEDAŞ Digital Workshop](https://mustafa-ozgen.github.io/portfolio/work/tedas-digital-workshop/): TEDAŞ. As the lead 3D artist and technical director for TEDAŞ's digital training platform, I spearheaded the development of high-fidelity 3D assets and interactive educational content.
 - [Artvision VR](https://mustafa-ozgen.github.io/portfolio/work/artvision-vr/): This innovative virtual reality project redefines the museum experience in the digital realm while analyzing visitor-artwork interactions through scientific methods.
 
 ## Game Development
 
-Mobile and PC games, from first concept to store release. Services: Game development in Unity, Technical art, shaders and VFX, In-game 3D asset production.
+Mobile and PC games, from first concept to store release. Expertise: Game development in Unity, Technical art, shaders and VFX, In-game 3D asset production.
 
 - [Marble Odyssey: Sandbox](https://mustafa-ozgen.github.io/portfolio/work/marbleodyssey-sandbox/): Marble Odyssey: Sandbox is a mesmerizing marble simulator game set in a stunning space nebula environment. Build intricate marble runs on a beautiful grid-based wooden table with 6 different color themes.
 - [Hyper Drive](https://mustafa-ozgen.github.io/portfolio/work/hyper-drive/): Hyper Drive, which I developed, is a test project of an arcade-style vehicle sports game inspired by Rocket League, featuring fast-paced matches where players control futuristic vehicles to score goals.
@@ -36,7 +36,7 @@ Mobile and PC games, from first concept to store release. Services: Game develop
 
 ## 3D Production & Animation
 
-3D production for real-time and offline rendering, from technical models to motion graphics. Services: 3D modeling and PBR texturing, Animation and motion graphics, Asset pipeline development.
+3D production for real-time and offline rendering, from technical models to motion graphics. Expertise: 3D modeling and PBR texturing, Animation and motion graphics, Asset pipeline development.
 
 - [FNSS Tank Reference Modeling & Texturing](https://mustafa-ozgen.github.io/portfolio/work/fnss-tank/): FNSS. This project demonstrates a comprehensive digital asset pipeline for defense industry applications, focusing on the creation of a high-fidelity tank model for FNSS.
 - [Modular Industrial Warehouse Pack](https://mustafa-ozgen.github.io/portfolio/work/modular-industrial-warehouse-pack/): A modular industrial warehouse environment for stylized and semi-realistic games.

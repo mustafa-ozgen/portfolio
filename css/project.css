@@ -11,10 +11,19 @@
 .project-lead .player video { background: var(--stage); }
 
 .project-body { display: grid; grid-template-columns: minmax(15rem, 1fr) minmax(0, 2.35fr); gap: 2.5rem clamp(2rem, 5vw, 5rem); padding-block: clamp(3rem, 6vw, 5.5rem); }
-.facts > div { padding-block: .85rem; border-top: 1px solid var(--line); }
-.facts dt { color: var(--muted); font-size: .9375rem; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); gap: 1.25rem 2rem; margin-top: clamp(1.25rem, 2.5vw, 2rem); }
+.facts dt { color: var(--stage-muted); font-size: .9375rem; }
 .facts dd { font-weight: 600; }
-.facts a { color: var(--accent); text-underline-offset: .25em; }
+.facts a { text-underline-offset: .25em; }
+.specs { display: grid; grid-template-columns: 1fr 1fr; gap: 1.75rem 1.5rem; }
+.specs strong { display: block; font-size: clamp(2.25rem, 4vw, 3.75rem); font-stretch: 112%; font-weight: 600; line-height: 1; letter-spacing: -.03em; }
+.specs span { display: block; margin-top: .4rem; color: var(--muted); }
+.project-side:empty { display: none; }
+.project-side:empty + .project-text { grid-column: 1 / -1; }
+.project-text > p:first-child { max-width: 34ch; font-size: clamp(1.375rem, 2.3vw, 2.125rem); font-weight: 500; line-height: 1.35; letter-spacing: -.01em; }
+.project-lead { view-transition-name: lead; }
+.more { padding-block: var(--band); border-top: 1px solid var(--line); }
+.more h2 { margin-bottom: 2rem; }
 .project-text > p { max-width: 68ch; margin-bottom: 1.25rem; font-size: 1.1875rem; line-height: 1.65; }
 .project-text h2 { margin-block: 3rem 1.25rem; font-size: 1.5rem; }
 .tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); column-gap: 2rem; }

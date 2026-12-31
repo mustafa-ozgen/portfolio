@@ -31,6 +31,19 @@
   <link rel="stylesheet" href="{{root}}css/layout.css">
   <link rel="stylesheet" href="{{root}}css/work.css">
 {{css}}  <script type="application/ld+json">{{jsonld}}</script>
+  <script>
+    // Sayfa geçişi bitince (en geç 1 sn) çözülür; js/main.js içeriği ondan sonra yeniler.
+    window.pageShown = 'onpagereveal' in window ? new Promise((done) => {
+      setTimeout(done, 1000);
+      addEventListener('pagereveal', (event) => {
+        const move = event.viewTransition;
+        if (!move) return done();
+        move.ready.catch(() => {});
+        move.finished.then(done, done);
+      }, { once: true });
+    }) : null;
+  </script>
+  <noscript><style>.wall-section { display: none; }</style></noscript>
   <script type="module" src="{{root}}js/main.js"></script>
 </head>
 <body>

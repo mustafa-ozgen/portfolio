@@ -71,20 +71,29 @@ Bir proje yalnızca resim, yalnızca video, yalnızca GIF ya da karışık olabi
 | Alan | Açıklama |
 | --- | --- |
 | `draft` | `true` ise sitede görünmez |
-| `featured` | Ana sayfa vitrini; sıradaki ilk 5 proje gösterilir |
-| `order` | Küçük sayı önce gelir |
+| `order` | Sıralama; küçük sayı önce gelir (aşağıda) |
 | `category` | `resources/categories.json` içindeki bir alt kategori |
 | `title`, `subtitle`, `summary` | `{ "tr": "", "en": "" }`; paragraf arası `\n\n` |
 | `client`, `year`, `role` | İsteğe bağlı; boşsa sayfada görünmez |
+| `specs` | İsteğe bağlı teknik sayılar: `[{ "value": "35", "label": { "tr": "temel mesh", "en": "base meshes" } }]`. Boşsa görünmez |
 | `tools` | `[{ "name": "Unity", "use": { "tr": "", "en": "" } }]` |
 | `link` | `https://` ile başlayan adres veya boş |
 | `focus` | Kapak kırpma odağı, "yatay% dikey%". Üst kısım için `"50% 20%"` |
 | `captions` | `{ "1.png": { "tr": "", "en": "" } }` |
 | `preview` | İsteğe bağlı: `{ "file": "3.mp4", "start": 12 }` kart önizlemesinin kaynağı ve başlangıç saniyesi |
 
-## Hizmet ve kategori ekleme
+### Sıralama
 
-`resources/categories.json` iki seviyelidir: üst grup verilen hizmettir, altında proje kategorileri bulunur. Dosyaya yeni grup veya alt kategori ekleyip `build` çalıştırmak yeterlidir. İçinde yayınlanmış proje olmayan gruplar gizlenir.
+Projeler her yerde `order` değerine göre sıralanır; küçük sayı önce gelir. Eşitlikte klasör adının alfabetik sırası geçerlidir. Yeni projede değer 100'dür.
+
+- **Ana sayfadaki duvar ve raflar:** önce uzmanlık alanı (`resources/categories.json` içindeki sıra), alanın içinde `order`. Duvar her ziyarette rastgele bir noktadan başlar.
+- **Proje listesi:** alan ayrımı olmadan yalnızca `order`.
+- Araya proje koymak için aradaki bir sayıyı verin; örneğin 90 ile 120 arasına 95.
+- `order` değeri en küçük olan projenin görseli, ana sayfa bağlantısı paylaşıldığında da görünür.
+
+## Uzmanlık alanı ve kategori ekleme
+
+`resources/categories.json` iki seviyelidir: üst grup uzmanlık alanıdır, altında proje kategorileri bulunur. Dosyaya yeni grup veya alt kategori ekleyip `build` çalıştırmak yeterlidir. İçinde yayınlanmış proje olmayan gruplar gizlenir.
 
 Kişisel metinler, deneyim ve iletişim bilgileri `resources/info.json` içindedir. Bunları değiştirince de `build` çalıştırın.
 

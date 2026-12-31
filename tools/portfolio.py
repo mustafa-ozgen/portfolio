@@ -58,10 +58,10 @@ def categories() -> dict:
 def template(title: str, category: str) -> dict:
     both = {"tr": "", "en": ""}
     return {
-        "draft": True, "featured": False, "order": 100, "category": category,
+        "draft": True, "order": 100, "category": category,
         "title": {"tr": title, "en": title}, "subtitle": dict(both),
         "client": "", "year": "", "role": dict(both),
-        "summary": dict(both), "tools": [], "link": "", "focus": "50% 50%", "captions": {},
+        "summary": dict(both), "specs": [], "tools": [], "link": "", "focus": "50% 50%", "captions": {},
     }
 
 
@@ -187,6 +187,14 @@ def cover_of(items: list[dict]) -> list[dict]:
     return [items[0]["poster"]] if items else []
 
 
+def half_translated(value, path: str = "") -> list[str]:
+    """{ tr, en } alanlarından yalnızca biri dolu olanlar."""
+    if isinstance(value, dict) and value and set(value) <= {"tr", "en"}:
+        return [path] if bool(value.get("tr")) != bool(value.get("en")) else []
+    pairs = value.items() if isinstance(value, dict) else enumerate(value, 1) if isinstance(value, list) else ()
+    return [hit for key, item in pairs for hit in half_translated(item, f"{path}.{key}" if path else str(key))]
+
+
 def load_projects() -> tuple[list[dict], list[str], list[str]]:
     groups, published, errors, warnings = categories(), [], [], []
     for folder in project_dirs():
@@ -214,15 +222,23 @@ def load_projects() -> tuple[list[dict], list[str], list[str]]:
         focus = data.get("focus") or "50% 50%"
         if not re.fullmatch(r"\d{1,3}% \d{1,3}%", focus):
             problems.append('focus "yatay% dikey%" olmalı, örneğin "50% 20%"')
+        if not isinstance(data.get("order", 100), (int, float)):
+            problems.append("order tırnaksız bir sayı olmalı")
+        if not all(isinstance(t, dict) and t.get("name") for t in data.get("tools", [])):
+            problems.append("tools içindeki her satırda name gerekli")
+        if not all(isinstance(s, dict) and s.get("value") and s.get("label") for s in data.get("specs", [])):
+            problems.append("specs içindeki her satırda value ve label gerekli")
         if problems:
             errors += [f"{name}: {p}" for p in problems]
             continue
         for field in ("subtitle", "summary"):
             if not all(data.get(field, {}).get(lang) for lang in ("tr", "en")):
                 warnings.append(f"{name}: {field} metni eksik")
+        warnings += [f"{name}: {path} yalnızca bir dilde dolu" for path in half_translated(data)
+                     if path not in ("title", "subtitle", "summary")]
         published.append({
             "slug": name, "category": data["category"], "group": groups[data["category"]],
-            "featured": bool(data.get("featured")), "order": data.get("order", 100),
+            "order": data.get("order", 100),
             "title": data["title"], "subtitle": data.get("subtitle", {}), "client": data.get("client", ""),
             "year": data.get("year", ""), "tools": [t["name"] for t in data.get("tools", [])],
             "cover": cover, "focus": focus, "preview": items.get("preview", {}).get("file"),

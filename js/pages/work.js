@@ -1,4 +1,4 @@
-// Proje listesi: hizmet, alt kategori ve arama. Seçim adres çubuğunda saklanır.
+// Proje listesi: uzmanlık alanı, alt kategori ve arama. Seçim adres çubuğunda saklanır.
 import { esc } from '../dom.js';
 import { getLang, pick, t } from '../i18n.js';
 import { loadGroups, loadProjects } from '../store.js';
