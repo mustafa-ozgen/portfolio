@@ -502,13 +502,23 @@
           "h": 720
         },
         {
-          "file": "cover-png-1366.webp",
-          "w": 1366,
-          "h": 768
+          "file": "cover-png-1920.webp",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "file": "cover-png-2560.webp",
+          "w": 2560,
+          "h": 1440
+        },
+        {
+          "file": "cover-png-3840.webp",
+          "w": 3840,
+          "h": 2160
         }
       ],
       "focus": "50% 50%",
-      "preview": null
+      "preview": "preview.mp4"
     },
     {
       "slug": "motioncapture-toart",
