@@ -29,7 +29,7 @@ TEXT = {
         "home": "Home", "work": "Projects", "services": "Expertise", "experience": "Experience", "contact": "Contact",
         "see_work": "View projects", "touch": "Get in touch", "services_title": "Expertise and projects",
         "client": "Institution", "type": "Type", "field": "Field", "role": "Role", "year": "Year",
-        "tools": "Tools used", "tech": "Technologies and hardware", "link": "Open project link", "switch": "Türkçeye geç", "menu": "Menu",
+        "tools": "Software and tools", "tech": "Technologies and hardware", "link": "Open project link", "switch": "Türkçeye geç", "menu": "Menu",
     },
     "tr": {
         "home_desc": "RigidPoly Fab'ın kurucusu, Senior 3D & Technical Artist. Müze kurulumları, VR/AR eğitim, "
@@ -39,7 +39,7 @@ TEXT = {
         "home": "Ana sayfa", "work": "Projeler", "services": "Uzmanlık", "experience": "Deneyim",
         "contact": "İletişim", "see_work": "Projeleri incele", "touch": "İletişime geç",
         "services_title": "Uzmanlık alanları ve projeler", "client": "Kurum", "type": "Tür", "field": "Alan", "role": "Rol",
-        "year": "Yıl", "tools": "Kullanılan araçlar", "tech": "Teknolojiler ve donanım", "link": "Projenin bağlantısını aç",
+        "year": "Yıl", "tools": "Yazılım ve araçlar", "tech": "Teknolojiler ve donanım", "link": "Projenin bağlantısını aç",
         "switch": "Switch to English", "menu": "Menü",
     },
 }
