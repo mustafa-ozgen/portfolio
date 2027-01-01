@@ -122,7 +122,7 @@ def build_media(folders: list[Path], force: bool, prune: bool) -> list[str]:
                     (folder / "media" / file).unlink(missing_ok=True)
         elif missing and sources:
             print(f"BİLGİ {folder.name}: kaynağı olmayan medya korunuyor ({', '.join(missing)}). Silmek için: build --prune")
-        state[folder] = {"index": index, "old": old, "changed": force}
+        state[folder] = {"index": index, "old": old, "force": force}
 
     def work(job):
         folder, source = job
@@ -138,7 +138,6 @@ def build_media(folders: list[Path], force: bool, prune: bool) -> list[str]:
                 errors.append(f"{folder.name}/{source.name}: {error}")
             else:
                 state[folder]["old"][source.name] = item
-                state[folder]["changed"] = True
 
     def finish(folder):
         current = state[folder]
@@ -165,10 +164,11 @@ def build_preview(folder: Path, items: list[dict], current: dict) -> dict | None
         return None
     signature = [pick["src"], pick["sig"], wanted.get("start")]
     previous = current["index"].get("preview")
-    if previous and previous.get("sig") == signature and not current["changed"] \
+    source = folder / "source" / pick["src"]
+    # Kaynak yoksa --force da eskisini korur: sıkıştırılmış kopyadan yeniden üretmek kalite kaybettirir.
+    if previous and previous.get("sig") == signature and not (current["force"] and source.exists()) \
             and (folder / "media" / previous["file"]).exists():
         return previous
-    source = folder / "source" / pick["src"]
     if not source.exists():
         source = folder / "media" / pick["files"][-1]["file"]
     return {**media.make_preview(source, folder / "media", wanted.get("start")), "sig": signature}
