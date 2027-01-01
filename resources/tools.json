@@ -143,6 +143,14 @@
     },
     "icon": "envato.svg"
   },
+  "dropbox": {
+    "name": "Dropbox",
+    "about": {
+      "tr": "Bulut depolama ve dosya paylaşım servisi",
+      "en": "Cloud storage and file sharing service"
+    },
+    "icon": "dropbox.svg"
+  },
   "elevenlabs": {
     "name": "ElevenLabs",
     "about": {

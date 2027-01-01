@@ -1,0 +1,45 @@
+{
+  "draft": true,
+  "order": 100,
+  "category": "museum",
+  "title": {
+    "tr": "İstanbul Sinema Müzesi Ekranları",
+    "en": "Istanbul Cinema Museum Screens"
+  },
+  "subtitle": {
+    "tr": "Video Yayın ve İçerik Yönetim Yazılımı",
+    "en": "Video Streaming and Content Management Software"
+  },
+  "client": {
+    "tr": "İstanbul Sinema Müzesi",
+    "en": "Istanbul Cinema Museum"
+  },
+  "year": "2022",
+  "role": {
+    "tr": "",
+    "en": ""
+  },
+  "summary": {
+    "tr": "İstanbul Sinema Müzesi için geliştirdiğim bu yazılım, müzenin dış cephesindeki LED ekranlara ve iç mekândaki tüm monitörlere video yayını yapıyor. Ekranların içeriği tek bir arayüzden yönetiliyor.\n\nYeni videolar internet üzerinden yükleniyor ve ekranlardaki içerik uzaktan güncelleniyor. Sistemi TouchDesigner, Python, Dropbox ve Raspberry Pi ile kurdum.",
+    "en": "This software, which I developed for the Istanbul Cinema Museum, streams video to the LED screens on the museum's facade and to all of its indoor monitors. Content for the screens is managed from a single interface.\n\nNew videos are uploaded online, and the content on the screens is updated remotely. I built the system with TouchDesigner, Python, Dropbox and Raspberry Pi."
+  },
+  "tools": [
+    "touchdesigner",
+    "python",
+    "raspberry-pi",
+    "dropbox"
+  ],
+  "tech": [
+    {
+      "tr": "LED ekran",
+      "en": "LED display"
+    },
+    {
+      "tr": "Video yayını",
+      "en": "Video streaming"
+    }
+  ],
+  "link": "",
+  "focus": "50% 50%",
+  "captions": {}
+}
