@@ -142,6 +142,7 @@
       "year": "2019",
       "tools": [
         "Arduino",
+        "Python",
         {
           "tr": "LDR sensör ağı",
           "en": "LDR sensor network"

@@ -1,0 +1,113 @@
+{
+  "items": [
+    {
+      "src": "01.mp4",
+      "sig": [
+        1,
+        125031836,
+        1614161520
+      ],
+      "type": "video",
+      "files": [
+        {
+          "file": "01-mp4-720.mp4",
+          "w": 1620,
+          "h": 720
+        },
+        {
+          "file": "01-mp4-1080.mp4",
+          "w": 2430,
+          "h": 1080
+        },
+        {
+          "file": "01-mp4-1440.mp4",
+          "w": 3240,
+          "h": 1440
+        }
+      ],
+      "audio": true,
+      "duration": 95.4,
+      "poster": {
+        "file": "01-mp4-poster.webp",
+        "w": 2430,
+        "h": 1080
+      }
+    },
+    {
+      "src": "02-arayuz.png",
+      "sig": [
+        1,
+        1460678,
+        1798839746
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "02-arayuz-png-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "02-arayuz-png-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "02-arayuz-png-1920.webp",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "file": "02-arayuz-png-2560.webp",
+          "w": 2560,
+          "h": 1440
+        },
+        {
+          "file": "02-arayuz-png-3840.webp",
+          "w": 3840,
+          "h": 2160
+        }
+      ]
+    },
+    {
+      "src": "Screenshot 2027-01-02 002010.png",
+      "sig": [
+        1,
+        108502,
+        1798838427
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "screenshot-2027-01-02-002010-png-640.webp",
+          "w": 640,
+          "h": 371
+        },
+        {
+          "file": "screenshot-2027-01-02-002010-png-1280.webp",
+          "w": 1280,
+          "h": 743
+        },
+        {
+          "file": "screenshot-2027-01-02-002010-png-1418.webp",
+          "w": 1418,
+          "h": 823
+        }
+      ]
+    }
+  ],
+  "preview": {
+    "file": "preview.mp4",
+    "w": 1620,
+    "h": 720,
+    "sig": [
+      "01.mp4",
+      [
+        1,
+        125031836,
+        1614161520
+      ],
+      null
+    ]
+  }
+}
