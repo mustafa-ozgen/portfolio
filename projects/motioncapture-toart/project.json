@@ -21,39 +21,15 @@
     "en": "This project presents an artistic and abstract experience using real dancer motion data in a virtual environment. The motion capture data can be visualized in real-time through TouchDesigner, and human poses can be transferred from 2D camera feed to 3D space using pose estimation technology. Each sequence transforms raw human movement into captivating visual art, blending motion graph techniques with expressive digital choreography. Using Cinema 4D's advanced animation tools, each scene is designed to reflect unique artistic styles."
   },
   "tools": [
+    "touchdesigner",
+    "cinema-4d",
+    "octane-render",
+    "python"
+  ],
+  "tech": [
     {
-      "name": "TouchDesigner",
-      "use": {
-        "tr": "Gerçek zamanlı görselleştirme ve interaktif sistemler",
-        "en": "Real-time visualization and interactive systems"
-      }
-    },
-    {
-      "name": "Cinema 4D",
-      "use": {
-        "tr": "Karakter modelleme ve motion teknikleri",
-        "en": "Character modeling and motion techniques"
-      }
-    },
-    {
-      "name": {
-        "tr": "Motion Capture ve Pose Estimation sistemleri",
-        "en": "Motion Capture and Pose Estimation systems"
-      }
-    },
-    {
-      "name": "Octane Render",
-      "use": {
-        "tr": "Fotorealistik render ve ışıklandırma",
-        "en": "Photorealistic rendering and lighting"
-      }
-    },
-    {
-      "name": "Python",
-      "use": {
-        "tr": "Veri işleme ve analiz",
-        "en": "Data processing and analysis"
-      }
+      "tr": "Motion Capture ve Pose Estimation sistemleri",
+      "en": "Motion Capture and Pose Estimation systems"
     }
   ],
   "link": "https://youtu.be/gF7Cg6mt__Y",

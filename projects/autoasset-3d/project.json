@@ -21,42 +21,13 @@
     "en": "AutoAsset3D is an innovative pipeline that transforms 2D objects into game-ready 3D assets using artificial intelligence and various specialized tools. The system processes input images through a carefully designed workflow, producing optimized low-poly 3D models with texture optimization, making them immediately usable across all major game engines. This automated solution significantly reduces the time and technical expertise required for 3D asset creation."
   },
   "tools": [
-    {
-      "name": "Trellis AI",
-      "use": {
-        "tr": "Yapay zeka destekli görüntü işleme",
-        "en": "AI-powered image processing"
-      }
-    },
-    {
-      "name": "Meshlab",
-      "use": {
-        "tr": "3D mesh optimizasyonu",
-        "en": "3D mesh optimization"
-      }
-    },
-    {
-      "name": "Cinema 4D",
-      "use": {
-        "tr": "3D modelleme ve iyileştirme",
-        "en": "3D modeling and refinement"
-      }
-    },
-    {
-      "name": "Substance Painter",
-      "use": {
-        "tr": "Doku optimizasyonu",
-        "en": "Texture optimization"
-      }
-    },
-    {
-      "name": "Unity",
-      "use": {
-        "tr": "Final varlık testi ve doğrulama",
-        "en": "Final asset testing and validation"
-      }
-    }
+    "trellis-ai",
+    "meshlab",
+    "cinema-4d",
+    "substance-painter",
+    "unity"
   ],
+  "tech": [],
   "link": "",
   "captions": {}
 }

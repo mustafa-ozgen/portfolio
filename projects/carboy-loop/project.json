@@ -21,35 +21,12 @@
     "en": "Carboy Loop is an original hybrid-casual mobile game project that I developed. This project successfully implements modern mobile game design principles, inviting players to an entertaining and addictive experience. Optimized performance and smooth gameplay are supported by Unity's powerful physics engine and custom shader systems."
   },
   "tools": [
-    {
-      "name": "Unity Engine",
-      "use": {
-        "tr": "C# ile özel sistemler ve animasyon",
-        "en": "Custom systems with C# and animation"
-      }
-    },
-    {
-      "name": "Cinema 4D",
-      "use": {
-        "tr": "3D modelleme",
-        "en": "3D modeling"
-      }
-    },
-    {
-      "name": "Substance Painter",
-      "use": {
-        "tr": "PBR materyal tasarımı",
-        "en": "PBR material design"
-      }
-    },
-    {
-      "name": "Audacity",
-      "use": {
-        "tr": "Ses tasarımı ve optimizasyonu",
-        "en": "Sound design and optimization"
-      }
-    }
+    "unity",
+    "cinema-4d",
+    "substance-painter",
+    "audacity"
   ],
+  "tech": [],
   "link": "",
   "captions": {}
 }

@@ -24,26 +24,21 @@
     "en": "This interactive installation at the Istanbul Cinema Museum explores four iconic cameras that shaped cinema history. Technical specifications, behind-the-scenes footage, and historical context of Bell & Howell, Pathe, Super 8, and Arriflex cameras are presented on touchscreens. Using Holosonics directional speakers, audio narration is only audible directly in front of each unit."
   },
   "tools": [
+    "javascript"
+  ],
+  "tech": [
     {
-      "name": {
-        "tr": "JavaScript tabanlı interaktif frameworkler",
-        "en": "JavaScript-based interactive frameworks"
-      }
+      "tr": "İnteraktif frameworkler",
+      "en": "Interactive frameworks"
     },
     {
-      "name": {
-        "tr": "Dokunmatik ekran sistemleri",
-        "en": "Touchscreen systems"
-      }
+      "tr": "Dokunmatik ekran sistemleri",
+      "en": "Touchscreen systems"
     },
+    "Holosonics Audio Spotlight",
     {
-      "name": "Holosonics Audio Spotlight"
-    },
-    {
-      "name": {
-        "tr": "Medya senkronizasyon yazılımları",
-        "en": "Media synchronization software"
-      }
+      "tr": "Medya senkronizasyon yazılımları",
+      "en": "Media synchronization software"
     }
   ],
   "link": "https://en.reo-tek.com/kameradan-hikayeye",

@@ -21,27 +21,12 @@
     "en": "This project recreates the Pixar intro scene in a game engine, allowing for interactive manipulation of time, FPS, lighting, and physical environment. It demonstrates how to use Unity Engine to create a dynamic and engaging experience, enabling users to explore various aspects of the scene in real-time."
   },
   "tools": [
-    {
-      "name": "Unity Engine",
-      "use": {
-        "tr": "Transform kütüphanesi, SRP/URP/HDRP",
-        "en": "Transform library, SRP/URP/HDRP"
-      }
-    },
-    {
-      "name": "Cinema 4D",
-      "use": {
-        "tr": "3D modelleme ve UV haritalama",
-        "en": "3D modeling and UV mapping"
-      }
-    },
-    {
-      "name": "Substance Painter",
-      "use": {
-        "tr": "PBR materyal tasarımı",
-        "en": "PBR material design"
-      }
-    }
+    "unity",
+    "cinema-4d",
+    "substance-painter"
+  ],
+  "tech": [
+    "SRP/URP/HDRP"
   ],
   "link": "",
   "captions": {}

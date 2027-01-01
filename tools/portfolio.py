@@ -61,7 +61,7 @@ def template(title: str, category: str) -> dict:
         "draft": True, "order": 100, "category": category,
         "title": {"tr": title, "en": title}, "subtitle": dict(both),
         "client": "", "year": "", "role": dict(both),
-        "summary": dict(both), "specs": [], "tools": [], "link": "", "focus": "50% 50%", "captions": {},
+        "summary": dict(both), "tools": [], "tech": [], "link": "", "focus": "50% 50%", "captions": {},
     }
 
 
@@ -197,6 +197,11 @@ def half_translated(value, path: str = "") -> list[str]:
 
 def load_projects() -> tuple[list[dict], list[str], list[str]]:
     groups, published, errors, warnings = categories(), [], [], []
+    catalog = read_json(RESOURCES / "tools.json")
+    errors += [f"resources/tools.json: {key} için name ve iki dilde about gerekli" for key, tool in catalog.items()
+               if not (tool.get("name") and all(tool.get("about", {}).get(lang) for lang in ("tr", "en")))]
+    errors += [f"resources/tools.json: eksik logo resources/tools/{tool['icon']}" for tool in catalog.values()
+               if tool.get("icon") and not (RESOURCES / "tools" / tool["icon"]).exists()]
     for folder in project_dirs():
         name = folder.name
         if not (folder / "project.json").exists():
@@ -224,10 +229,10 @@ def load_projects() -> tuple[list[dict], list[str], list[str]]:
             problems.append('focus "yatay% dikey%" olmalı, örneğin "50% 20%"')
         if not isinstance(data.get("order", 100), (int, float)):
             problems.append("order tırnaksız bir sayı olmalı")
-        if not all(isinstance(t, dict) and t.get("name") for t in data.get("tools", [])):
-            problems.append("tools içindeki her satırda name gerekli")
-        if not all(isinstance(s, dict) and s.get("value") and s.get("label") for s in data.get("specs", [])):
-            problems.append("specs içindeki her satırda value ve label gerekli")
+        unknown = [str(key) for key in data.get("tools", []) if not isinstance(key, str) or key not in catalog]
+        if unknown:
+            problems.append(f"tools içinde tanımsız program: {', '.join(unknown)}. Önce resources/tools.json'a ekleyin; "
+                            f"tanımlı olanlar: {', '.join(catalog)}")
         if problems:
             errors += [f"{name}: {p}" for p in problems]
             continue
@@ -240,7 +245,7 @@ def load_projects() -> tuple[list[dict], list[str], list[str]]:
             "slug": name, "category": data["category"], "group": groups[data["category"]],
             "order": data.get("order", 100),
             "title": data["title"], "subtitle": data.get("subtitle", {}), "client": data.get("client", ""),
-            "year": data.get("year", ""), "tools": [t["name"] for t in data.get("tools", [])],
+            "year": data.get("year", ""), "tools": [catalog[key]["name"] for key in data.get("tools", [])] + data.get("tech", []),
             "cover": cover, "focus": focus, "preview": items.get("preview", {}).get("file"),
             "_data": data,
         })
@@ -271,7 +276,8 @@ def make_share_images(projects: list[dict]) -> list[str]:
 def write_site(projects: list[dict]) -> None:
     write_json(RESOURCES / "projects.json",
                {"projects": [{k: v for k, v in p.items() if not k.startswith("_")} for p in projects]})
-    site = pages.Site(ROOT, projects, read_json(RESOURCES / "info.json"), read_json(RESOURCES / "categories.json")["groups"])
+    site = pages.Site(ROOT, projects, read_json(RESOURCES / "info.json"), read_json(RESOURCES / "categories.json")["groups"],
+                      read_json(RESOURCES / "tools.json"))
     site.build()
     site.remove_stale()
     site.write_sitemap()

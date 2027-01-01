@@ -17,6 +17,7 @@ function load(path) {
 
 export const loadInfo = () => load('resources/info.json');
 export const loadGroups = () => load('resources/categories.json').then((data) => data.groups);
+export const loadTools = () => load('resources/tools.json');
 export const loadProjects = () => load('resources/projects.json').then((data) => data.projects);
 export const loadProject = (slug) => Promise.all([
   load(`projects/${slug}/project.json`),

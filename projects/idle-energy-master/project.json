@@ -21,49 +21,14 @@
     "en": "Idle Energy Master is a casual mobile game where players collect coins to develop wind turbines, solar panels, and nuclear plants. The game features a day-night cycle, allowing players to expand their area and unlock new platforms to increase earnings. This fun, relaxing, and stylized idle game offers an engaging experience for players looking to manage resources and grow their energy empire."
   },
   "tools": [
-    {
-      "name": "Unity Engine",
-      "use": {
-        "tr": "C# ile özel sistemler ve animasyon",
-        "en": "Custom systems with C# and animation"
-      }
-    },
-    {
-      "name": "Cinema 4D",
-      "use": {
-        "tr": "3D modelleme",
-        "en": "3D modeling"
-      }
-    },
-    {
-      "name": "Substance Painter",
-      "use": {
-        "tr": "PBR materyal tasarımı",
-        "en": "PBR material design"
-      }
-    },
-    {
-      "name": "Audacity",
-      "use": {
-        "tr": "Ses tasarımı ve optimizasyonu",
-        "en": "Sound design and optimization"
-      }
-    },
-    {
-      "name": "Octane Render",
-      "use": {
-        "tr": "Fotorealistik render",
-        "en": "Photorealistic rendering"
-      }
-    },
-    {
-      "name": "Figma",
-      "use": {
-        "tr": "UI/UX tasarımı",
-        "en": "UI/UX design"
-      }
-    }
+    "unity",
+    "cinema-4d",
+    "substance-painter",
+    "audacity",
+    "octane-render",
+    "figma"
   ],
+  "tech": [],
   "link": "https://youtu.be/12TehWtX1kw",
   "captions": {}
 }

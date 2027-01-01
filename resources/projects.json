@@ -19,13 +19,12 @@
       },
       "year": "",
       "tools": [
+        "Raspberry Pi",
+        "Python",
+        "Raspbian OS",
         {
-          "tr": "Raspberry Pi ve Raspbian OS",
-          "en": "Raspberry Pi and Raspbian OS"
-        },
-        {
-          "tr": "Python ile gömülü sistem yazılımı",
-          "en": "Embedded system software with Python"
+          "tr": "Gömülü sistem yazılımı",
+          "en": "Embedded system software"
         },
         {
           "tr": "Sensör entegrasyonu ve donanım kontrolü",
@@ -64,10 +63,10 @@
       "year": "",
       "tools": [
         "Cinema 4D",
-        "Substance Painter",
+        "Substance 3D Painter",
         "Marmoset Toolbag",
         "Materialize",
-        "Unity Engine"
+        "Unity"
       ],
       "cover": [
         {
@@ -100,9 +99,9 @@
       "client": "",
       "year": "2025",
       "tools": [
-        "Unity Engine",
+        "Unity",
         "Cinema 4D",
-        "Substance Painter",
+        "Substance 3D Painter",
         "Audacity",
         "Envato Elements"
       ],
@@ -142,9 +141,10 @@
       "client": "Cer Modern",
       "year": "",
       "tools": [
+        "Arduino",
         {
-          "tr": "Arduino ve LDR sensör ağı",
-          "en": "Arduino and LDR sensor network"
+          "tr": "LDR sensör ağı",
+          "en": "LDR sensor network"
         },
         {
           "tr": "Serial port üzerinden gerçek zamanlı veri iletişimi",
@@ -183,10 +183,10 @@
       "year": "",
       "tools": [
         "Cinema 4D",
-        "Substance Painter",
-        "Photoshop",
+        "Substance 3D Painter",
+        "Adobe Photoshop",
         "GIMP",
-        "Unity Engine"
+        "Unity"
       ],
       "cover": [
         {
@@ -222,9 +222,10 @@
       },
       "year": "",
       "tools": [
+        "JavaScript",
         {
-          "tr": "JavaScript tabanlı interaktif frameworkler",
-          "en": "JavaScript-based interactive frameworks"
+          "tr": "İnteraktif frameworkler",
+          "en": "Interactive frameworks"
         },
         {
           "tr": "Dokunmatik ekran sistemleri",
@@ -267,9 +268,10 @@
       "client": "UN Women",
       "year": "",
       "tools": [
+        "C++",
         {
-          "tr": "Mikrodenetleyici ve C++ yazılımı",
-          "en": "Microcontroller and C++ software"
+          "tr": "Mikrodenetleyici yazılımı",
+          "en": "Microcontroller software"
         },
         {
           "tr": "PCB üzerinde güç yönetimi",
@@ -311,7 +313,8 @@
       "client": "",
       "year": "2026",
       "tools": [
-        "Unity 6",
+        "Unity",
+        "Unity 6 URP",
         "PBR"
       ],
       "cover": [
@@ -360,14 +363,10 @@
       "client": "",
       "year": "",
       "tools": [
-        {
-          "tr": "Unity 6 HDRP ve Cinema 4D",
-          "en": "Unity 6 HDRP and Cinema 4D"
-        },
-        {
-          "tr": "Steam VR entegrasyonu",
-          "en": "Steam VR integration"
-        },
+        "Unity",
+        "Cinema 4D",
+        "SteamVR",
+        "Unity 6 HDRP",
         {
           "tr": "Özel veri toplama ve analiz sistemleri",
           "en": "Custom data collection and analysis systems"
@@ -408,10 +407,10 @@
       "client": "",
       "year": "",
       "tools": [
-        "Unity Engine",
+        "Unity",
         "Cinema 4D",
-        "Substance Painter",
-        "ElevenLabs.io",
+        "Substance 3D Painter",
+        "ElevenLabs",
         "Envato Elements"
       ],
       "cover": [
@@ -447,12 +446,12 @@
       "tools": [
         "TouchDesigner",
         "Cinema 4D",
+        "OctaneRender",
+        "Python",
         {
           "tr": "Motion Capture ve Pose Estimation sistemleri",
           "en": "Motion Capture and Pose Estimation systems"
-        },
-        "Octane Render",
-        "Python"
+        }
       ],
       "cover": [
         {
@@ -485,8 +484,9 @@
       "client": "",
       "year": "2026",
       "tools": [
-        "Unity 6",
-        "Shader Graph"
+        "Unity",
+        "Shader Graph",
+        "Unity 6 URP"
       ],
       "cover": [
         {
@@ -534,7 +534,8 @@
       "client": "",
       "year": "2026",
       "tools": [
-        "Unity 6",
+        "Unity",
+        "Unity 6 URP",
         "PBR"
       ],
       "cover": [
@@ -583,10 +584,11 @@
       "client": "",
       "year": "",
       "tools": [
-        "Unity / Unreal Engine",
+        "Unity",
+        "Unreal Engine",
         "Cinema 4D",
-        "Substance Painter",
-        "Octane Render",
+        "Substance 3D Painter",
+        "OctaneRender",
         "GIMP"
       ],
       "cover": [
@@ -620,9 +622,9 @@
       "client": "",
       "year": "",
       "tools": [
-        "Unity Engine",
+        "Unity",
         "Cinema 4D",
-        "Substance Painter",
+        "Substance 3D Painter",
         "Audacity"
       ],
       "cover": [
@@ -656,11 +658,11 @@
       "client": "",
       "year": "",
       "tools": [
-        "Unity Engine",
+        "Unity",
         "Cinema 4D",
-        "Substance Painter",
+        "Substance 3D Painter",
         "Audacity",
-        "Octane Render",
+        "OctaneRender",
         "Figma"
       ],
       "cover": [
@@ -695,9 +697,9 @@
       "year": "",
       "tools": [
         "Trellis AI",
-        "Meshlab",
+        "MeshLab",
         "Cinema 4D",
-        "Substance Painter",
+        "Substance 3D Painter",
         "Unity"
       ],
       "cover": [
@@ -733,7 +735,7 @@
       "tools": [
         "Cinema 4D",
         "Mixamo",
-        "Octane Render"
+        "OctaneRender"
       ],
       "cover": [
         {
@@ -766,9 +768,10 @@
       "client": "",
       "year": "",
       "tools": [
-        "Unity Engine",
+        "Unity",
         "Cinema 4D",
-        "Substance Painter"
+        "Substance 3D Painter",
+        "SRP/URP/HDRP"
       ],
       "cover": [
         {

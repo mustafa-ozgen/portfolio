@@ -21,42 +21,13 @@
     "en": "Hyper Drive, which I developed, is a test project of an arcade-style vehicle sports game inspired by Rocket League, featuring fast-paced matches where players control futuristic vehicles to score goals. The game combines arcade-style driving physics with strategic ball control mechanics, where vehicles can manipulate a special ball. Players compete in a futuristic arena with two goal pipes, engaging in impactful vehicle-to-vehicle collisions. The project emphasizes technical excellence through its sophisticated visual effects system, realistic collision response, and AI-generated voice lines that enhance the futuristic atmosphere. The universal input system supports both joystick and keyboard controls, making it accessible for both single and multiplayer modes."
   },
   "tools": [
-    {
-      "name": "Unity Engine",
-      "use": {
-        "tr": "Arcade fiziği, ağ yapısı ve görsel efektler",
-        "en": "Arcade physics, networking, and visual effects"
-      }
-    },
-    {
-      "name": "Cinema 4D",
-      "use": {
-        "tr": "3D modelleme ve çevre tasarımı",
-        "en": "3D modeling and environment design"
-      }
-    },
-    {
-      "name": "Substance Painter",
-      "use": {
-        "tr": "PBR materyal oluşturma",
-        "en": "PBR material creation"
-      }
-    },
-    {
-      "name": "ElevenLabs.io",
-      "use": {
-        "tr": "Yapay zeka ses üretimi",
-        "en": "AI voice generation"
-      }
-    },
-    {
-      "name": "Envato Elements",
-      "use": {
-        "tr": "Arkaplan müziği",
-        "en": "Background music"
-      }
-    }
+    "unity",
+    "cinema-4d",
+    "substance-painter",
+    "elevenlabs",
+    "envato-elements"
   ],
+  "tech": [],
   "link": "https://youtu.be/7pBXQeXOM4M",
   "captions": {}
 }

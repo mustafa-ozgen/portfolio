@@ -21,23 +21,20 @@
     "en": "This installation offers an interactive experience addressing social violence and its effects. As visitors walk beneath rings of light symbolizing innocence, they witness the memories of violence victims. The shadows of approaching visitors add a dimension that questions the concept of innocence."
   },
   "tools": [
+    "cpp"
+  ],
+  "tech": [
     {
-      "name": {
-        "tr": "Mikrodenetleyici ve C++ yazılımı",
-        "en": "Microcontroller and C++ software"
-      }
+      "tr": "Mikrodenetleyici yazılımı",
+      "en": "Microcontroller software"
     },
     {
-      "name": {
-        "tr": "PCB üzerinde güç yönetimi",
-        "en": "Power management on PCB"
-      }
+      "tr": "PCB üzerinde güç yönetimi",
+      "en": "Power management on PCB"
     },
     {
-      "name": {
-        "tr": "Sensör ve LED kontrol sistemleri",
-        "en": "Sensor and LED control systems"
-      }
+      "tr": "Sensör ve LED kontrol sistemleri",
+      "en": "Sensor and LED control systems"
     }
   ],
   "link": "https://eca.unwomen.org/en/news/stories/2019/11/un-women-urges-to-light-the-dark",

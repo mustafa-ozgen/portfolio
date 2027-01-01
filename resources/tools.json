@@ -1,0 +1,194 @@
+{
+  "unity": {
+    "name": "Unity",
+    "about": {
+      "tr": "Gerçek zamanlı 3D ve oyun motoru",
+      "en": "Real-time 3D and game engine"
+    },
+    "icon": "unity.svg"
+  },
+  "unreal-engine": {
+    "name": "Unreal Engine",
+    "about": {
+      "tr": "Gerçek zamanlı 3D ve oyun motoru",
+      "en": "Real-time 3D and game engine"
+    },
+    "icon": "unreal-engine.svg"
+  },
+  "shader-graph": {
+    "name": "Shader Graph",
+    "about": {
+      "tr": "Unity'nin görsel shader düzenleyicisi",
+      "en": "Unity's visual shader editor"
+    },
+    "icon": "unity.svg"
+  },
+  "cinema-4d": {
+    "name": "Cinema 4D",
+    "about": {
+      "tr": "3D modelleme, animasyon ve render yazılımı",
+      "en": "3D modeling, animation and rendering software"
+    },
+    "icon": "cinema-4d.png"
+  },
+  "substance-painter": {
+    "name": "Substance 3D Painter",
+    "about": {
+      "tr": "3D doku boyama yazılımı",
+      "en": "3D texture painting software"
+    },
+    "icon": "substance-painter.png"
+  },
+  "octane-render": {
+    "name": "OctaneRender",
+    "about": {
+      "tr": "GPU tabanlı render motoru",
+      "en": "GPU-accelerated render engine"
+    },
+    "icon": "octane-render.png"
+  },
+  "marmoset-toolbag": {
+    "name": "Marmoset Toolbag",
+    "about": {
+      "tr": "3D render, doku ve bake yazılımı",
+      "en": "3D rendering, texturing and baking software"
+    },
+    "icon": "marmoset-toolbag.png"
+  },
+  "mixamo": {
+    "name": "Mixamo",
+    "about": {
+      "tr": "3D karakter rig ve animasyon servisi",
+      "en": "3D character rigging and animation service"
+    },
+    "icon": "mixamo.png"
+  },
+  "meshlab": {
+    "name": "MeshLab",
+    "about": {
+      "tr": "3D mesh işleme yazılımı",
+      "en": "3D mesh processing software"
+    },
+    "icon": "meshlab.png"
+  },
+  "materialize": {
+    "name": "Materialize",
+    "about": {
+      "tr": "Görselden materyal dokusu üretme aracı",
+      "en": "Image-to-material texture tool"
+    },
+    "icon": "materialize.png"
+  },
+  "trellis-ai": {
+    "name": "Trellis AI",
+    "about": {
+      "tr": "Yapay zekâ ile 3D model üretimi",
+      "en": "AI 3D model generation"
+    },
+    "icon": ""
+  },
+  "photoshop": {
+    "name": "Adobe Photoshop",
+    "about": {
+      "tr": "Görsel düzenleme yazılımı",
+      "en": "Image editing software"
+    },
+    "icon": "photoshop.svg"
+  },
+  "gimp": {
+    "name": "GIMP",
+    "about": {
+      "tr": "Görsel düzenleme programı",
+      "en": "Image manipulation program"
+    },
+    "icon": "gimp.svg"
+  },
+  "figma": {
+    "name": "Figma",
+    "about": {
+      "tr": "Arayüz tasarım aracı",
+      "en": "Interface design tool"
+    },
+    "icon": "figma.svg"
+  },
+  "audacity": {
+    "name": "Audacity",
+    "about": {
+      "tr": "Ses kayıt ve düzenleme yazılımı",
+      "en": "Audio recording and editing software"
+    },
+    "icon": "audacity.svg"
+  },
+  "envato-elements": {
+    "name": "Envato Elements",
+    "about": {
+      "tr": "Yaratıcı içerik kütüphanesi",
+      "en": "Creative asset library"
+    },
+    "icon": "envato.svg"
+  },
+  "elevenlabs": {
+    "name": "ElevenLabs",
+    "about": {
+      "tr": "Yapay zekâ ses üretim platformu",
+      "en": "AI voice generation platform"
+    },
+    "icon": "elevenlabs.svg"
+  },
+  "touchdesigner": {
+    "name": "TouchDesigner",
+    "about": {
+      "tr": "Gerçek zamanlı etkileşimli görsel içerik platformu",
+      "en": "Real-time interactive visual content platform"
+    },
+    "icon": "touchdesigner.png"
+  },
+  "steamvr": {
+    "name": "SteamVR",
+    "about": {
+      "tr": "Sanal gerçeklik platformu",
+      "en": "Virtual reality platform"
+    },
+    "icon": "steamvr.svg"
+  },
+  "arduino": {
+    "name": "Arduino",
+    "about": {
+      "tr": "Açık kaynak elektronik platformu",
+      "en": "Open-source electronics platform"
+    },
+    "icon": "arduino.svg"
+  },
+  "raspberry-pi": {
+    "name": "Raspberry Pi",
+    "about": {
+      "tr": "Tek kartlı bilgisayar",
+      "en": "Single-board computer"
+    },
+    "icon": "raspberry-pi.svg"
+  },
+  "python": {
+    "name": "Python",
+    "about": {
+      "tr": "Programlama dili",
+      "en": "Programming language"
+    },
+    "icon": "python.svg"
+  },
+  "cpp": {
+    "name": "C++",
+    "about": {
+      "tr": "Programlama dili",
+      "en": "Programming language"
+    },
+    "icon": "cpp.svg"
+  },
+  "javascript": {
+    "name": "JavaScript",
+    "about": {
+      "tr": "Programlama dili",
+      "en": "Programming language"
+    },
+    "icon": "javascript.svg"
+  }
+}

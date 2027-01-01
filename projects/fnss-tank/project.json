@@ -21,42 +21,13 @@
     "en": "This project demonstrates a comprehensive digital asset pipeline for defense industry applications, focusing on the creation of a high-fidelity tank model for FNSS. The workflow encompasses detailed reference-based modeling, advanced PBR texturing workflows, and mechanical system implementation. The model features multiple camouflage patterns and fully functional mechanical components, optimized for both real-time game engines and high-quality rendering pipelines. The project showcases expertise in technical asset creation, UV optimization, and material authoring for defense industry applications."
   },
   "tools": [
-    {
-      "name": "Cinema 4D",
-      "use": {
-        "tr": "Yüksek detaylı modelleme, mekanik rigging ve UV optimizasyonu",
-        "en": "High-poly modeling, mechanical rigging, and UV optimization"
-      }
-    },
-    {
-      "name": "Substance Painter",
-      "use": {
-        "tr": "PBR materyal iş akışları ve doku üretimi",
-        "en": "PBR material workflows and texture authoring"
-      }
-    },
-    {
-      "name": "Marmoset Toolbag",
-      "use": {
-        "tr": "Gerçek zamanlı önizleme ve materyal doğrulama",
-        "en": "Real-time preview and material validation"
-      }
-    },
-    {
-      "name": "Materialize",
-      "use": {
-        "tr": "Doku işleme ve optimizasyonu",
-        "en": "Texture processing and optimization"
-      }
-    },
-    {
-      "name": "Unity Engine",
-      "use": {
-        "tr": "Teknik implementasyon ve performans testi",
-        "en": "Technical implementation and performance testing"
-      }
-    }
+    "cinema-4d",
+    "substance-painter",
+    "marmoset-toolbag",
+    "materialize",
+    "unity"
   ],
+  "tech": [],
   "link": "",
   "captions": {}
 }

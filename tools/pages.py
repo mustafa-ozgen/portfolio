@@ -29,7 +29,7 @@ TEXT = {
         "home": "Home", "work": "Projects", "services": "Expertise", "experience": "Experience", "contact": "Contact",
         "see_work": "View projects", "touch": "Get in touch", "services_title": "Expertise and projects",
         "client": "Institution", "type": "Type", "field": "Field", "role": "Role", "year": "Year",
-        "tools": "Tools used", "link": "Open project link", "switch": "Türkçeye geç", "menu": "Menu",
+        "tools": "Tools used", "tech": "Technologies and hardware", "link": "Open project link", "switch": "Türkçeye geç", "menu": "Menu",
     },
     "tr": {
         "home_desc": "RigidPoly Fab'ın kurucusu, Senior 3D & Technical Artist. Müze kurulumları, VR/AR eğitim, "
@@ -39,7 +39,7 @@ TEXT = {
         "home": "Ana sayfa", "work": "Projeler", "services": "Uzmanlık", "experience": "Deneyim",
         "contact": "İletişim", "see_work": "Projeleri incele", "touch": "İletişime geç",
         "services_title": "Uzmanlık alanları ve projeler", "client": "Kurum", "type": "Tür", "field": "Alan", "role": "Rol",
-        "year": "Yıl", "tools": "Kullanılan araçlar", "link": "Projenin bağlantısını aç",
+        "year": "Yıl", "tools": "Kullanılan araçlar", "tech": "Teknolojiler ve donanım", "link": "Projenin bağlantısını aç",
         "switch": "Switch to English", "menu": "Menü",
     },
 }
@@ -67,8 +67,8 @@ def page_url(path: str, lang: str) -> str:
 
 
 class Site:
-    def __init__(self, root: Path, projects: list[dict], info: dict, groups: list[dict]):
-        self.root, self.projects, self.info, self.groups = root, projects, info, groups
+    def __init__(self, root: Path, projects: list[dict], info: dict, groups: list[dict], catalog: dict):
+        self.root, self.projects, self.info, self.groups, self.catalog = root, projects, info, groups, catalog
         self.template = (root / "tools" / "page.template.html").read_text(encoding="utf-8")
         self.changed: set[str] = set()
 
@@ -165,6 +165,12 @@ class Site:
         return (f'<section class="wrap work"><div class="work-head"><h1>{TEXT[lang]["work_title"]}</h1></div>'
                 f'<div class="grid">{"".join(self.card(p, root, home, lang, 2) for p in self.projects)}</div></section>')
 
+    @staticmethod
+    def tool_icon(tool: dict, root: str) -> str:
+        if not tool.get("icon"):
+            return f'<i aria-hidden="true">{esc(tool["name"][0])}</i>'
+        return f'<img src="{root}resources/tools/{esc(tool["icon"])}" width="32" height="32" alt="" loading="lazy">'
+
     def project_body(self, project: dict, root: str, home: str, lang: str) -> str:
         t, data = TEXT[lang], project["_data"]
         group = next(g for g in self.groups if g["id"] == project["group"])
@@ -175,14 +181,15 @@ class Site:
         text = "".join(f"<p>{esc(p)}</p>" for p in pick(data.get("summary"), lang).split("\n\n") if p)
         if data.get("link"):
             text += f'<a class="button" href="{esc(data["link"])}">{t["link"]}</a>'
-        specs = "".join(f'<li><strong>{esc(pick(s["value"], lang))}</strong><span>{esc(pick(s["label"], lang))}</span></li>'
-                        for s in data.get("specs", []))
-        side = f'<ul class="specs">{specs}</ul>' if specs else ""
+        side = ""
         if data.get("tools"):
-            tools = "".join(f'<li><strong>{esc(pick(tool["name"], lang))}</strong>'
-                            + (f'<span>{esc(pick(tool["use"], lang))}</span>' if tool.get("use") else "") + "</li>"
-                            for tool in data["tools"])
+            tools = "".join(f'<li>{self.tool_icon(tool, root)}<strong>{esc(tool["name"])}</strong>'
+                            f'<span>{esc(pick(tool["about"], lang))}</span></li>'
+                            for tool in (self.catalog[key] for key in data["tools"]))
             side += f'<h2>{t["tools"]}</h2><ul class="tools">{tools}</ul>'
+        if data.get("tech"):
+            tech = "".join(f"<li>{esc(pick(item, lang))}</li>" for item in data["tech"])
+            side += f'<h2>{t["tech"]}</h2><ul class="tech">{tech}</ul>'
         siblings = [p for p in self.projects if p["group"] == project["group"] and p is not project]
         more = (f'<section class="wrap more"><h2>{esc(pick(group["title"], lang))}</h2>'
                 f'{self.spines(siblings, root, home, lang, 3)}</section>') if siblings else ""
@@ -258,7 +265,7 @@ class Site:
                 "creator": {"@id": PERSON_ID},
                 "keywords": [pick(group["title"], lang), pick(group["categories"][project["category"]], lang),
                              *filter(None, [pick(project["client"], lang)]),
-                             *(pick(tool["name"], lang) for tool in data.get("tools", []))]}
+                             *(pick(name, lang) for name in project["tools"])]}
         if data.get("year"):
             work["dateCreated"] = str(data["year"])
         if link:

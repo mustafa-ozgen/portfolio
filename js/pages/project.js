@@ -1,7 +1,7 @@
-import { arrow, esc, groupUrl, projectUrl } from '../dom.js';
+import { ROOT, arrow, esc, groupUrl, projectUrl } from '../dom.js';
 import { mountSpines, spines } from '../components/spines.js';
 import { pick, t } from '../i18n.js';
-import { loadGroups, loadProject, loadProjects } from '../store.js';
+import { loadGroups, loadProject, loadProjects, loadTools } from '../store.js';
 import { galleryRows, loopVideo, mediaPath, mountPlayer, picture, playInView, videoPlayer } from '../media.js';
 
 const COVER = /^(cover|kapak|thumbnail)\./i;
@@ -17,10 +17,15 @@ function facts(project, group) {
   return `<dl class="facts">${rows.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
 }
 
-// İsteğe bağlı teknik sayılar: project.json içinde "specs". Boşsa görünmez.
-function specs(project) {
-  const list = project.specs ?? [];
-  return list.length ? `<ul class="specs">${list.map((s) => `<li><strong>${esc(pick(s.value))}</strong><span>${esc(pick(s.label))}</span></li>`).join('')}</ul>` : '';
+// Program adı, logosu ve tanımı bütün projelerde aynıdır: resources/tools.json.
+function toolList(project, catalog) {
+  const tools = (project.tools ?? []).map((key) => catalog[key]);
+  const tech = project.tech ?? [];
+  const icon = (tool) => (tool.icon
+    ? `<img src="${ROOT}resources/tools/${esc(tool.icon)}" width="32" height="32" alt="" loading="lazy">`
+    : `<i aria-hidden="true">${esc(tool.name[0])}</i>`);
+  return (tools.length ? `<h2>${t('tools')}</h2><ul class="tools">${tools.map((tool) => `<li>${icon(tool)}<strong>${esc(tool.name)}</strong><span>${esc(pick(tool.about))}</span></li>`).join('')}</ul>` : '')
+    + (tech.length ? `<h2>${t('tech')}</h2><ul class="tech">${tech.map((item) => `<li>${esc(pick(item))}</li>`).join('')}</ul>` : '');
 }
 
 // Yalnızca görseller büyütülür; GIF'ler yerinde oynar.
@@ -100,7 +105,7 @@ function mountZoom(main) {
 
 export async function renderProject(main) {
   const { slug } = document.documentElement.dataset;
-  const [[project, media], projects, groups] = await Promise.all([loadProject(slug), loadProjects(), loadGroups()]);
+  const [[project, media], projects, groups, catalog] = await Promise.all([loadProject(slug), loadProjects(), loadGroups(), loadTools()]);
   const index = projects.findIndex((p) => p.slug === slug);
   const next = projects[(index + 1) % projects.length];
   const group = groups.find((g) => project.category in g.categories);
@@ -111,7 +116,6 @@ export async function renderProject(main) {
   const rest = media.items.filter((i) => i !== lead && !(i.type === 'image' && COVER.test(i.src)));
   const cover = media.items.find((i) => i.type === 'image' && COVER.test(i.src));
   const poster = cover?.files.find((f) => f.w >= 1280)?.file;
-  const tools = project.tools ?? [];
 
   main.innerHTML = `<article class="project">
     <header class="project-top"><div class="wrap">
@@ -126,7 +130,7 @@ export async function renderProject(main) {
         ${pick(project.summary).split('\n\n').filter(Boolean).map((p) => `<p>${esc(p)}</p>`).join('')}
         ${project.link ? `<a class="button" href="${esc(project.link)}" target="_blank" rel="noopener noreferrer">${t('external')}</a>` : ''}
       </div>
-      <div class="project-side">${specs(project)}${tools.length ? `<h2>${t('tools')}</h2><ul class="tools">${tools.map((tool) => `<li><strong>${esc(pick(tool.name))}</strong>${tool.use ? `<span>${esc(pick(tool.use))}</span>` : ''}</li>`).join('')}</ul>` : ''}</div>
+      <div class="project-side">${toolList(project, catalog)}</div>
     </div>
     ${rest.length ? `<section class="wrap gallery" aria-label="${t('gallery')}">${galleryRows(rest).map((row) => `<div class="row" style="--sum:${row.reduce((sum, cell) => sum + cell.ratio, 0).toFixed(4)}">${row.map((cell) => figure(slug, cell, project)).join('')}</div>`).join('')}</section>` : ''}
     ${siblings.length ? `<section class="wrap more"><h2>${esc(pick(group.title))}</h2>${spines(siblings, 3)}</section>` : ''}
