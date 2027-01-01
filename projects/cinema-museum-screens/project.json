@@ -1,5 +1,5 @@
 {
-  "draft": true,
+  "draft": false,
   "order": 100,
   "category": "museum",
   "title": {
@@ -40,7 +40,7 @@
     }
   ],
   "link": "",
-  "focus": "50% 50%",
+  "focus": "8% 50%",
   "captions": {
     "02-arayuz.png": {
       "tr": "Ekranların yayın kontrol paneli",

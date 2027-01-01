@@ -430,6 +430,63 @@
       "preview": "preview.mp4"
     },
     {
+      "slug": "cinema-museum-screens",
+      "category": "museum",
+      "group": "experiences",
+      "order": 100,
+      "title": {
+        "tr": "İstanbul Sinema Müzesi Ekranları",
+        "en": "Istanbul Cinema Museum Screens"
+      },
+      "subtitle": {
+        "tr": "Video Yayın ve İçerik Yönetim Yazılımı",
+        "en": "Video Streaming and Content Management Software"
+      },
+      "client": {
+        "tr": "İstanbul Sinema Müzesi",
+        "en": "Istanbul Cinema Museum"
+      },
+      "year": "2022",
+      "tools": [
+        "TouchDesigner",
+        "Python",
+        "Raspberry Pi",
+        "Dropbox",
+        {
+          "tr": "LED ekran",
+          "en": "LED display"
+        },
+        {
+          "tr": "Video yayını",
+          "en": "Video streaming"
+        }
+      ],
+      "cover": [
+        {
+          "file": "cover-png-640.webp",
+          "w": 640,
+          "h": 284
+        },
+        {
+          "file": "cover-png-1280.webp",
+          "w": 1280,
+          "h": 569
+        },
+        {
+          "file": "cover-png-1920.webp",
+          "w": 1920,
+          "h": 853
+        },
+        {
+          "file": "cover-png-2430.webp",
+          "w": 2430,
+          "h": 1080
+        }
+      ],
+      "focus": "8% 50%",
+      "preview": "preview.mp4"
+    },
+    {
       "slug": "dynamapper",
       "category": "digital-art",
       "group": "visuals",

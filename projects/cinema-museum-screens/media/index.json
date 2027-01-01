@@ -70,6 +70,37 @@
       ]
     },
     {
+      "src": "cover.png",
+      "sig": [
+        1,
+        1507654,
+        1798840436
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "cover-png-640.webp",
+          "w": 640,
+          "h": 284
+        },
+        {
+          "file": "cover-png-1280.webp",
+          "w": 1280,
+          "h": 569
+        },
+        {
+          "file": "cover-png-1920.webp",
+          "w": 1920,
+          "h": 853
+        },
+        {
+          "file": "cover-png-2430.webp",
+          "w": 2430,
+          "h": 1080
+        }
+      ]
+    },
+    {
       "src": "Screenshot 2027-01-02 002010.png",
       "sig": [
         1,
@@ -95,6 +126,18 @@
         }
       ]
     }
+  ],
+  "og": [
+    1,
+    "cover-png-1280.webp",
+    1280,
+    569,
+    "8% 50%",
+    [
+      1,
+      1507654,
+      1798840436
+    ]
   ],
   "preview": {
     "file": "preview.mp4",
