@@ -175,13 +175,14 @@ class Site:
         text = "".join(f"<p>{esc(p)}</p>" for p in pick(data.get("summary"), lang).split("\n\n") if p)
         if data.get("link"):
             text += f'<a class="button" href="{esc(data["link"])}">{t["link"]}</a>'
+        specs = "".join(f'<li><strong>{esc(pick(s["value"], lang))}</strong><span>{esc(pick(s["label"], lang))}</span></li>'
+                        for s in data.get("specs", []))
+        side = f'<ul class="specs">{specs}</ul>' if specs else ""
         if data.get("tools"):
             tools = "".join(f'<li><strong>{esc(pick(tool["name"], lang))}</strong>'
                             + (f'<span>{esc(pick(tool["use"], lang))}</span>' if tool.get("use") else "") + "</li>"
                             for tool in data["tools"])
-            text += f'<h2>{t["tools"]}</h2><ul class="tools">{tools}</ul>'
-        specs = "".join(f'<li><strong>{esc(pick(s["value"], lang))}</strong><span>{esc(pick(s["label"], lang))}</span></li>'
-                        for s in data.get("specs", []))
+            side += f'<h2>{t["tools"]}</h2><ul class="tools">{tools}</ul>'
         siblings = [p for p in self.projects if p["group"] == project["group"] and p is not project]
         more = (f'<section class="wrap more"><h2>{esc(pick(group["title"], lang))}</h2>'
                 f'{self.spines(siblings, root, home, lang, 3)}</section>') if siblings else ""
@@ -189,8 +190,8 @@ class Site:
                 f'<h1>{esc(pick(project["title"], lang))}</h1>'
                 f'<div class="project-lead">{self.image(project, root, lang, 1280)}></div>'
                 f'<dl class="facts">{facts}</dl></div></header>'
-                f'<div class="wrap project-body"><div class="project-side">{f"<ul class={chr(34)}specs{chr(34)}>{specs}</ul>" if specs else ""}</div>'
-                f'<div class="project-text">{text}</div></div>{more}</article>')
+                f'<div class="wrap project-body"><div class="project-text">{text}</div>'
+                f'<div class="project-side">{side}</div></div>{more}</article>')
 
     def write(self, path: str, page: str, lang: str, *, title: str, description: str, image: str, body, graph: list,
               css: str, slug: str = "", kind: str = "website") -> None:

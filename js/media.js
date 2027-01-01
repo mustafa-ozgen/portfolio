@@ -70,30 +70,29 @@ export function playInView(root) {
 }
 
 // Galeri satırları: her satır aynı yükseklikte biter, oranlar esnetilmeden korunur.
-// Yalnızca aşırı dar veya geniş medya sınıra kadar kırpılır; tamamı büyütünce görünür.
-const RATIO_LIMITS = { image: [0.75, 2.2], loop: [0.75, 2.2], video: [0.5625, 2.4] };
-const ROW_TARGET = 2.75;
+// Yalnızca aşırı dar veya geniş görsel sınıra kadar kırpılır; tamamı büyütünce görünür.
+const RATIO_LIMITS = { image: [0.75, 2.2], loop: [0.5625, 2.4], video: [0.5625, 2.4] };
+const ROW_TARGET = 3.3; // Satırdaki oranların ideal toplamı: yan yana iki 16:9 medya.
+const ROW_MAX = 5;
 
+// Bütün bölünmeleri karşılaştırır. Tek medyalı satır cezalıdır: biri kalıp diğerlerinden büyük görünmesin.
+// Eşit durumda kalabalık satır alta gelir.
 export function galleryRows(items) {
-  const rows = [];
-  let row = [];
-  let sum = 0;
-  const close = () => { rows.push(row); row = []; sum = 0; };
-  for (const item of items) {
+  const cells = items.map((item) => {
     const { w, h } = item.files[0];
     const [min, max] = RATIO_LIMITS[item.type];
-    const ratio = Math.min(Math.max(w / h, min), max);
-    // Medyayı eklemek satırı hedeften daha çok uzaklaştırıyorsa yeni satıra geç.
-    if (row.length && Math.abs(sum + ratio - ROW_TARGET) > Math.abs(sum - ROW_TARGET)) close();
-    row.push({ item, ratio });
-    sum += ratio;
-    if (sum >= ROW_TARGET) close();
+    return { item, ratio: Math.min(Math.max(w / h, min), max) };
+  });
+  const best = [{ cost: 0, rows: [] }];
+  for (let end = 1; end <= cells.length; end += 1) {
+    best[end] = { cost: Infinity };
+    let sum = 0;
+    for (let start = end - 1; start >= Math.max(0, end - ROW_MAX); start -= 1) {
+      sum += cells[start].ratio;
+      const alone = end - start === 1 ? 1 : 0;
+      const cost = best[start].cost + Math.log(sum / ROW_TARGET) ** 2 + alone;
+      if (cost < best[end].cost + 1e-9) best[end] = { cost, rows: [...best[start].rows, cells.slice(start, end)] };
+    }
   }
-  if (row.length) {
-    const previous = rows[rows.length - 1];
-    // Son satırda tek başına kalan dar medyayı önceki satıra al.
-    if (previous && sum < 1.4 && previous.length < 4) previous.push(...row);
-    else rows.push(row);
-  }
-  return rows;
+  return best[cells.length].rows;
 }
