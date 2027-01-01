@@ -1,0 +1,608 @@
+{
+  "items": [
+    {
+      "src": "3.JPG",
+      "sig": [
+        1,
+        131505,
+        1639058687
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "3-jpg-640.webp",
+          "w": 640,
+          "h": 390
+        },
+        {
+          "file": "3-jpg-1280.webp",
+          "w": 1280,
+          "h": 780
+        },
+        {
+          "file": "3-jpg-1519.webp",
+          "w": 1519,
+          "h": 926
+        }
+      ]
+    },
+    {
+      "src": "BucketA.JPG",
+      "sig": [
+        1,
+        459969,
+        1641993557
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "bucketa-jpg-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "bucketa-jpg-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "bucketa-jpg-1920.webp",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "file": "bucketa-jpg-2560.webp",
+          "w": 2560,
+          "h": 1440
+        },
+        {
+          "file": "bucketa-jpg-3840.webp",
+          "w": 3840,
+          "h": 2160
+        }
+      ]
+    },
+    {
+      "src": "ChestB.JPG",
+      "sig": [
+        1,
+        436648,
+        1641722485
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "chestb-jpg-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "chestb-jpg-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "chestb-jpg-1920.webp",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "file": "chestb-jpg-2560.webp",
+          "w": 2560,
+          "h": 1440
+        },
+        {
+          "file": "chestb-jpg-3840.webp",
+          "w": 3840,
+          "h": 2160
+        }
+      ]
+    },
+    {
+      "src": "CoffeeCrasherA.JPG",
+      "sig": [
+        1,
+        739543,
+        1641399796
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "coffeecrashera-jpg-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "coffeecrashera-jpg-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "coffeecrashera-jpg-1920.webp",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "file": "coffeecrashera-jpg-2560.webp",
+          "w": 2560,
+          "h": 1440
+        },
+        {
+          "file": "coffeecrashera-jpg-3840.webp",
+          "w": 3840,
+          "h": 2160
+        }
+      ]
+    },
+    {
+      "src": "cover.png",
+      "sig": [
+        1,
+        473449,
+        1798837213
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "cover-png-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "cover-png-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "cover-png-1366.webp",
+          "w": 1366,
+          "h": 768
+        }
+      ]
+    },
+    {
+      "src": "CrateA1.JPG",
+      "sig": [
+        1,
+        963806,
+        1641827524
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "cratea1-jpg-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "cratea1-jpg-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "cratea1-jpg-1920.webp",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "file": "cratea1-jpg-2560.webp",
+          "w": 2560,
+          "h": 1440
+        },
+        {
+          "file": "cratea1-jpg-3840.webp",
+          "w": 3840,
+          "h": 2160
+        }
+      ]
+    },
+    {
+      "src": "DispenserB.JPG",
+      "sig": [
+        1,
+        438375,
+        1641904518
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "dispenserb-jpg-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "dispenserb-jpg-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "dispenserb-jpg-1920.webp",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "file": "dispenserb-jpg-2560.webp",
+          "w": 2560,
+          "h": 1440
+        },
+        {
+          "file": "dispenserb-jpg-3840.webp",
+          "w": 3840,
+          "h": 2160
+        }
+      ]
+    },
+    {
+      "src": "HandBagVar2.JPG",
+      "sig": [
+        1,
+        758201,
+        1640776416
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "handbagvar2-jpg-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "handbagvar2-jpg-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "handbagvar2-jpg-1920.webp",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "file": "handbagvar2-jpg-2560.webp",
+          "w": 2560,
+          "h": 1440
+        },
+        {
+          "file": "handbagvar2-jpg-3840.webp",
+          "w": 3840,
+          "h": 2160
+        }
+      ]
+    },
+    {
+      "src": "OttoGrindStoneVar1.JPG",
+      "sig": [
+        1,
+        485098,
+        1641300698
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "ottogrindstonevar1-jpg-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "ottogrindstonevar1-jpg-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "ottogrindstonevar1-jpg-1920.webp",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "file": "ottogrindstonevar1-jpg-2560.webp",
+          "w": 2560,
+          "h": 1440
+        },
+        {
+          "file": "ottogrindstonevar1-jpg-3840.webp",
+          "w": 3840,
+          "h": 2160
+        }
+      ]
+    },
+    {
+      "src": "PowderA.JPG",
+      "sig": [
+        1,
+        554721,
+        1641471906
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "powdera-jpg-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "powdera-jpg-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "powdera-jpg-1920.webp",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "file": "powdera-jpg-2560.webp",
+          "w": 2560,
+          "h": 1440
+        },
+        {
+          "file": "powdera-jpg-3840.webp",
+          "w": 3840,
+          "h": 2160
+        }
+      ]
+    },
+    {
+      "src": "rev1.JPG",
+      "sig": [
+        1,
+        1412508,
+        1639415083
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "rev1-jpg-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "rev1-jpg-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "rev1-jpg-1920.webp",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "file": "rev1-jpg-2560.webp",
+          "w": 2560,
+          "h": 1440
+        },
+        {
+          "file": "rev1-jpg-3840.webp",
+          "w": 3840,
+          "h": 2160
+        }
+      ]
+    },
+    {
+      "src": "rev7.JPG",
+      "sig": [
+        1,
+        806137,
+        1639574840
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "rev7-jpg-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "rev7-jpg-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "rev7-jpg-1920.webp",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "file": "rev7-jpg-2560.webp",
+          "w": 2560,
+          "h": 1440
+        },
+        {
+          "file": "rev7-jpg-3840.webp",
+          "w": 3840,
+          "h": 2160
+        }
+      ]
+    },
+    {
+      "src": "Screenshot 2021-12-23 162804.jpg",
+      "sig": [
+        1,
+        665506,
+        1640266085
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "screenshot-2021-12-23-162804-jpg-640.webp",
+          "w": 640,
+          "h": 308
+        },
+        {
+          "file": "screenshot-2021-12-23-162804-jpg-1280.webp",
+          "w": 1280,
+          "h": 615
+        },
+        {
+          "file": "screenshot-2021-12-23-162804-jpg-1920.webp",
+          "w": 1920,
+          "h": 923
+        },
+        {
+          "file": "screenshot-2021-12-23-162804-jpg-2560.webp",
+          "w": 2560,
+          "h": 1231
+        },
+        {
+          "file": "screenshot-2021-12-23-162804-jpg-2808.webp",
+          "w": 2808,
+          "h": 1350
+        }
+      ]
+    },
+    {
+      "src": "Screenshot 2021-12-24 144922.jpg",
+      "sig": [
+        1,
+        652994,
+        1640346565
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "screenshot-2021-12-24-144922-jpg-640.webp",
+          "w": 640,
+          "h": 301
+        },
+        {
+          "file": "screenshot-2021-12-24-144922-jpg-1280.webp",
+          "w": 1280,
+          "h": 603
+        },
+        {
+          "file": "screenshot-2021-12-24-144922-jpg-1920.webp",
+          "w": 1920,
+          "h": 904
+        },
+        {
+          "file": "screenshot-2021-12-24-144922-jpg-2560.webp",
+          "w": 2560,
+          "h": 1205
+        },
+        {
+          "file": "screenshot-2021-12-24-144922-jpg-3730.webp",
+          "w": 3730,
+          "h": 1756
+        }
+      ]
+    },
+    {
+      "src": "StaffBvar1_2.JPG",
+      "sig": [
+        1,
+        227577,
+        1640695384
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "staffbvar1-2-jpg-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "staffbvar1-2-jpg-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "staffbvar1-2-jpg-1920.webp",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "file": "staffbvar1-2-jpg-2560.webp",
+          "w": 2560,
+          "h": 1440
+        },
+        {
+          "file": "staffbvar1-2-jpg-3840.webp",
+          "w": 3840,
+          "h": 2160
+        }
+      ]
+    },
+    {
+      "src": "TableA.JPG",
+      "sig": [
+        1,
+        465938,
+        1641478211
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "tablea-jpg-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "tablea-jpg-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "tablea-jpg-1920.webp",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "file": "tablea-jpg-2560.webp",
+          "w": 2560,
+          "h": 1440
+        },
+        {
+          "file": "tablea-jpg-3840.webp",
+          "w": 3840,
+          "h": 2160
+        }
+      ]
+    },
+    {
+      "src": "tbrender_001.png",
+      "sig": [
+        1,
+        10184616,
+        1640956616
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "tbrender-001-png-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "tbrender-001-png-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "tbrender-001-png-1920.webp",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "file": "tbrender-001-png-2560.webp",
+          "w": 2560,
+          "h": 1440
+        },
+        {
+          "file": "tbrender-001-png-3840.webp",
+          "w": 3840,
+          "h": 2160
+        }
+      ]
+    }
+  ],
+  "og": [
+    1,
+    "cover-png-1280.webp",
+    1280,
+    720,
+    "50% 50%",
+    [
+      1,
+      473449,
+      1798837213
+    ]
+  ]
+}

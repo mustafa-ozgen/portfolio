@@ -1,0 +1,34 @@
+{
+  "draft": false,
+  "order": 100,
+  "category": "3d-pipeline",
+  "title": {
+    "tr": "GoArt",
+    "en": "GoArt"
+  },
+  "subtitle": {
+    "tr": "Mobil Uygulama için 3D Yapılar ve NFT Objeler",
+    "en": "3D Buildings and NFT Objects for a Mobile App"
+  },
+  "client": "",
+  "year": "2021–2022",
+  "role": {
+    "tr": "",
+    "en": ""
+  },
+  "summary": {
+    "tr": "RoofStacks bünyesindeki GoArt uygulaması için Cinema 4D ve Substance 3D Painter ile hazırladığım 3D yapılar ve NFT objeler. Celsus Kütüphanesi'ni ve dönemin evlerini modelledim ve kapladım.\n\nYapıların mobil cihazlarda akıcı çalışması için simetrik parçaları mirror modelleme ile kurdum, topolojiyi ve UV yerleşimini optimize ettim.\n\nDöneme ait sandık, kasa, dispenser ve şemsiye gibi objeleri ise yüksek kaliteli NFT'ler olarak modelledim.",
+    "en": "3D buildings and NFT objects I created with Cinema 4D and Substance 3D Painter for GoArt, a mobile app by RoofStacks. I modeled and textured the Library of Celsus and houses of the same period.\n\nTo keep the buildings running smoothly on mobile devices, I used mirror modeling for symmetrical parts and optimized the topology and UV layout.\n\nI also modeled period objects such as a chest, crate, dispenser and umbrella as high-quality NFTs."
+  },
+  "tools": [
+    "cinema-4d",
+    "substance-painter",
+    "marmoset-toolbag",
+    "materialize",
+    "unity"
+  ],
+  "tech": [],
+  "link": "https://www.youtube.com/watch?v=swOvVof1wfI",
+  "focus": "50% 50%",
+  "captions": {}
+}
