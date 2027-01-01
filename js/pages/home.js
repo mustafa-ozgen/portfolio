@@ -31,11 +31,13 @@ function service(group, projects) {
   </section>`;
 }
 
-function duration(startDate) {
-  const start = new Date(startDate);
+function duration(startDate, endDate) {
+  // Ay metinden okunur; Date ile okumak ziyaretçinin saat dilimine göre ayı kaydırabilir.
+  const month = (date) => { const [y, m] = date.split('-').map(Number); return y * 12 + m; };
   const now = new Date();
-  // LinkedIn gibi, başlangıç ve içinde bulunulan ay dahil sayılır.
-  const total = Math.max(0, (now.getFullYear() - start.getFullYear()) * 12 + now.getMonth() - start.getMonth() + 1);
+  const end = endDate ? month(endDate) : now.getFullYear() * 12 + now.getMonth() + 1;
+  // LinkedIn gibi, başlangıç ve bitiş (sürüyorsa içinde bulunulan) ayı dahil sayılır.
+  const total = Math.max(0, end - month(startDate) + 1);
   const parts = [[Math.floor(total / 12), t('years')], [total % 12, t('months')]];
   return parts.filter(([n]) => n).map(([n, unit]) => `${n} ${unit}`).join(' ');
 }
@@ -47,7 +49,7 @@ function experience(info) {
       ${pick(info.about).map((p) => `<p>${esc(p)}</p>`).join('')}
     </div>
     <ol class="jobs">${info.experience.map((job) => `<li>
-      <div class="job-time">${esc(pick(job.period))}${job.startDate ? `<span>${duration(job.startDate)}</span>` : ''}</div>
+      <div class="job-time">${esc(pick(job.period))}${job.startDate ? `<span>${duration(job.startDate, job.endDate)}</span>` : ''}</div>
       <div><h3>${esc(job.company)}</h3><p class="job-title">${esc(pick(job.title))}</p>
         <ul>${job.details[getLang()].map((d) => `<li>${esc(d)}</li>`).join('')}</ul></div>
     </li>`).join('')}</ol>
