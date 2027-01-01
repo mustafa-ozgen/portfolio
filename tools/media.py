@@ -21,6 +21,10 @@ IMAGE_LONG_EDGES = (640, 1280, 1920, 2560, 3840)
 IMAGE_QUALITY = 84
 # kısa kenar -> (CRF, en yüksek bit hızı kbit/s)
 VIDEO_TIERS = {720: (21, 5000), 1080: (21, 9000), 1440: (22, 16000), 2160: (23, 30000)}
+# Döngüler kendiliğinden yüklenir: kısa olan yüksek kalite alır, uzun olan hafif kalır.
+LOOP_TIER, LOOP_MB, LOOP_RATES = 1080, 6, (4000, 14000)
+# 02-loop.mp4, 03-loop-kure.mov; carboy-loop.mp4 gibi proje adları döngü sayılmaz
+LOOP_NAME = re.compile(r"(\d+[-_. ]*)?loop(?![a-z])", re.I)
 MAX_VIDEO_MB = 90  # GitHub tek dosyada 100 MB sınırı koyar
 PREVIEW_SECONDS = 6
 
@@ -116,11 +120,18 @@ def make_video(source: Path, folder: Path, stem: str) -> dict:
     is_gif = source.suffix.lower() == ".gif"
     if is_gif and info["duration"] <= 0.15:
         return make_image(source, folder, stem)
+    named_loop = not is_gif and bool(LOOP_NAME.match(source.stem))
+    is_loop = is_gif or named_loop
     short = min(info["w"], info["h"])
     tiers = [t for t in VIDEO_TIERS if t <= short] or [short]
+    if named_loop:
+        tiers = [min(tiers[-1], LOOP_TIER)]
     files = []
     for tier in tiers:
         crf, maxrate = VIDEO_TIERS.get(tier, (20, 5000))
+        if named_loop:
+            low, high = LOOP_RATES
+            maxrate = max(low, min(high, int(LOOP_MB * 8000 / max(info["duration"], 1))))
         if info["duration"]:
             maxrate = min(maxrate, int(MAX_VIDEO_MB * 8000 / info["duration"]) - 200)
         if maxrate < 500:
@@ -133,12 +144,12 @@ def make_video(source: Path, folder: Path, stem: str) -> dict:
         else:
             options = ["-vf", video_filter(info, tier), "-c:v", "libx264", "-preset", "slow",
                        "-crf", crf, "-maxrate", f"{maxrate}k", "-bufsize", f"{maxrate * 2}k"]
-        options += ["-an"] if is_gif else ["-c:a", "aac", "-b:a", "160k", "-ac", "2"]
+        options += ["-an"] if is_loop else ["-c:a", "aac", "-b:a", "160k", "-ac", "2"]
         ffmpeg(source, folder / name, "-map", "0:v:0", "-map", "0:a:0?", *options,
                "-map_metadata", "-1", "-movflags", "+faststart")
         files.append(describe(folder, name))
-    item = {"type": "loop" if is_gif else "video", "files": files,
-            "audio": info["audio"], "duration": round(info["duration"], 1)}
+    item = {"type": "loop" if is_loop else "video", "files": files,
+            "audio": info["audio"] and not is_loop, "duration": round(info["duration"], 1)}
     item["poster"] = make_poster(source, folder, stem, info)
     return item
 

@@ -429,6 +429,46 @@
       "preview": "preview.mp4"
     },
     {
+      "slug": "dynamapper",
+      "category": "digital-art",
+      "group": "visuals",
+      "order": 100,
+      "title": {
+        "tr": "DynaMapper",
+        "en": "DynaMapper"
+      },
+      "subtitle": {
+        "tr": "Projection Mapping Video İçerikleri",
+        "en": "Projection Mapping Video Content"
+      },
+      "client": "",
+      "year": "",
+      "tools": [
+        "Cinema 4D",
+        "OctaneRender",
+        "Projection mapping"
+      ],
+      "cover": [
+        {
+          "file": "cover-png-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "cover-png-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "cover-png-1920.webp",
+          "w": 1920,
+          "h": 1080
+        }
+      ],
+      "focus": "50% 50%",
+      "preview": "preview.mp4"
+    },
+    {
       "slug": "motioncapture-toart",
       "category": "digital-art",
       "group": "visuals",

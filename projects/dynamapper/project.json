@@ -1,0 +1,33 @@
+{
+  "draft": false,
+  "order": 100,
+  "category": "digital-art",
+  "title": {
+    "tr": "DynaMapper",
+    "en": "DynaMapper"
+  },
+  "subtitle": {
+    "tr": "Projection Mapping Video İçerikleri",
+    "en": "Projection Mapping Video Content"
+  },
+  "client": "",
+  "year": "",
+  "role": {
+    "tr": "",
+    "en": ""
+  },
+  "summary": {
+    "tr": "Reo-tek'in projection mapping uygulaması DynaMapper için Cinema 4D ve Octane Render ile hazırladığım döngü video içerikleri. Kullanıcılar bu videoları uygulama içinde seçip projeksiyonla duvarlara ve farklı yüzeylere yansıtabiliyor.\n\nİçerikler iki gruptan oluşuyor: tüylü karakterlerin dans ettiği Furry Dances paketi ve kesintisiz dönen soyut geometrik animasyonlar. Furry Dances, App Store'da uygulama içi satın alma olarak sunuluyor.",
+    "en": "Looping video content I created with Cinema 4D and Octane Render for DynaMapper, Reo-tek's projection mapping app. Users select these videos in the app and project them onto walls and other surfaces.\n\nThe content falls into two groups: Furry Dances, a pack of dancing furry characters, and seamlessly looping abstract geometric animations. Furry Dances is available on the App Store as an in-app purchase."
+  },
+  "tools": [
+    "cinema-4d",
+    "octane-render"
+  ],
+  "tech": [
+    "Projection mapping"
+  ],
+  "link": "https://apps.apple.com/tr/app/dynamapper/id1136686918?l=tr",
+  "focus": "50% 50%",
+  "captions": {}
+}
