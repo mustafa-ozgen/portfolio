@@ -44,10 +44,15 @@
 .gallery .quality { position: absolute; top: .75rem; right: .75rem; margin: 0; padding-left: .75rem; border-radius: 4px; background: rgb(16 18 20 / .8); color: #fff; }
 .gallery figcaption { margin-top: .6rem; color: var(--muted); font-size: .9375rem; }
 
-.lightbox { width: 100vw; height: 100dvh; max-width: none; max-height: none; padding: 1rem; border: 0; background: #0b0c0e; }
-.lightbox-view { display: grid; place-items: center; height: 100%; }
-.lightbox-view > * { max-width: 100%; max-height: calc(100dvh - 2rem); object-fit: contain; }
-.lightbox button { position: fixed; top: 1rem; right: 1rem; z-index: 1; min-height: 2.75rem; padding: 0 1.1rem; border: 0; border-radius: 4px; background: #fff; color: #101214; font-weight: 600; }
+.lightbox { width: 100vw; height: 100dvh; max-width: none; max-height: none; padding: 0; border: 0; background: #0b0c0e; }
+.lightbox-view { display: grid; place-items: center; width: 100%; height: 100%; padding: 1rem 5.5rem; border: 0; background: none; cursor: zoom-out; touch-action: pan-y pinch-zoom; user-select: none; }
+.lightbox-view:focus-visible { outline-offset: -3px; }
+.lightbox-view img { max-width: 100%; max-height: calc(100dvh - 2rem); object-fit: contain; }
+.lightbox-step { position: fixed; top: calc(50% - 1.5rem); right: 1.25rem; display: grid; place-items: center; width: 3rem; height: 3rem; padding: 0; border: 1px solid #7b858c; border-radius: 4px; background: var(--stage); color: var(--stage-text); font-size: 1.25rem; cursor: pointer; }
+.lightbox-step[data-step="-1"] { right: auto; left: 1.25rem; }
+.lightbox-step[data-step="-1"] .arrow { rotate: 180deg; }
+.lightbox-step:hover { background: var(--stage-text); color: var(--stage); }
+.lightbox :focus-visible { outline-color: #8fb0ff; }
 
 .next { display: block; border-top: 1px solid var(--line); background: var(--surface); text-decoration: none; }
 .next .wrap { display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding-block: 2.5rem; }
@@ -60,4 +65,8 @@
 @media (max-width: 640px) {
   .row { flex-direction: column; max-width: none; }
   .row figure { flex: none; width: 100%; }
+  .lightbox-view { padding: 1rem 1rem 5.5rem; }
+  .lightbox-view img { max-height: calc(100dvh - 6.5rem); }
+  .lightbox-step { top: auto; bottom: 1.25rem; right: calc(50% - 3.5rem); }
+  .lightbox-step[data-step="-1"] { left: calc(50% - 3.5rem); }
 }

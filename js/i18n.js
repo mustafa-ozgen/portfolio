@@ -11,6 +11,7 @@ const TEXT = {
     results: (n) => `${n} proje`, none: 'Bu seçimle eşleşen proje yok.', clear: 'Filtreleri temizle',
     client: 'Kurum', type: 'Tür', field: 'Alan', year: 'Yıl', role: 'Rol', tools: 'Kullanılan araçlar', gallery: 'Galeri',
     external: 'Projenin bağlantısını aç', next: 'Sıradaki proje', quality: 'Kalite', original: 'Tam boy aç', close: 'Kapat',
+    previousImage: 'Önceki görsel', nextImage: 'Sonraki görsel',
     error: 'İçerik yüklenemedi. Sayfayı yenileyin.', years: 'yıl', months: 'ay', top: 'Yukarı dön',
   },
   en: {
@@ -24,6 +25,7 @@ const TEXT = {
     results: (n) => `${n} ${n === 1 ? 'project' : 'projects'}`, none: 'No projects match this selection.', clear: 'Clear filters',
     client: 'Institution', type: 'Type', field: 'Field', year: 'Year', role: 'Role', tools: 'Tools used', gallery: 'Gallery',
     external: 'Open project link', next: 'Next project', quality: 'Quality', original: 'Open full size', close: 'Close',
+    previousImage: 'Previous image', nextImage: 'Next image',
     error: 'The content could not be loaded. Please refresh the page.', years: 'yr', months: 'mo', top: 'Back to top',
   },
 };

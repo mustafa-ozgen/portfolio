@@ -48,19 +48,54 @@ function chooseLead(items) {
     ?? items.find((i) => i.type === 'image') ?? items[0];
 }
 
+// Büyük görünüm: oklar, klavye okları veya kaydırma ile gezilir; görsele tıklayınca ya da Esc ile kapanır.
 function mountZoom(main) {
   const dialog = main.querySelector('dialog');
-  main.querySelectorAll('.zoom').forEach((link) => link.addEventListener('click', (event) => {
+  const view = dialog.querySelector('.lightbox-view');
+  const image = view.querySelector('img');
+  const links = [...main.querySelectorAll('.zoom')];
+  let index = 0;
+  let startX = null;
+  let swiped = false;
+
+  const at = (i) => links[(i + links.length) % links.length];
+  const show = (i) => {
+    index = (i + links.length) % links.length;
+    image.src = links[index].href;
+    image.alt = links[index].querySelector('img').alt;
+    // Komşular önceden iner, geçişte boş ekran görünmez.
+    [at(index + 1), at(index - 1)].forEach((link) => { new Image().src = link.href; });
+  };
+  const step = (by) => links.length > 1 && show(index + by);
+
+  links.forEach((link, i) => link.addEventListener('click', (event) => {
     if (event.ctrlKey || event.metaKey || event.shiftKey) return;
     event.preventDefault();
-    const view = document.createElement('img');
-    view.alt = link.querySelector('img').alt;
-    view.src = link.href;
-    dialog.querySelector('.lightbox-view').replaceChildren(view);
+    show(i);
     dialog.showModal();
   }));
-  dialog.addEventListener('click', () => dialog.close());
-  dialog.addEventListener('close', () => dialog.querySelector('.lightbox-view').replaceChildren());
+  dialog.querySelectorAll('[data-step]').forEach((button) => {
+    button.hidden = links.length < 2;
+    button.addEventListener('click', () => step(Number(button.dataset.step)));
+  });
+  dialog.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowRight') step(1);
+    if (event.key === 'ArrowLeft') step(-1);
+  });
+  view.addEventListener('pointerdown', (event) => { startX = event.isPrimary ? event.clientX : null; swiped = false; });
+  view.addEventListener('pointerup', (event) => {
+    if (startX === null) return;
+    const moved = event.clientX - startX;
+    startX = null;
+    if (Math.abs(moved) < 40) return;
+    swiped = true;
+    step(moved < 0 ? 1 : -1);
+  });
+  view.addEventListener('pointercancel', () => { startX = null; });
+  view.addEventListener('click', () => {
+    if (!swiped) dialog.close();
+    swiped = false;
+  });
 }
 
 export async function renderProject(main) {
@@ -98,7 +133,11 @@ export async function renderProject(main) {
     ${next && next.slug !== slug ? `<a class="next" href="${projectUrl(next.slug)}"><div class="wrap">
       <div><span>${t('next')}</span><strong>${esc(pick(next.title))}${arrow}</strong></div>
       ${picture(next.slug, next.cover, { sizes: '400px', focus: next.focus })}</div></a>` : ''}
-    <dialog class="lightbox" aria-label="${t('gallery')}"><button type="button">${t('close')}</button><div class="lightbox-view"></div></dialog>
+    <dialog class="lightbox" aria-label="${t('gallery')}">
+      <button class="lightbox-view" type="button" aria-label="${t('close')}" autofocus><img alt="" draggable="false"></button>
+      <button class="lightbox-step" type="button" data-step="-1" aria-label="${t('previousImage')}">${arrow}</button>
+      <button class="lightbox-step" type="button" data-step="1" aria-label="${t('nextImage')}">${arrow}</button>
+    </dialog>
   </article>`;
 
   if (lead.type === 'video') mountPlayer(main.querySelector('.project-lead .player'), slug, lead);
