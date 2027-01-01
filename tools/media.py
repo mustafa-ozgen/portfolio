@@ -124,7 +124,8 @@ def make_video(source: Path, folder: Path, stem: str) -> dict:
     named_loop = not is_gif and bool(LOOP_NAME.match(source.stem))
     is_loop = is_gif or named_loop
     short = min(info["w"], info["h"])
-    tiers = [t for t in VIDEO_TIERS if t <= short] or [short]
+    # Tek sürüm: kaynağın izin verdiği en yüksek kalite (en fazla 1080p).
+    tiers = [max((t for t in VIDEO_TIERS if t <= short), default=short)]
     if named_loop:
         tiers = [min(tiers[-1], LOOP_TIER)]
     files = []
