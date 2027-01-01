@@ -14,12 +14,6 @@ export function picture(slug, files, { alt = '', sizes = '100vw', eager = false,
     ${focus ? `style="object-position:${esc(focus)}"` : ''} ${eager ? 'fetchpriority="high"' : 'loading="lazy"'}>`;
 }
 
-// Ekrandaki alana yeten en küçük sürüm.
-function bestFit(files, width) {
-  const needed = width * Math.min(devicePixelRatio || 1, 2);
-  return files.find((f) => f.w >= needed) ?? files[files.length - 1];
-}
-
 export function videoPlayer(slug, item, title, poster = item.poster.file) {
   const { w, h } = item.files[0];
   return `<div class="player" style="--ratio:${w / h}">
@@ -27,23 +21,9 @@ export function videoPlayer(slug, item, title, poster = item.poster.file) {
       poster="${esc(mediaPath(slug, poster))}"></video></div>`;
 }
 
+// Videolar her ekranda en yüksek kaliteli sürümle açılır.
 export function mountPlayer(element, slug, item) {
-  const video = element.querySelector('video');
-  let current = bestFit(item.files, element.clientWidth || innerWidth);
-  video.src = mediaPath(slug, current.file);
-  // Galeride küçük oynayan video tam ekranda ekrana yeten sürüme geçer.
-  video.addEventListener('fullscreenchange', () => {
-    const better = bestFit(item.files, screen.width);
-    if (document.fullscreenElement !== video || better.w <= current.w) return;
-    const { currentTime, paused } = video;
-    current = better;
-    video.src = mediaPath(slug, better.file);
-    video.addEventListener('loadedmetadata', () => {
-      video.currentTime = currentTime;
-      if (!paused) video.play().catch(() => {});
-    }, { once: true });
-    video.load();
-  });
+  element.querySelector('video').src = mediaPath(slug, largest(item.files).file);
 }
 
 export function loopVideo(slug, item, title) {
