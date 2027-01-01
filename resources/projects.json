@@ -660,6 +660,51 @@
       "preview": "preview.mp4"
     },
     {
+      "slug": "shelf-it",
+      "category": "pc-game",
+      "group": "games",
+      "order": 100,
+      "title": {
+        "tr": "Shelf It!",
+        "en": "Shelf It!"
+      },
+      "subtitle": {
+        "tr": "Cozy 3D Düzenleme Oyunu",
+        "en": "Cozy 3D Tidy-Up Game"
+      },
+      "client": "",
+      "year": "2026",
+      "tools": [
+        "Unity",
+        "Cinema 4D",
+        "Substance 3D Painter",
+        "C#",
+        {
+          "tr": "Prosedürel ve modüler tasarım",
+          "en": "Procedural and modular design"
+        }
+      ],
+      "cover": [
+        {
+          "file": "cover-png-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "cover-png-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "cover-png-1920.webp",
+          "w": 1920,
+          "h": 1080
+        }
+      ],
+      "focus": "50% 50%",
+      "preview": "preview.mp4"
+    },
+    {
       "slug": "game-cases-collection-pack",
       "category": "asset-packs",
       "group": "visuals",
