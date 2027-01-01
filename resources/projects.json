@@ -99,7 +99,13 @@
       },
       "client": "",
       "year": "2025",
-      "tools": [],
+      "tools": [
+        "Unity Engine",
+        "Cinema 4D",
+        "Substance Painter",
+        "Audacity",
+        "Envato Elements"
+      ],
       "cover": [
         {
           "file": "cover-png-640.webp",

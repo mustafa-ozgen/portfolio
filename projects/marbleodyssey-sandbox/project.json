@@ -50,7 +50,43 @@
       }
     }
   ],
-  "tools": [],
+  "tools": [
+    {
+      "name": "Unity Engine",
+      "use": {
+        "tr": "C# ile özel sistemler ve animasyon",
+        "en": "Custom systems with C# and animation"
+      }
+    },
+    {
+      "name": "Cinema 4D",
+      "use": {
+        "tr": "3D modelleme",
+        "en": "3D modeling"
+      }
+    },
+    {
+      "name": "Substance Painter",
+      "use": {
+        "tr": "PBR materyal tasarımı",
+        "en": "PBR material design"
+      }
+    },
+    {
+      "name": "Audacity",
+      "use": {
+        "tr": "Ses tasarımı ve optimizasyonu",
+        "en": "Sound design and optimization"
+      }
+    },
+    {
+      "name": "Envato Elements",
+      "use": {
+        "tr": "Ses kaynakları",
+        "en": "Sound assets"
+      }
+    }
+  ],
   "link": "https://store.steampowered.com/app/4182560/Marble_Odyssey_Sandbox/",
   "captions": {}
 }

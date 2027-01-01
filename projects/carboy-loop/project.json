@@ -24,15 +24,15 @@
     {
       "name": "Unity Engine",
       "use": {
-        "tr": "C# ile özel sistemler",
-        "en": "Custom systems with C#"
+        "tr": "C# ile özel sistemler ve animasyon",
+        "en": "Custom systems with C# and animation"
       }
     },
     {
       "name": "Cinema 4D",
       "use": {
-        "tr": "3D modelleme ve animasyon",
-        "en": "3D modeling and animation"
+        "tr": "3D modelleme",
+        "en": "3D modeling"
       }
     },
     {
