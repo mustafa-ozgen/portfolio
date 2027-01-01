@@ -21,7 +21,8 @@
     "en": "This interactive installation features platforms inspired by the 12 stones in Göbeklitepe's circular areas. Each platform contains specially designed cavities for visitors to place their hands. When visitors place their hands in these cavities, movements detected through sensors are transmitted via microcontroller to create a visual experience in the 360-degree projection area. This system builds an interactive bridge between modern humans and the people of Göbeklitepe."
   },
   "tools": [
-    "arduino"
+    "arduino",
+    "python"
   ],
   "tech": [
     {

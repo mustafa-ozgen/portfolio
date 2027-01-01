@@ -41,5 +41,14 @@
   ],
   "link": "",
   "focus": "50% 50%",
-  "captions": {}
+  "captions": {
+    "02-arayuz.png": {
+      "tr": "Ekranlara ait içerik klasörleri (arayüzün yeniden çizimi)",
+      "en": "Content folders for each screen (redrawn interface)"
+    },
+    "Screenshot 2027-01-02 002010.png": {
+      "tr": "Her ekrana ayrı görüntü gönderen TouchDesigner akışı",
+      "en": "TouchDesigner network sending a separate feed to each screen"
+    }
+  }
 }
