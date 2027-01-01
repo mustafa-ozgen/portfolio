@@ -20,7 +20,8 @@ RECIPE = 1
 IMAGE_LONG_EDGES = (640, 1280, 1920, 2560, 3840)
 IMAGE_QUALITY = 84
 # kısa kenar -> (CRF, en yüksek bit hızı kbit/s)
-VIDEO_TIERS = {720: (21, 5000), 1080: (21, 9000), 1440: (22, 16000), 2160: (23, 30000)}
+# 1080p üstü bilerek yok: galeride fark görülmüyor, site boyutunu hızla dolduruyor.
+VIDEO_TIERS = {720: (21, 5000), 1080: (21, 9000)}
 # Döngüler kendiliğinden yüklenir: kısa olan yüksek kalite alır, uzun olan hafif kalır.
 LOOP_TIER, LOOP_MB, LOOP_RATES = 1080, 6, (4000, 14000)
 # 02-loop.mp4, 03-loop-kure.mov; carboy-loop.mp4 gibi proje adları döngü sayılmaz
