@@ -47,6 +47,14 @@
     },
     "icon": "octane-render.png"
   },
+  "centileo": {
+    "name": "CentiLeo",
+    "about": {
+      "tr": "GPU tabanlı render motoru",
+      "en": "GPU-accelerated render engine"
+    },
+    "icon": "centileo.png"
+  },
   "marmoset-toolbag": {
     "name": "Marmoset Toolbag",
     "about": {
@@ -94,6 +102,14 @@
       "en": "Image editing software"
     },
     "icon": "photoshop.svg"
+  },
+  "premiere-pro": {
+    "name": "Adobe Premiere Pro",
+    "about": {
+      "tr": "Video kurgu yazılımı",
+      "en": "Video editing software"
+    },
+    "icon": "premiere-pro.svg"
   },
   "gimp": {
     "name": "GIMP",

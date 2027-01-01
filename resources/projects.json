@@ -734,7 +734,7 @@
         "tr": "Yapay Zeka Destekli 2D'den 3D'ye Varlık Dönüşümü"
       },
       "client": "",
-      "year": "2023",
+      "year": "2025",
       "tools": [
         "Trellis AI",
         "MeshLab",
@@ -775,7 +775,9 @@
       "tools": [
         "Cinema 4D",
         "Mixamo",
-        "OctaneRender"
+        "OctaneRender",
+        "CentiLeo",
+        "Adobe Premiere Pro"
       ],
       "cover": [
         {
