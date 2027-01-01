@@ -14,36 +14,30 @@ export function picture(slug, files, { alt = '', sizes = '100vw', eager = false,
     ${focus ? `style="object-position:${esc(focus)}"` : ''} ${eager ? 'fetchpriority="high"' : 'loading="lazy"'}>`;
 }
 
-const shortSide = (f) => Math.min(f.w, f.h);
-const label = (f) => (shortSide(f) >= 2160 ? '4K' : shortSide(f) >= 1440 ? '2K' : `${shortSide(f)}p`);
-
-// Ekrandaki alana yeten en küçük sürüm; kullanıcı isterse menüden değiştirir.
+// Ekrandaki alana yeten en küçük sürüm.
 function bestFit(files, width) {
   const needed = width * Math.min(devicePixelRatio || 1, 2);
   return files.find((f) => f.w >= needed) ?? files[files.length - 1];
 }
 
 export function videoPlayer(slug, item, title, poster = item.poster.file) {
-  const options = item.files.length > 1
-    ? `<label class="quality">${t('quality')}
-        <select>${item.files.map((f, i) => `<option value="${i}">${label(f)}</option>`).join('')}</select></label>`
-    : '';
   const { w, h } = item.files[0];
   return `<div class="player" style="--ratio:${w / h}">
     <video controls playsinline preload="none" width="${w}" height="${h}" aria-label="${esc(title)}"
-      poster="${esc(mediaPath(slug, poster))}"></video>${options}</div>`;
+      poster="${esc(mediaPath(slug, poster))}"></video></div>`;
 }
 
 export function mountPlayer(element, slug, item) {
   const video = element.querySelector('video');
-  const select = element.querySelector('select');
-  const start = bestFit(item.files, element.clientWidth || innerWidth);
-  video.src = mediaPath(slug, start.file);
-  if (!select) return;
-  select.value = item.files.indexOf(start);
-  select.addEventListener('change', () => {
+  let current = bestFit(item.files, element.clientWidth || innerWidth);
+  video.src = mediaPath(slug, current.file);
+  // Galeride küçük oynayan video tam ekranda ekrana yeten sürüme geçer.
+  video.addEventListener('fullscreenchange', () => {
+    const better = bestFit(item.files, screen.width);
+    if (document.fullscreenElement !== video || better.w <= current.w) return;
     const { currentTime, paused } = video;
-    video.src = mediaPath(slug, item.files[select.value].file);
+    current = better;
+    video.src = mediaPath(slug, better.file);
     video.addEventListener('loadedmetadata', () => {
       video.currentTime = currentTime;
       if (!paused) video.play().catch(() => {});
