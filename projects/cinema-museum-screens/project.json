@@ -41,14 +41,5 @@
   ],
   "link": "",
   "focus": "8% 50%",
-  "captions": {
-    "02-arayuz.png": {
-      "tr": "Ekranların yayın kontrol paneli",
-      "en": "Broadcast control panel for the screens"
-    },
-    "Screenshot 2027-01-02 002010.png": {
-      "tr": "Her ekrana ayrı görüntü gönderen TouchDesigner akışı",
-      "en": "TouchDesigner network sending a separate feed to each screen"
-    }
-  }
+  "captions": {}
 }
