@@ -87,9 +87,17 @@
         ]
       },
       "categories": {
-        "game": {
-          "tr": "Oyun Geliştirme",
-          "en": "Game Development"
+        "pc-game": {
+          "tr": "PC Oyunları",
+          "en": "PC Games"
+        },
+        "mobile-game": {
+          "tr": "Mobil Oyunlar",
+          "en": "Mobile Games"
+        },
+        "vr-game": {
+          "tr": "VR Oyunları",
+          "en": "VR Games"
         }
       }
     },

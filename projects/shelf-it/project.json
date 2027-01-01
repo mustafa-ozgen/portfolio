@@ -1,0 +1,38 @@
+{
+  "draft": false,
+  "order": 100,
+  "category": "pc-game",
+  "title": {
+    "tr": "Shelf It!",
+    "en": "Shelf It!"
+  },
+  "subtitle": {
+    "tr": "Cozy 3D Düzenleme Oyunu",
+    "en": "Cozy 3D Tidy-Up Game"
+  },
+  "client": "",
+  "year": "2026",
+  "role": {
+    "tr": "",
+    "en": ""
+  },
+  "summary": {
+    "tr": "Shelf It!, RestPlay bünyesinde PC için geliştirilen, dağınık objeleri toplayıp düzenlemeye dayalı cozy bir 3D oyun. Oyunun 3D objeleri, çevre modelleri, raf sistemi ve ışıklandırması üzerinde çalıştım.\n\nMatch Ages için modellediğim tüm objelerin dokularını PC'ye uygun şekilde yenileyip bu oyuna uyarladım. Oyunun tüm çevre modellerini ve dokularını da hazırladım.\n\nRafları ve duvarları prosedürel ve modüler bir yapıda tasarladım. C# ile geliştirdiğim sistem, oyuncakların yerleşeceği rafları istenen düzende otomatik oluşturuyor. Technical Artist olarak ışıklandırma ve post-process çalışmalarını da üstlendim.",
+    "en": "Shelf It! is a cozy 3D tidy-up game for PC, developed at RestPlay, about collecting and organizing objects. I worked on its 3D objects, environment, shelf system and lighting.\n\nI reworked the textures of all the objects I had modeled for Match Ages to suit PC and adapted them to this game. I also modeled and textured the entire game environment.\n\nI designed the shelves and walls as a procedural, modular set. The system I developed in C# automatically generates shelves in any layout, ready for toys to be placed on them. As Technical Artist, I also handled lighting and post-processing."
+  },
+  "tools": [
+    "unity",
+    "cinema-4d",
+    "substance-painter"
+  ],
+  "tech": [
+    "C#",
+    {
+      "tr": "Prosedürel ve modüler tasarım",
+      "en": "Procedural and modular design"
+    }
+  ],
+  "link": "",
+  "focus": "50% 50%",
+  "captions": {}
+}
