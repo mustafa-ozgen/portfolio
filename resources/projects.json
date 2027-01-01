@@ -17,7 +17,7 @@
         "tr": "İstanbul Sinema Müzesi",
         "en": "Istanbul Cinema Museum"
       },
-      "year": "",
+      "year": "2021",
       "tools": [
         "Raspberry Pi",
         "Python",
@@ -60,7 +60,7 @@
         "tr": "Savunma Sanayi Dijital Varlık Pipeline'ı"
       },
       "client": "FNSS",
-      "year": "",
+      "year": "2022",
       "tools": [
         "Cinema 4D",
         "Substance 3D Painter",
@@ -139,7 +139,7 @@
         "en": "Interactive Installation"
       },
       "client": "Cer Modern",
-      "year": "",
+      "year": "2019",
       "tools": [
         "Arduino",
         {
@@ -180,7 +180,7 @@
         "tr": "AR/VR Eğitim Platformu"
       },
       "client": "TEDAŞ",
-      "year": "",
+      "year": "2022",
       "tools": [
         "Cinema 4D",
         "Substance 3D Painter",
@@ -220,7 +220,7 @@
         "tr": "İstanbul Sinema Müzesi",
         "en": "Istanbul Cinema Museum"
       },
-      "year": "",
+      "year": "2021",
       "tools": [
         "JavaScript",
         {
@@ -266,7 +266,7 @@
         "en": "Interactive Installation"
       },
       "client": "UN Women",
-      "year": "",
+      "year": "2019",
       "tools": [
         "C++",
         {
@@ -361,7 +361,7 @@
         "tr": "Sanal Galeri Deneyimi"
       },
       "client": "",
-      "year": "",
+      "year": "2025",
       "tools": [
         "Unity",
         "Cinema 4D",
@@ -405,7 +405,7 @@
         "tr": "Arcade Araç Spor Oyunu"
       },
       "client": "",
-      "year": "",
+      "year": "2024",
       "tools": [
         "Unity",
         "Cinema 4D",
@@ -442,7 +442,7 @@
         "en": "Projection Mapping Video Content"
       },
       "client": "",
-      "year": "",
+      "year": "2020",
       "tools": [
         "Cinema 4D",
         "OctaneRender",
@@ -482,7 +482,7 @@
         "tr": "Gerçek Zamanlı Motion Capture & Görsel Sanat"
       },
       "client": "",
-      "year": "",
+      "year": "2021",
       "tools": [
         "TouchDesigner",
         "Cinema 4D",
@@ -622,7 +622,7 @@
         "tr": "Gerçek Zamanlı ve Statik Render Deneyleri"
       },
       "client": "",
-      "year": "",
+      "year": "2024",
       "tools": [
         "Unity",
         "Unreal Engine",
@@ -660,7 +660,7 @@
         "tr": "Mobil Oyun"
       },
       "client": "",
-      "year": "",
+      "year": "2022",
       "tools": [
         "Unity",
         "Cinema 4D",
@@ -696,7 +696,7 @@
         "tr": "Mobil Oyun"
       },
       "client": "",
-      "year": "",
+      "year": "2022",
       "tools": [
         "Unity",
         "Cinema 4D",
@@ -734,7 +734,7 @@
         "tr": "Yapay Zeka Destekli 2D'den 3D'ye Varlık Dönüşümü"
       },
       "client": "",
-      "year": "",
+      "year": "2023",
       "tools": [
         "Trellis AI",
         "MeshLab",
@@ -771,7 +771,7 @@
         "tr": "Motion Graphics & Karakter Animasyonu"
       },
       "client": "",
-      "year": "",
+      "year": "2021",
       "tools": [
         "Cinema 4D",
         "Mixamo",
@@ -806,7 +806,7 @@
         "tr": "İnteraktif 3D Sahne"
       },
       "client": "",
-      "year": "",
+      "year": "2022",
       "tools": [
         "Unity",
         "Cinema 4D",
