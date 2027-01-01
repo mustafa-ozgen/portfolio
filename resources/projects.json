@@ -579,6 +579,52 @@
       "preview": "preview.mp4"
     },
     {
+      "slug": "match-ages",
+      "category": "game",
+      "group": "games",
+      "order": 100,
+      "title": {
+        "tr": "Match Ages",
+        "en": "Match Ages"
+      },
+      "subtitle": {
+        "tr": "Mobil 3D Üçlü Eşleştirme Oyunu",
+        "en": "Mobile 3D Triple Match Game"
+      },
+      "client": "",
+      "year": "2025–2026",
+      "tools": [
+        "Cinema 4D",
+        "Substance 3D Painter",
+        "OctaneRender",
+        "Unity"
+      ],
+      "cover": [
+        {
+          "file": "casesinfrender-png-640.webp",
+          "w": 640,
+          "h": 450
+        },
+        {
+          "file": "casesinfrender-png-1280.webp",
+          "w": 1280,
+          "h": 900
+        },
+        {
+          "file": "casesinfrender-png-1920.webp",
+          "w": 1920,
+          "h": 1350
+        },
+        {
+          "file": "casesinfrender-png-2048.webp",
+          "w": 2048,
+          "h": 1440
+        }
+      ],
+      "focus": "50% 50%",
+      "preview": null
+    },
+    {
       "slug": "motioncapture-toart",
       "category": "digital-art",
       "group": "visuals",
