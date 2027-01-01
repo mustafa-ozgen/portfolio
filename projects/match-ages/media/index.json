@@ -193,38 +193,33 @@
       ]
     },
     {
-      "src": "uiTest.png",
+      "src": "uiTest-oyun.png",
       "sig": [
         1,
-        9250379,
-        1757674260
+        6318651,
+        1798844050
       ],
       "type": "image",
       "files": [
         {
-          "file": "uitest-png-640.webp",
-          "w": 640,
-          "h": 379
+          "file": "uitest-oyun-png-640.webp",
+          "w": 360,
+          "h": 640
         },
         {
-          "file": "uitest-png-1280.webp",
-          "w": 1280,
-          "h": 759
+          "file": "uitest-oyun-png-1280.webp",
+          "w": 720,
+          "h": 1280
         },
         {
-          "file": "uitest-png-1920.webp",
-          "w": 1920,
-          "h": 1138
+          "file": "uitest-oyun-png-1920.webp",
+          "w": 1080,
+          "h": 1920
         },
         {
-          "file": "uitest-png-2560.webp",
-          "w": 2560,
-          "h": 1517
-        },
-        {
-          "file": "uitest-png-3840.webp",
-          "w": 3840,
-          "h": 2276
+          "file": "uitest-oyun-png-2560.webp",
+          "w": 1440,
+          "h": 2560
         }
       ]
     }
