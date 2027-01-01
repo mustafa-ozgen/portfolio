@@ -102,14 +102,19 @@
       "tools": [],
       "cover": [
         {
-          "file": "thumbnail-webp-640.webp",
+          "file": "cover-png-640.webp",
           "w": 640,
           "h": 360
         },
         {
-          "file": "thumbnail-webp-1280.webp",
+          "file": "cover-png-1280.webp",
           "w": 1280,
           "h": 720
+        },
+        {
+          "file": "cover-png-1920.webp",
+          "w": 1920,
+          "h": 1080
         }
       ],
       "focus": "50% 50%",

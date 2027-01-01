@@ -1,106 +1,148 @@
 {
   "items": [
     {
-      "src": "1.gif",
+      "src": "01.mp4",
       "sig": [
         1,
-        7936548,
-        1763416960
-      ],
-      "type": "loop",
-      "files": [
-        {
-          "file": "1-gif-279.mp4",
-          "w": 618,
-          "h": 278
-        }
-      ],
-      "audio": false,
-      "duration": 7.0,
-      "poster": {
-        "file": "1-gif-poster.webp",
-        "w": 618,
-        "h": 278
-      }
-    },
-    {
-      "src": "2.gif",
-      "sig": [
-        1,
-        4913259,
-        1763417414
-      ],
-      "type": "loop",
-      "files": [
-        {
-          "file": "2-gif-279.mp4",
-          "w": 618,
-          "h": 278
-        }
-      ],
-      "audio": false,
-      "duration": 4.8,
-      "poster": {
-        "file": "2-gif-poster.webp",
-        "w": 618,
-        "h": 278
-      }
-    },
-    {
-      "src": "3.mp4",
-      "sig": [
-        1,
-        6909459,
-        1763667859
+        145881988,
+        1763657010
       ],
       "type": "video",
       "files": [
         {
-          "file": "3-mp4-720.mp4",
+          "file": "01-mp4-720.mp4",
           "w": 1280,
           "h": 720
+        },
+        {
+          "file": "01-mp4-1080.mp4",
+          "w": 1920,
+          "h": 1080
         }
       ],
       "audio": true,
-      "duration": 52.0,
+      "duration": 57.4,
       "poster": {
-        "file": "3-mp4-poster.webp",
-        "w": 1280,
-        "h": 720
+        "file": "01-mp4-poster.webp",
+        "w": 1920,
+        "h": 1080
       }
     },
     {
-      "src": "thumbnail.webp",
+      "src": "02.jpg",
       "sig": [
         1,
-        179334,
-        1763667710
+        368274,
+        1798829914
       ],
       "type": "image",
       "files": [
         {
-          "file": "thumbnail-webp-640.webp",
+          "file": "02-jpg-640.webp",
           "w": 640,
           "h": 360
         },
         {
-          "file": "thumbnail-webp-1280.webp",
+          "file": "02-jpg-1280.webp",
           "w": 1280,
           "h": 720
+        },
+        {
+          "file": "02-jpg-1920.webp",
+          "w": 1920,
+          "h": 1080
+        }
+      ]
+    },
+    {
+      "src": "03.jpg",
+      "sig": [
+        1,
+        499147,
+        1798829927
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "03-jpg-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "03-jpg-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "03-jpg-1920.webp",
+          "w": 1920,
+          "h": 1080
+        }
+      ]
+    },
+    {
+      "src": "04.jpg",
+      "sig": [
+        1,
+        495325,
+        1798829947
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "04-jpg-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "04-jpg-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "04-jpg-1920.webp",
+          "w": 1920,
+          "h": 1080
+        }
+      ]
+    },
+    {
+      "src": "cover.png",
+      "sig": [
+        1,
+        2473224,
+        1764842693
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "cover-png-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "cover-png-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "cover-png-1920.webp",
+          "w": 1920,
+          "h": 1080
         }
       ]
     }
   ],
   "og": [
     1,
-    "thumbnail-webp-1280.webp",
+    "cover-png-1280.webp",
     1280,
     720,
     "50% 50%",
     [
       1,
-      179334,
-      1763667710
+      2473224,
+      1764842693
     ]
   ],
   "preview": {
@@ -108,11 +150,11 @@
     "w": 1280,
     "h": 720,
     "sig": [
-      "3.mp4",
+      "01.mp4",
       [
         1,
-        6909459,
-        1763667859
+        145881988,
+        1763657010
       ],
       null
     ]
