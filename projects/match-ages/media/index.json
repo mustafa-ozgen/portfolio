@@ -32,6 +32,58 @@
       ]
     },
     {
+      "src": "coinTest.png",
+      "sig": [
+        1,
+        717781,
+        1749041183
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "cointest-png-640.webp",
+          "w": 640,
+          "h": 320
+        },
+        {
+          "file": "cointest-png-1280.webp",
+          "w": 1280,
+          "h": 640
+        },
+        {
+          "file": "cointest-png-1440.webp",
+          "w": 1440,
+          "h": 720
+        }
+      ]
+    },
+    {
+      "src": "cover.png",
+      "sig": [
+        1,
+        1709245,
+        1798843869
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "cover-png-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "cover-png-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "cover-png-1672.webp",
+          "w": 1672,
+          "h": 941
+        }
+      ]
+    },
+    {
       "src": "d6.png",
       "sig": [
         1,
@@ -61,18 +113,132 @@
           "h": 1440
         }
       ]
+    },
+    {
+      "src": "MCoin4InfPass.png",
+      "sig": [
+        1,
+        830425,
+        1757410412
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "mcoin4infpass-png-587.webp",
+          "w": 587,
+          "h": 346
+        }
+      ]
+    },
+    {
+      "src": "store_ingame.png",
+      "sig": [
+        1,
+        5068879,
+        1748522291
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "store-ingame-png-640.webp",
+          "w": 360,
+          "h": 640
+        },
+        {
+          "file": "store-ingame-png-1280.webp",
+          "w": 720,
+          "h": 1280
+        },
+        {
+          "file": "store-ingame-png-1920.webp",
+          "w": 1080,
+          "h": 1920
+        },
+        {
+          "file": "store-ingame-png-2560.webp",
+          "w": 1440,
+          "h": 2560
+        }
+      ]
+    },
+    {
+      "src": "test2.png",
+      "sig": [
+        1,
+        6109658,
+        1731594197
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "test2-png-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "test2-png-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "test2-png-1920.webp",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "file": "test2-png-2560.webp",
+          "w": 2560,
+          "h": 1440
+        }
+      ]
+    },
+    {
+      "src": "uiTest.png",
+      "sig": [
+        1,
+        9250379,
+        1757674260
+      ],
+      "type": "image",
+      "files": [
+        {
+          "file": "uitest-png-640.webp",
+          "w": 640,
+          "h": 379
+        },
+        {
+          "file": "uitest-png-1280.webp",
+          "w": 1280,
+          "h": 759
+        },
+        {
+          "file": "uitest-png-1920.webp",
+          "w": 1920,
+          "h": 1138
+        },
+        {
+          "file": "uitest-png-2560.webp",
+          "w": 2560,
+          "h": 1517
+        },
+        {
+          "file": "uitest-png-3840.webp",
+          "w": 3840,
+          "h": 2276
+        }
+      ]
     }
   ],
   "og": [
     1,
-    "casesinfrender-png-1280.webp",
+    "cover-png-1280.webp",
     1280,
-    900,
+    720,
     "50% 50%",
     [
       1,
-      1347819,
-      1753184404
+      1709245,
+      1798843869
     ]
   ]
 }
