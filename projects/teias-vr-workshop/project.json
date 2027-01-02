@@ -1,0 +1,34 @@
+{
+  "draft": true,
+  "order": 55,
+  "category": "virtual-reality",
+  "title": {
+    "tr": "TEİAŞ VR Atölye",
+    "en": "TEİAŞ VR Workshop"
+  },
+  "subtitle": {
+    "tr": "VR Eğitim Uygulaması",
+    "en": "VR Training Application"
+  },
+  "client": "TEİAŞ",
+  "year": "",
+  "role": {
+    "tr": "",
+    "en": ""
+  },
+  "summary": {
+    "tr": "TEİAŞ için Unity ve SteamVR ile geliştirilen, elektrik iletim ekipmanlarını sanal ortama taşıyan VR eğitim atölyesi. Projede 3D modelleri, mekânları ve VR mekaniklerini hazırladım.\n\nTransformatörler, metal clad hücreler, kumanda panoları ve elektrik motoru Cinema 4D'de gerçekçi ayrıntılarla modellendi. Kaplamalar Substance Painter ve Materialize ile üretildi.\n\nKullanıcı kumanda odasında ve atölyede TEİAŞ logolu eldivenlerle dolaşıyor; parmak hareketleri sanal ellere yansıyor.",
+    "en": "A VR training workshop for TEİAŞ, Türkiye's electricity transmission company, built with Unity and SteamVR to bring power equipment into a virtual space. I created the 3D models, environments and VR mechanics.\n\nTransformers, metal-clad switchgear, control panels and an electric motor were modelled in Cinema 4D with realistic detail. Textures were made in Substance Painter and Materialize.\n\nUsers move through the control room and workshop wearing TEİAŞ-branded gloves, with finger movements mirrored by the virtual hands."
+  },
+  "tools": [
+    "unity",
+    "steamvr",
+    "cinema-4d",
+    "substance-painter",
+    "materialize"
+  ],
+  "tech": [],
+  "link": "",
+  "focus": "50% 50%",
+  "captions": {}
+}
