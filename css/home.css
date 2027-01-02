@@ -20,6 +20,10 @@
 .tile.active img, .tile.active video { transform: scale(1.04); }
 .tile video { opacity: 0; transition: opacity .4s; }
 .tile video.ready { opacity: 1; }
+/* Ad, parlak duran projede görünür. Alt sıranın altı ekrandan taştığı için orada üstte durur. */
+.tile-name { position: absolute; z-index: 1; left: .6rem; bottom: .6rem; max-width: calc(100% - 1.2rem); padding: .3em .65em .35em; border-radius: 4px; background: color-mix(in srgb, var(--stage) 62%, transparent); color: var(--stage-text); font-size: clamp(.8125rem, calc(var(--h) * .054), 1.125rem); font-weight: 500; line-height: 1.25; opacity: 0; transition: opacity .25s var(--ease); }
+.tile[data-row='2'] .tile-name { top: .6rem; bottom: auto; }
+.tile.active .tile-name { opacity: 1; }
 .wall-bar { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: .75rem 1.5rem; min-height: 5.25rem; padding-block: .75rem; }
 .wall-now { display: grid; grid-template-columns: auto 1fr; column-gap: .75rem; align-items: center; text-decoration: none; }
 .wall-now strong { font-size: 1.25rem; font-stretch: 112%; font-weight: 600; line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

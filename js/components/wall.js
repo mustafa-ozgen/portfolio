@@ -32,7 +32,7 @@ export function wall(projects, groups) {
     const p = ordered[i % ordered.length];
     return `<a class="tile" href="${projectUrl(p.slug)}" tabindex="-1" draggable="false" data-lead
       data-slug="${esc(p.slug)}" data-group="${esc(p.group)}" data-col="${Math.floor(i / ROWS)}" data-row="${i % ROWS}">
-      <div class="tile-media">${picture(p.slug, p.cover, { sizes: '640px', eager: true, focus: p.focus })}</div></a>`;
+      <div class="tile-media">${picture(p.slug, p.cover, { sizes: '640px', eager: true, focus: p.focus })}<span class="tile-name">${esc(pick(p.title))}</span></div></a>`;
   }).join('');
   const used = groups.filter((g) => ordered.some((p) => p.group === g.id));
   return `<section class="wall-section" aria-label="${t('work')}">
