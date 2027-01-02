@@ -19,6 +19,7 @@ Installations that bring sensors, electronics, software and image together in on
 - [Light the Dark](https://mustafa-ozgen.github.io/portfolio/work/karanligi-aydinlat/): UN Women. This installation offers an interactive experience addressing social violence and its effects. As visitors walk beneath rings of light symbolizing innocence, they witness the memories of violence victims.
 - [Istanbul Cinema Museum Screens](https://mustafa-ozgen.github.io/portfolio/work/cinema-museum-screens/): Istanbul Cinema Museum. This software, which I developed for the Istanbul Cinema Museum, streams video to the LED screens on the museum's facade and to all of its indoor monitors. Content for the screens is managed from a single interface.
 - [Foley Sound Effects Station](https://mustafa-ozgen.github.io/portfolio/work/foley-sound-effects/): Istanbul Cinema Museum. This interactive station, developed for the Istanbul Cinema Museum, shows how film sound effects are made in the studio.
+- [Seed Growing Kiosks](https://mustafa-ozgen.github.io/portfolio/work/seed-growing-kiosks/): Çukurova Biodiversity Introduction Center. An interactive installation of three kiosks that I developed at Reo-tek for the Çukurova Biodiversity Introduction Center in Adana, Türkiye. Visitors discover which plant each giant seed model grows into.
 
 ## VR, AR & Digital Training
 

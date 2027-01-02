@@ -753,6 +753,70 @@
       "preview": "preview.mp4"
     },
     {
+      "slug": "seed-growing-kiosks",
+      "category": "museum",
+      "group": "experiences",
+      "order": 100,
+      "title": {
+        "tr": "Tohum Büyütme Uygulaması",
+        "en": "Seed Growing Kiosks"
+      },
+      "subtitle": {
+        "tr": "Etkileşimli Kurulum",
+        "en": "Interactive Installation"
+      },
+      "client": {
+        "tr": "Çukurova Biyoçeşitlilik Tanıtım Merkezi",
+        "en": "Çukurova Biodiversity Introduction Center"
+      },
+      "year": "2022",
+      "tools": [
+        "Raspberry Pi",
+        "Python",
+        {
+          "tr": "Fiziksel butonlar",
+          "en": "Physical buttons"
+        },
+        {
+          "tr": "LED aydınlatma",
+          "en": "LED lighting"
+        },
+        {
+          "tr": "Projeksiyon",
+          "en": "Projection"
+        }
+      ],
+      "cover": [
+        {
+          "file": "cover-jpg-640.webp",
+          "w": 640,
+          "h": 480
+        },
+        {
+          "file": "cover-jpg-1280.webp",
+          "w": 1280,
+          "h": 960
+        },
+        {
+          "file": "cover-jpg-1920.webp",
+          "w": 1920,
+          "h": 1440
+        },
+        {
+          "file": "cover-jpg-2560.webp",
+          "w": 2560,
+          "h": 1920
+        },
+        {
+          "file": "cover-jpg-3840.webp",
+          "w": 3840,
+          "h": 2880
+        }
+      ],
+      "focus": "50% 50%",
+      "preview": null
+    },
+    {
       "slug": "game-cases-collection-pack",
       "category": "asset-packs",
       "group": "visuals",

@@ -1,0 +1,47 @@
+{
+  "draft": false,
+  "order": 100,
+  "category": "museum",
+  "title": {
+    "tr": "Tohum Büyütme Uygulaması",
+    "en": "Seed Growing Kiosks"
+  },
+  "subtitle": {
+    "tr": "Etkileşimli Kurulum",
+    "en": "Interactive Installation"
+  },
+  "client": {
+    "tr": "Çukurova Biyoçeşitlilik Tanıtım Merkezi",
+    "en": "Çukurova Biodiversity Introduction Center"
+  },
+  "year": "2022",
+  "role": {
+    "tr": "",
+    "en": ""
+  },
+  "summary": {
+    "tr": "Adana'daki Çukurova Biyoçeşitlilik Tanıtım Merkezi için Reo-tek bünyesinde geliştirdiğim, üç üniteden oluşan etkileşimli bir kurulum. Ziyaretçiler, dev ölçekli tohum modellerinin hangi bitkiye dönüştüğünü keşfediyor.\n\nButonla seçilen tohum, ünitenin arkasındaki yüzeye yansıtılan görüntüde büyüyerek bitkiye dönüşüyor.\n\nÜniteler Raspberry Pi üzerinde çalışıyor. Python ile yazdığım yazılım fiziksel butonları, LED'leri ve projeksiyon içeriğini birlikte yönetiyor.",
+    "en": "An interactive installation of three kiosks that I developed at Reo-tek for the Çukurova Biodiversity Introduction Center in Adana, Türkiye. Visitors discover which plant each giant seed model grows into.\n\nOnce a seed is chosen with a button, it grows into a plant in the projection behind the kiosk.\n\nThe kiosks run on Raspberry Pi. Software I wrote in Python controls the physical buttons, LEDs and projected content together."
+  },
+  "tools": [
+    "raspberry-pi",
+    "python"
+  ],
+  "tech": [
+    {
+      "tr": "Fiziksel butonlar",
+      "en": "Physical buttons"
+    },
+    {
+      "tr": "LED aydınlatma",
+      "en": "LED lighting"
+    },
+    {
+      "tr": "Projeksiyon",
+      "en": "Projection"
+    }
+  ],
+  "link": "https://en.reo-tek.com/cukurova-biyocesitlilik-tanitim-merkezi",
+  "focus": "50% 50%",
+  "captions": {}
+}
