@@ -529,6 +529,51 @@
       "preview": "preview.mp4"
     },
     {
+      "slug": "foley-sound-effects",
+      "category": "museum",
+      "group": "experiences",
+      "order": 100,
+      "title": {
+        "tr": "Foley Ses Efektleri Ünitesi",
+        "en": "Foley Sound Effects Station"
+      },
+      "subtitle": {
+        "tr": "Etkileşimli Kurulum",
+        "en": "Interactive Installation"
+      },
+      "client": {
+        "tr": "İstanbul Sinema Müzesi",
+        "en": "Istanbul Cinema Museum"
+      },
+      "year": "2022",
+      "tools": [
+        "Raspberry Pi",
+        "Python",
+        {
+          "tr": "Fiziksel butonlar",
+          "en": "Physical buttons"
+        },
+        {
+          "tr": "Hoparlörler",
+          "en": "Speakers"
+        }
+      ],
+      "cover": [
+        {
+          "file": "cover-png-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "cover-png-1280.webp",
+          "w": 1280,
+          "h": 720
+        }
+      ],
+      "focus": "43% 50%",
+      "preview": "preview.mp4"
+    },
+    {
       "slug": "goart",
       "category": "3d-pipeline",
       "group": "visuals",

@@ -38,6 +38,10 @@
     }
   ],
   "link": "",
-  "focus": "50% 50%",
-  "captions": {}
+  "focus": "43% 50%",
+  "captions": {},
+  "preview": {
+    "file": "01.mp4",
+    "start": 47
+  }
 }
