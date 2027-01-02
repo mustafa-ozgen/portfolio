@@ -25,7 +25,7 @@ Installations that bring sensors, electronics, software and image together in on
 
 Virtual environments for training, research and exhibition, running on headsets, tablets and desktop. Expertise: AR/VR training content, Virtual gallery and environment design, Real-time performance optimization.
 
-- [TEDAŞ Digital Workshop](https://mustafa-ozgen.github.io/portfolio/work/tedas-digital-workshop/): TEDAŞ. As the lead 3D artist and technical director for TEDAŞ's digital training platform, I spearheaded the development of high-fidelity 3D assets and interactive educational content.
+- [TEDAŞ Digital Workshop](https://mustafa-ozgen.github.io/portfolio/work/tedas-digital-workshop/): TEDAŞ. TEDAŞ Digital Workshop is a training platform that brings together VR, AR and mixed reality (MR) experiences, running on both VR headsets and tablets.
 - [Artvision VR](https://mustafa-ozgen.github.io/portfolio/work/artvision-vr/): This innovative virtual reality project redefines the museum experience in the digital realm while analyzing visitor-artwork interactions through scientific methods.
 - [Rollmech VR Safety Training](https://mustafa-ozgen.github.io/portfolio/work/rollmech-vr-safety/): Rollmech. A VR workplace safety training prototype I developed for Rollmech. It explores hands-on practice in firefighting, equipment use and working at height inside a virtual factory.
 
