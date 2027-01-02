@@ -25,6 +25,7 @@ Virtual environments for training, research and exhibition, running on headsets,
 
 - [TEDAŞ Digital Workshop](https://mustafa-ozgen.github.io/portfolio/work/tedas-digital-workshop/): TEDAŞ. As the lead 3D artist and technical director for TEDAŞ's digital training platform, I spearheaded the development of high-fidelity 3D assets and interactive educational content.
 - [Artvision VR](https://mustafa-ozgen.github.io/portfolio/work/artvision-vr/): This innovative virtual reality project redefines the museum experience in the digital realm while analyzing visitor-artwork interactions through scientific methods.
+- [Rollmech VR Safety Training](https://mustafa-ozgen.github.io/portfolio/work/rollmech-vr-safety/): Rollmech. A VR workplace safety training prototype I developed for Rollmech. It explores hands-on practice in firefighting, equipment use and working at height inside a virtual factory.
 
 ## Game Development
 
@@ -33,7 +34,6 @@ Mobile and PC games, from first concept to store release. Expertise: Game develo
 - [Marble Odyssey: Sandbox](https://mustafa-ozgen.github.io/portfolio/work/marbleodyssey-sandbox/): Marble Odyssey: Sandbox is a mesmerizing marble simulator game set in a stunning space nebula environment. Build intricate marble runs on a beautiful grid-based wooden table with 6 different color themes.
 - [Hyper Drive](https://mustafa-ozgen.github.io/portfolio/work/hyper-drive/): Hyper Drive, which I developed, is a test project of an arcade-style vehicle sports game inspired by Rocket League, featuring fast-paced matches where players control futuristic vehicles to score goals.
 - [Match Ages](https://mustafa-ozgen.github.io/portfolio/work/match-ages/): Match Ages is a mobile 3D triple match game developed at RestPlay. I worked on its stylized 3D objects, animations, lighting and store visuals.
-- [Shelf It!](https://mustafa-ozgen.github.io/portfolio/work/shelf-it/): Shelf It! is a cozy 3D tidy-up game for PC, developed at RestPlay, about collecting and organizing objects. I worked on its 3D objects, environment, shelf system and lighting.
 - [Carboy Loop](https://mustafa-ozgen.github.io/portfolio/work/carboy-loop/): Carboy Loop is an original hybrid-casual mobile game project that I developed. This project successfully implements modern mobile game design principles, inviting players to an entertaining and addictive experience.
 - [Idle Energy Master](https://mustafa-ozgen.github.io/portfolio/work/idle-energy-master/): Idle Energy Master is a casual mobile game where players collect coins to develop wind turbines, solar panels, and nuclear plants.
 

@@ -1,0 +1,39 @@
+{
+  "draft": false,
+  "order": 100,
+  "category": "virtual-reality",
+  "title": {
+    "tr": "Rollmech VR İş Güvenliği Eğitimi",
+    "en": "Rollmech VR Safety Training"
+  },
+  "subtitle": {
+    "tr": "VR İş Güvenliği Prototipi",
+    "en": "VR Workplace Safety Prototype"
+  },
+  "client": "Rollmech",
+  "year": "2021–2022",
+  "role": {
+    "tr": "",
+    "en": ""
+  },
+  "summary": {
+    "tr": "Rollmech için geliştirdiğim VR iş güvenliği eğitimi prototipi. Yangın söndürme, ekipman kullanımı ve yüksekte çalışma gibi konuları sanal bir fabrikada uygulamalı olarak ele alıyor. Tasarımdan yazılıma bütün aşamalarını tek başıma yürüttüm.\n\nFabrikanın girişini, iç mekânını, makinelerini ve çevre objelerini Cinema 4D ile modelledim. Kaplama ve materyallerde Substance 3D Painter, Marmoset Toolbag ve Materialize kullandım.\n\nUygulamanın yazılımını ve tüm etkileşim mekaniklerini geliştirdim. Işıklandırma ve post-process ayarlarını VR gözlükte yüksek görsel kalite sunacak şekilde hazırladım.",
+    "en": "A VR workplace safety training prototype I developed for Rollmech. It explores hands-on practice in firefighting, equipment use and working at height inside a virtual factory. I handled every stage solo, from design to software.\n\nI modeled the factory entrance, interior, machinery and environment props in Cinema 4D, and used Substance 3D Painter, Marmoset Toolbag and Materialize for textures and materials.\n\nI developed the software and all interaction mechanics, and set up lighting and post-processing to deliver high visual quality in the headset."
+  },
+  "tools": [
+    "unity",
+    "cinema-4d",
+    "substance-painter",
+    "marmoset-toolbag",
+    "materialize"
+  ],
+  "tech": [
+    {
+      "tr": "VR gözlük",
+      "en": "VR headset"
+    }
+  ],
+  "link": "",
+  "focus": "50% 50%",
+  "captions": {}
+}

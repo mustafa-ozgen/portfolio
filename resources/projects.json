@@ -660,28 +660,29 @@
       "preview": "preview.mp4"
     },
     {
-      "slug": "shelf-it",
-      "category": "pc-game",
-      "group": "games",
+      "slug": "rollmech-vr-safety",
+      "category": "virtual-reality",
+      "group": "immersive",
       "order": 100,
       "title": {
-        "tr": "Shelf It!",
-        "en": "Shelf It!"
+        "tr": "Rollmech VR İş Güvenliği Eğitimi",
+        "en": "Rollmech VR Safety Training"
       },
       "subtitle": {
-        "tr": "Cozy 3D Düzenleme Oyunu",
-        "en": "Cozy 3D Tidy-Up Game"
+        "tr": "VR İş Güvenliği Prototipi",
+        "en": "VR Workplace Safety Prototype"
       },
-      "client": "",
-      "year": "2026",
+      "client": "Rollmech",
+      "year": "2021–2022",
       "tools": [
         "Unity",
         "Cinema 4D",
         "Substance 3D Painter",
-        "C#",
+        "Marmoset Toolbag",
+        "Materialize",
         {
-          "tr": "Prosedürel ve modüler tasarım",
-          "en": "Procedural and modular design"
+          "tr": "VR gözlük",
+          "en": "VR headset"
         }
       ],
       "cover": [
@@ -696,9 +697,9 @@
           "h": 720
         },
         {
-          "file": "cover-png-1920.webp",
-          "w": 1920,
-          "h": 1080
+          "file": "cover-png-1728.webp",
+          "w": 1728,
+          "h": 972
         }
       ],
       "focus": "50% 50%",
