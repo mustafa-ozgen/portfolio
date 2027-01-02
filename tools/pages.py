@@ -168,7 +168,9 @@ class Site:
                  + list(self.info["logos"]) if name}
         items = ""
         for key, name in names.items():
-            logo = self.info["logos"].get(key)
+            logo = self.info["logos"].get(key, {})
+            if logo is None:
+                continue
             items += (f'<li><img src="{root}resources/logos/{esc(logo["file"])}" width="{logo["w"]}" height="{logo["h"]}" '
                       f'alt="{esc(name)}"></li>' if logo else f"<li>{esc(name)}</li>")
         return f'<section class="logos" aria-label="{TEXT[lang]["logos"]}"><ul>{items}</ul></section>'

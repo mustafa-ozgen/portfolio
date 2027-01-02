@@ -67,12 +67,12 @@ function experience(info, catalog) {
 }
 
 // Deneyimdeki şirketler ve projelerdeki kurumlar; logosu olmayanın adı yazılır.
-// info.json içindeki logos listesinde olup bunlarda geçmeyenler sona eklenir.
+// info.json içindeki logos listesinde olup bunlarda geçmeyenler sona eklenir, değeri null olan şeritte görünmez.
 // Kesintisiz akış için liste iki kez basılır, ikincisi ekran okuyucudan gizlidir.
 function logos(info, projects) {
   const names = new Map([...info.experience.map((job) => job.company), ...projects.map((p) => p.client), ...Object.keys(info.logos)]
     .filter(Boolean).map((name) => [name.en ?? name, pick(name)]));
-  const items = [...names].map(([key, name]) => {
+  const items = [...names].filter(([key]) => info.logos[key] !== null).map(([key, name]) => {
     const logo = info.logos[key];
     return `<li>${logo ? `<img src="${ROOT}resources/logos/${esc(logo.file)}" width="${logo.w}" height="${logo.h}" alt="${esc(name)}">` : esc(name)}</li>`;
   }).join('');
