@@ -56,6 +56,17 @@
 .job-title { margin-block: .25rem .75rem; font-weight: 600; }
 .jobs ul { max-width: 65ch; padding-left: 1.1rem; list-style: disc; color: var(--muted); }
 
+.toolbox-title { margin-top: clamp(2rem, 4vw, 4rem); }
+.toolbox { margin-top: clamp(2rem, 4vw, 4rem); }
+.tool-group { display: grid; grid-template-columns: 13rem 1fr; gap: 1rem 2rem; padding-block: 1.5rem; border-top: 1px solid var(--line); }
+.tool-group h3 { padding-top: .6rem; font-size: 1.0625rem; font-stretch: 100%; line-height: 1.35; letter-spacing: 0; }
+.tool-group ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: .25rem 1rem; }
+.tool-group li { display: flex; align-items: center; gap: .875rem; min-height: 3.25rem; font-weight: 500; line-height: 1.25; transition: color .25s var(--ease); }
+.tool-group img, .tool-group i { flex: none; width: 2.25rem; height: 2.25rem; object-fit: contain; transition: transform .25s var(--ease); }
+.tool-group i { display: grid; place-items: center; border: 1px solid var(--line); border-radius: 4px; font-style: normal; font-weight: 600; }
+.tool-group li:hover { color: var(--accent); }
+.tool-group li:hover img, .tool-group li:hover i { transform: translateY(-2px); }
+
 @media (max-width: 1280px) {
   .wall-bar { grid-template-columns: minmax(0, 1fr) auto; }
   .hero { align-items: start; }
@@ -64,10 +75,13 @@
 @media (max-width: 1000px) {
   .opening { min-height: 0; }
   .hero, .service-text, .experience { grid-template-columns: minmax(0, 1fr); }
+  .toolbox { margin-top: 0; }
 }
 @media (max-width: 640px) {
   .wall { height: 46svh; }
-  .jobs > li { grid-template-columns: 1fr; }
+  .jobs > li, .tool-group { grid-template-columns: 1fr; }
+  .tool-group ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .25rem 1rem; }
+  .tool-group li { gap: .7rem; font-size: 1rem; }
   .job-time span { display: inline; margin-left: .75rem; }
 }
 

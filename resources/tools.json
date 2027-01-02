@@ -93,7 +93,7 @@
       "tr": "Yapay zekâ ile 3D model üretimi",
       "en": "AI 3D model generation"
     },
-    "icon": ""
+    "icon": "trellis.png"
   },
   "photoshop": {
     "name": "Adobe Photoshop",
@@ -214,5 +214,53 @@
       "en": "Programming language"
     },
     "icon": "javascript.svg"
+  },
+  "blender": {
+    "name": "Blender",
+    "about": {
+      "tr": "3D modelleme, animasyon ve render yazılımı",
+      "en": "3D modeling, animation and rendering software"
+    },
+    "icon": "blender.svg"
+  },
+  "fusion-360": {
+    "name": "Autodesk Fusion 360",
+    "about": {
+      "tr": "CAD ve ürün tasarımı yazılımı",
+      "en": "CAD and product design software"
+    },
+    "icon": "fusion-360.png"
+  },
+  "sketchup": {
+    "name": "SketchUp",
+    "about": {
+      "tr": "3D ve mimari modelleme yazılımı",
+      "en": "3D and architectural modeling software"
+    },
+    "icon": "sketchup.png"
+  },
+  "godot": {
+    "name": "Godot",
+    "about": {
+      "tr": "Açık kaynak oyun motoru",
+      "en": "Open-source game engine"
+    },
+    "icon": "godot.svg"
+  },
+  "handbrake": {
+    "name": "HandBrake",
+    "about": {
+      "tr": "Video dönüştürme yazılımı",
+      "en": "Video transcoding software"
+    },
+    "icon": "handbrake.png"
+  },
+  "csharp": {
+    "name": "C#",
+    "about": {
+      "tr": "Programlama dili",
+      "en": "Programming language"
+    },
+    "icon": "csharp.svg"
   }
 }

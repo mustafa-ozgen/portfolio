@@ -202,6 +202,11 @@ def load_projects() -> tuple[list[dict], list[str], list[str]]:
                if not (tool.get("name") and all(tool.get("about", {}).get(lang) for lang in ("tr", "en")))]
     errors += [f"resources/tools.json: eksik logo resources/tools/{tool['icon']}" for tool in catalog.values()
                if tool.get("icon") and not (RESOURCES / "tools" / tool["icon"]).exists()]
+    for group in read_json(RESOURCES / "info.json")["toolGroups"]:
+        unknown = [key for key in group["tools"] if key not in catalog]
+        if unknown:
+            raise SystemExit(f"resources/info.json: toolGroups içinde tanımsız program: {', '.join(unknown)}. "
+                             "Önce resources/tools.json'a ekleyin.")
     for folder in project_dirs():
         name = folder.name
         if not (folder / "project.json").exists():

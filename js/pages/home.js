@@ -1,7 +1,8 @@
 import { arrow, esc, groupUrl, HOME } from '../dom.js';
 import { getLang, pick, t } from '../i18n.js';
-import { loadGroups, loadProjects } from '../store.js';
+import { loadGroups, loadProjects, loadTools } from '../store.js';
 import { mountSpines, spines } from '../components/spines.js';
+import { toolIcon } from '../components/tools.js';
 import { mountWall, wall } from '../components/wall.js';
 
 function hero(info) {
@@ -42,7 +43,15 @@ function duration(startDate, endDate) {
   return parts.filter(([n]) => n).map(([n, unit]) => `${n} ${unit}`).join(' ');
 }
 
-function experience(info) {
+// Gruplar ve sıra resources/info.json içindeki toolGroups listesinden gelir.
+function toolbox(info, catalog) {
+  const item = (tool) => `<li>${toolIcon(tool)}<span>${esc(tool.name)}</span></li>`;
+  return `<h2 class="toolbox-title" id="tools-title">${t('tools')}</h2>
+    <div class="toolbox" role="group" aria-labelledby="tools-title">${info.toolGroups.map((group) => `<div class="tool-group">
+      <h3>${esc(pick(group.title))}</h3><ul>${group.tools.map((key) => item(catalog[key])).join('')}</ul></div>`).join('')}</div>`;
+}
+
+function experience(info, catalog) {
   return `<section class="experience wrap" id="experience" aria-labelledby="experience-title">
     <div class="experience-intro">
       <h2 id="experience-title">${t('experience')}</h2>
@@ -53,11 +62,12 @@ function experience(info) {
       <div><h3>${esc(job.company)}</h3><p class="job-title">${esc(pick(job.title))}</p>
         <ul>${job.details[getLang()].map((d) => `<li>${esc(d)}</li>`).join('')}</ul></div>
     </li>`).join('')}</ol>
+    ${toolbox(info, catalog)}
   </section>`;
 }
 
 export async function renderHome(main, info) {
-  const [groups, projects] = await Promise.all([loadGroups(), loadProjects()]);
+  const [groups, projects, catalog] = await Promise.all([loadGroups(), loadProjects(), loadTools()]);
   main.innerHTML = `
     <div class="opening">${wall(projects, groups)}${hero(info)}${places(projects)}</div>
     <div class="services" id="services">
@@ -65,7 +75,7 @@ export async function renderHome(main, info) {
       ${groups.map((g) => [g, projects.filter((p) => p.group === g.id)]).filter(([, list]) => list.length)
         .map(([g, list]) => service(g, list)).join('')}
     </div>
-    ${experience(info)}`;
+    ${experience(info, catalog)}`;
   mountSpines(main);
   mountWall(main.querySelector('.wall-section'), projects);
 }

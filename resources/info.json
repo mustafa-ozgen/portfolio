@@ -234,5 +234,76 @@
         }
       ]
     }
-  }
+  },
+  "toolGroups": [
+    {
+      "title": {
+        "tr": "3D modelleme ve animasyon",
+        "en": "3D modeling and animation"
+      },
+      "tools": [
+        "cinema-4d",
+        "blender",
+        "fusion-360",
+        "sketchup",
+        "mixamo",
+        "meshlab",
+        "trellis-ai"
+      ]
+    },
+    {
+      "title": {
+        "tr": "Doku, materyal ve render",
+        "en": "Textures, materials and rendering"
+      },
+      "tools": [
+        "substance-painter",
+        "marmoset-toolbag",
+        "materialize",
+        "octane-render",
+        "centileo"
+      ]
+    },
+    {
+      "title": {
+        "tr": "Gerçek zamanlı ve VR",
+        "en": "Real-time and VR"
+      },
+      "tools": [
+        "unity",
+        "unreal-engine",
+        "godot",
+        "touchdesigner",
+        "steamvr"
+      ]
+    },
+    {
+      "title": {
+        "tr": "Programlama ve donanım",
+        "en": "Programming and hardware"
+      },
+      "tools": [
+        "csharp",
+        "python",
+        "javascript",
+        "arduino",
+        "raspberry-pi"
+      ]
+    },
+    {
+      "title": {
+        "tr": "Tasarım, video ve ses",
+        "en": "Design, video and audio"
+      },
+      "tools": [
+        "photoshop",
+        "figma",
+        "gimp",
+        "premiere-pro",
+        "handbrake",
+        "audacity",
+        "elevenlabs"
+      ]
+    }
+  ]
 }

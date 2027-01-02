@@ -159,7 +159,16 @@ class Site:
                 f'<a class="button button-quiet" href="#contact">{t["touch"]}</a></div></div></section></div>\n'
                 f'<div class="services" id="services"><h2 class="wrap">{t["services_title"]}</h2>{"".join(services)}</div>\n'
                 f'<section class="experience wrap" id="experience"><div class="experience-intro"><h2>{t["experience"]}</h2>'
-                f'{about}</div><ol class="jobs">{jobs}</ol></section>')
+                f'{about}</div><ol class="jobs">{jobs}</ol>{self.toolbox(root, lang)}</section>')
+
+    def toolbox(self, root: str, lang: str) -> str:
+        """js/pages/home.js içindeki toolbox ile aynı işaretleme."""
+        item = lambda tool: f'<li>{self.tool_icon(tool, root)}<span>{esc(tool["name"])}</span></li>'
+        groups = "".join(f'<div class="tool-group"><h3>{esc(pick(group["title"], lang))}</h3>'
+                         f'<ul>{"".join(item(self.catalog[key]) for key in group["tools"])}</ul></div>'
+                         for group in self.info["toolGroups"])
+        return (f'<h2 class="toolbox-title" id="tools-title">{TEXT[lang]["tools"]}</h2>'
+                f'<div class="toolbox" role="group" aria-labelledby="tools-title">{groups}</div>')
 
     def work_body(self, root: str, home: str, lang: str) -> str:
         return (f'<section class="wrap work"><div class="work-head"><h1>{TEXT[lang]["work_title"]}</h1></div>'

@@ -1,5 +1,6 @@
-import { ROOT, arrow, esc, groupUrl, projectUrl } from '../dom.js';
+import { arrow, esc, groupUrl, projectUrl } from '../dom.js';
 import { mountSpines, spines } from '../components/spines.js';
+import { toolIcon } from '../components/tools.js';
 import { pick, t } from '../i18n.js';
 import { loadGroups, loadProject, loadProjects, loadTools } from '../store.js';
 import { galleryRows, loopVideo, mediaPath, mountPlayer, picture, playInView, videoPlayer } from '../media.js';
@@ -21,10 +22,7 @@ function facts(project, group) {
 function toolList(project, catalog) {
   const tools = (project.tools ?? []).map((key) => catalog[key]);
   const tech = project.tech ?? [];
-  const icon = (tool) => (tool.icon
-    ? `<img src="${ROOT}resources/tools/${esc(tool.icon)}" width="32" height="32" alt="" loading="lazy">`
-    : `<i aria-hidden="true">${esc(tool.name[0])}</i>`);
-  return (tools.length ? `<h2>${t('tools')}</h2><ul class="tools">${tools.map((tool) => `<li>${icon(tool)}<strong>${esc(tool.name)}</strong><span>${esc(pick(tool.about))}</span></li>`).join('')}</ul>` : '')
+  return (tools.length ? `<h2>${t('tools')}</h2><ul class="tools">${tools.map((tool) => `<li>${toolIcon(tool)}<strong>${esc(tool.name)}</strong><span>${esc(pick(tool.about))}</span></li>`).join('')}</ul>` : '')
     + (tech.length ? `<h2>${t('tech')}</h2><ul class="tech">${tech.map((item) => `<li>${esc(pick(item))}</li>`).join('')}</ul>` : '');
 }
 
