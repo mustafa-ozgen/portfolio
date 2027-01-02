@@ -1,0 +1,43 @@
+{
+  "draft": true,
+  "order": 100,
+  "category": "museum",
+  "title": {
+    "tr": "Foley Ses Efektleri Ünitesi",
+    "en": "Foley Sound Effects Station"
+  },
+  "subtitle": {
+    "tr": "Etkileşimli Kurulum",
+    "en": "Interactive Installation"
+  },
+  "client": {
+    "tr": "İstanbul Sinema Müzesi",
+    "en": "Istanbul Cinema Museum"
+  },
+  "year": "2022",
+  "role": {
+    "tr": "",
+    "en": ""
+  },
+  "summary": {
+    "tr": "İstanbul Sinema Müzesi için geliştirdiğim bu etkileşimli ünite, filmlerdeki ses efektlerinin stüdyoda nasıl üretildiğini gösteriyor. Foley adı verilen bu teknikte sesler, gündelik nesnelerle sahneye uygun biçimde yeniden oluşturuluyor.\n\nZiyaretçi bir butona bastığında, seçtiği efektin nasıl kaydedildiğini ekranda izliyor ve sesini hoparlörlerden dinliyor. Yağmur, karda yürüyüş, kemik kırılması ve tren sesi bu örnekler arasında.\n\nSistem Raspberry Pi üzerinde çalışıyor. Butonları, videoları ve sesi Python ile yazdığım yazılım yönetiyor.",
+    "en": "This interactive station, developed for the Istanbul Cinema Museum, shows how film sound effects are made in the studio. In this technique, known as foley, everyday objects are used to recreate sounds that match the scene.\n\nAt the press of a button, visitors watch how the chosen effect is recorded and hear it through the speakers. Rain, footsteps in snow, breaking bones and a train are among the examples.\n\nThe system runs on a Raspberry Pi. Software I wrote in Python controls the buttons, video and sound."
+  },
+  "tools": [
+    "raspberry-pi",
+    "python"
+  ],
+  "tech": [
+    {
+      "tr": "Fiziksel butonlar",
+      "en": "Physical buttons"
+    },
+    {
+      "tr": "Hoparlörler",
+      "en": "Speakers"
+    }
+  ],
+  "link": "",
+  "focus": "50% 50%",
+  "captions": {}
+}
