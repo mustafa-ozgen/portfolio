@@ -24,6 +24,8 @@
     "en": "This interactive installation at the Istanbul Cinema Museum explores four iconic cameras that shaped cinema history. Technical specifications, behind-the-scenes footage, and historical context of Bell & Howell, Pathe, Super 8, and Arriflex cameras are presented on touchscreens. Using Holosonics directional speakers, audio narration is only audible directly in front of each unit."
   },
   "tools": [
+    "html",
+    "css",
     "javascript"
   ],
   "tech": [

@@ -262,5 +262,21 @@
       "en": "Programming language"
     },
     "icon": "csharp.svg"
+  },
+  "html": {
+    "name": "HTML",
+    "about": {
+      "tr": "Web sayfası işaretleme dili",
+      "en": "Markup language for web pages"
+    },
+    "icon": "html.svg"
+  },
+  "css": {
+    "name": "CSS",
+    "about": {
+      "tr": "Web sayfası stil dili",
+      "en": "Style sheet language for web pages"
+    },
+    "icon": "css.svg"
   }
 }

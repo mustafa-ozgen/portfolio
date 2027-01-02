@@ -223,6 +223,8 @@
       },
       "year": "2021",
       "tools": [
+        "HTML",
+        "CSS",
         "JavaScript",
         {
           "tr": "İnteraktif frameworkler",

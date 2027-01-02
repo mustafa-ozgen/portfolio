@@ -285,6 +285,8 @@
       "tools": [
         "csharp",
         "python",
+        "html",
+        "css",
         "javascript",
         "arduino",
         "raspberry-pi"
