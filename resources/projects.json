@@ -205,6 +205,58 @@
       "preview": "preview.mp4"
     },
     {
+      "slug": "teias-vr-workshop",
+      "category": "virtual-reality",
+      "group": "immersive",
+      "order": 55,
+      "title": {
+        "tr": "TEİAŞ VR Atölye",
+        "en": "TEİAŞ VR Workshop"
+      },
+      "subtitle": {
+        "tr": "VR Eğitim Uygulaması",
+        "en": "VR Training Application"
+      },
+      "client": "TEİAŞ",
+      "year": "2022",
+      "tools": [
+        "Unity",
+        "SteamVR",
+        "Cinema 4D",
+        "Substance 3D Painter",
+        "Materialize"
+      ],
+      "cover": [
+        {
+          "file": "cover-png-640.webp",
+          "w": 640,
+          "h": 360
+        },
+        {
+          "file": "cover-png-1280.webp",
+          "w": 1280,
+          "h": 720
+        },
+        {
+          "file": "cover-png-1920.webp",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "file": "cover-png-2560.webp",
+          "w": 2560,
+          "h": 1440
+        },
+        {
+          "file": "cover-png-3840.webp",
+          "w": 3840,
+          "h": 2160
+        }
+      ],
+      "focus": "50% 50%",
+      "preview": "preview.mp4"
+    },
+    {
       "slug": "kameradan-hikayeye",
       "category": "museum",
       "group": "experiences",
