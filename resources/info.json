@@ -305,5 +305,67 @@
         "elevenlabs"
       ]
     }
-  ]
+  ],
+  "logos": {
+    "RigidPoly Fab": {
+      "file": "rigidpoly-fab.png",
+      "w": 60,
+      "h": 60
+    },
+    "RestPlay": {
+      "file": "restplay.svg",
+      "w": 161,
+      "h": 34
+    },
+    "Reo-tek": {
+      "file": "reo-tek.png",
+      "w": 178,
+      "h": 30
+    },
+    "RoofStacks": {
+      "file": "roofstacks.svg",
+      "w": 117,
+      "h": 46
+    },
+    "GoArt": {
+      "file": "goart.svg",
+      "w": 145,
+      "h": 37
+    },
+    "FNSS": {
+      "file": "fnss.svg",
+      "w": 143,
+      "h": 38
+    },
+    "Cer Modern": {
+      "file": "cermodern.svg",
+      "w": 222,
+      "h": 24
+    },
+    "TEDAŞ": {
+      "file": "tedas.png",
+      "w": 74,
+      "h": 76
+    },
+    "UN Women": {
+      "file": "un-women.svg",
+      "w": 138,
+      "h": 39
+    },
+    "Rollmech": {
+      "file": "rollmech.png",
+      "w": 147,
+      "h": 37
+    },
+    "Atlas 1948": {
+      "file": "atlas-1948.png",
+      "w": 103,
+      "h": 52
+    },
+    "TEİAŞ": {
+      "file": "teias.png",
+      "w": 64,
+      "h": 76
+    }
+  }
 }

@@ -29,7 +29,7 @@ TEXT = {
         "home": "Home", "work": "Projects", "services": "Expertise", "experience": "Experience", "contact": "Contact",
         "see_work": "View projects", "touch": "Get in touch", "services_title": "Expertise and projects",
         "client": "Institution", "type": "Type", "field": "Field", "role": "Role", "year": "Year",
-        "tools": "Software and tools", "tech": "Technologies and hardware", "link": "Open project link", "switch": "Türkçeye geç", "menu": "Menu",
+        "logos": "Companies and institutions worked with", "tools": "Software and tools", "tech": "Technologies and hardware", "link": "Open project link", "switch": "Türkçeye geç", "menu": "Menu",
     },
     "tr": {
         "home_desc": "RigidPoly Fab'ın kurucusu, Senior 3D & Technical Artist. Müze kurulumları, VR/AR eğitim, "
@@ -39,7 +39,7 @@ TEXT = {
         "home": "Ana sayfa", "work": "Projeler", "services": "Uzmanlık", "experience": "Deneyim",
         "contact": "İletişim", "see_work": "Projeleri incele", "touch": "İletişime geç",
         "services_title": "Uzmanlık alanları ve projeler", "client": "Kurum", "type": "Tür", "field": "Alan", "role": "Rol",
-        "year": "Yıl", "tools": "Yazılım ve araçlar", "tech": "Teknolojiler ve donanım", "link": "Projenin bağlantısını aç",
+        "year": "Yıl", "logos": "Birlikte çalışılan şirket ve kurumlar", "tools": "Yazılım ve araçlar", "tech": "Teknolojiler ve donanım", "link": "Projenin bağlantısını aç",
         "switch": "Switch to English", "menu": "Menü",
     },
 }
@@ -159,7 +159,19 @@ class Site:
                 f'<a class="button button-quiet" href="#contact">{t["touch"]}</a></div></div></section></div>\n'
                 f'<div class="services" id="services"><h2 class="wrap">{t["services_title"]}</h2>{"".join(services)}</div>\n'
                 f'<section class="experience wrap" id="experience"><div class="experience-intro"><h2>{t["experience"]}</h2>'
-                f'{about}</div><ol class="jobs">{jobs}</ol>{self.toolbox(root, lang)}</section>')
+                f'{about}</div><ol class="jobs">{jobs}</ol>{self.toolbox(root, lang)}</section>\n{self.logos(root, lang)}')
+
+    def logos(self, root: str, lang: str) -> str:
+        """js/pages/home.js içindeki logos ile aynı içerik; akış için gereken ikinci kopya yalnızca tarayıcıda eklenir."""
+        names = {pick(name, "en"): pick(name, lang)
+                 for name in [job["company"] for job in self.info["experience"]] + [p["client"] for p in self.projects]
+                 + list(self.info["logos"]) if name}
+        items = ""
+        for key, name in names.items():
+            logo = self.info["logos"].get(key)
+            items += (f'<li><img src="{root}resources/logos/{esc(logo["file"])}" width="{logo["w"]}" height="{logo["h"]}" '
+                      f'alt="{esc(name)}"></li>' if logo else f"<li>{esc(name)}</li>")
+        return f'<section class="logos" aria-label="{TEXT[lang]["logos"]}"><ul>{items}</ul></section>'
 
     def toolbox(self, root: str, lang: str) -> str:
         """js/pages/home.js içindeki toolbox ile aynı işaretleme."""

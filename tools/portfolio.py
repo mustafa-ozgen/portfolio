@@ -207,6 +207,8 @@ def load_projects() -> tuple[list[dict], list[str], list[str]]:
         if unknown:
             raise SystemExit(f"resources/info.json: toolGroups içinde tanımsız program: {', '.join(unknown)}. "
                              "Önce resources/tools.json'a ekleyin.")
+    errors += [f"resources/info.json: eksik logo resources/logos/{logo['file']}"
+               for logo in read_json(RESOURCES / "info.json")["logos"].values() if not (RESOURCES / "logos" / logo["file"]).exists()]
     for folder in project_dirs():
         name = folder.name
         if not (folder / "project.json").exists():

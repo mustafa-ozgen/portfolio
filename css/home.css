@@ -67,6 +67,18 @@
 .tool-group li:hover { color: var(--accent); }
 .tool-group li:hover img, .tool-group li:hover i { transform: translateY(-2px); }
 
+/* Kayan logolar: iki eş liste yan yana, biri çıkarken öteki girer. */
+.logos { display: flex; overflow: hidden; padding-block: clamp(2.25rem, 4vw, 3.5rem); border-bottom: 1px solid var(--stage-line); background: var(--stage); color: var(--stage-text); }
+.logos ul { display: flex; flex: none; align-items: center; justify-content: space-around; min-width: 100%; animation: logos 55s linear infinite; }
+.logos li { flex: none; padding-inline: clamp(1.75rem, 3vw, 3rem); font-size: 1.25rem; font-stretch: 112%; font-weight: 600; white-space: nowrap; opacity: .72; transition: opacity .25s; }
+.logos li:hover { opacity: 1; }
+.logos img { max-width: none; }
+@keyframes logos { to { transform: translateX(-100%); } }
+@media (prefers-reduced-motion: reduce) {
+  .logos ul { flex: 1; flex-wrap: wrap; gap: 2rem 0; }
+  .logos ul[aria-hidden] { display: none; }
+}
+
 @media (max-width: 1280px) {
   .wall-bar { grid-template-columns: minmax(0, 1fr) auto; }
   .hero { align-items: start; }

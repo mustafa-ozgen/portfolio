@@ -1,4 +1,4 @@
-import { arrow, esc, groupUrl, HOME } from '../dom.js';
+import { arrow, esc, groupUrl, HOME, ROOT } from '../dom.js';
 import { getLang, pick, t } from '../i18n.js';
 import { loadGroups, loadProjects, loadTools } from '../store.js';
 import { mountSpines, spines } from '../components/spines.js';
@@ -66,6 +66,19 @@ function experience(info, catalog) {
   </section>`;
 }
 
+// Deneyimdeki şirketler ve projelerdeki kurumlar; logosu olmayanın adı yazılır.
+// info.json içindeki logos listesinde olup bunlarda geçmeyenler sona eklenir.
+// Kesintisiz akış için liste iki kez basılır, ikincisi ekran okuyucudan gizlidir.
+function logos(info, projects) {
+  const names = new Map([...info.experience.map((job) => job.company), ...projects.map((p) => p.client), ...Object.keys(info.logos)]
+    .filter(Boolean).map((name) => [name.en ?? name, pick(name)]));
+  const items = [...names].map(([key, name]) => {
+    const logo = info.logos[key];
+    return `<li>${logo ? `<img src="${ROOT}resources/logos/${esc(logo.file)}" width="${logo.w}" height="${logo.h}" alt="${esc(name)}">` : esc(name)}</li>`;
+  }).join('');
+  return `<section class="logos" aria-label="${t('logos')}"><ul>${items}</ul><ul aria-hidden="true">${items}</ul></section>`;
+}
+
 export async function renderHome(main, info) {
   const [groups, projects, catalog] = await Promise.all([loadGroups(), loadProjects(), loadTools()]);
   main.innerHTML = `
@@ -75,7 +88,8 @@ export async function renderHome(main, info) {
       ${groups.map((g) => [g, projects.filter((p) => p.group === g.id)]).filter(([, list]) => list.length)
         .map(([g, list]) => service(g, list)).join('')}
     </div>
-    ${experience(info, catalog)}`;
+    ${experience(info, catalog)}
+    ${logos(info, projects)}`;
   mountSpines(main);
   mountWall(main.querySelector('.wall-section'), projects);
 }
